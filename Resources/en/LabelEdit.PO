@@ -1,0 +1,465 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: LabelEdit\n"
+"POT-Creation-Date: 2025-10-19 00:33:21+0800\n"
+"PO-Revision-Date: 2025-06-11 13:26+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ..\LabelEdit\LabelEditControlV2.cs:1416
+msgid "ExportImageList"
+msgstr "ExportImageList"
+
+#: ..\LabelEdit\LabelEditControlV2.cs:1118
+msgid "Load by Yax"
+msgstr "Load by Yax"
+
+#: ..\LabelEdit\LabelEditControl.cs:1212
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:201
+#: ..\LabelEdit\LabelEditControlV2.cs:1144
+msgid "Group"
+msgstr "Group"
+
+#: ..\LabelEdit\LabelEditControl.cs:1610
+msgid "polygon"
+msgstr ""
+
+#: ..\LabelEdit\LabelEditControl.cs:442 ..\LabelEdit\LabelEditControl.cs:517
+#: ..\LabelEdit\LabelEditControl.cs:1132 ..\LabelEdit\LabelEditControlM.cs:310
+#: ..\LabelEdit\LabelEditControlM.cs:385
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:164
+#: ..\LabelEdit\LabelEditControlV2.cs:421
+#: ..\LabelEdit\LabelEditControlV2.cs:496
+#: ..\LabelEdit\LabelEditControlV2.cs:916
+#: ..\LabelEdit\LabelEditControlV2.cs:1099
+msgid "Save XML"
+msgstr "Save XML"
+
+#: ..\LabelEdit\LabelEditControl.cs:1579
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:408
+#: ..\LabelEdit\LabelEditControlV2.cs:1350
+msgid "rulerControl1"
+msgstr "rulerControl1"
+
+#: ..\LabelEdit\LabelEditControl.cs:1284
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:229
+#: ..\LabelEdit\LabelEditControlV2.cs:1172
+msgid "Copy"
+msgstr "Copy"
+
+#: ..\LabelEdit\LabelEditControl.cs:1298
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:237
+#: ..\LabelEdit\LabelEditControlV2.cs:1180
+msgid "Redo"
+msgstr "Redo"
+
+#: ..\LabelEdit\LabelEditControl.cs:1467
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:328
+#: ..\LabelEdit\LabelEditControlV2.cs:1271
+msgid "Zoom"
+msgstr "Zoom"
+
+#: ..\Treeview_Rearrange\Form1.cs:54
+msgid "Add Folder"
+msgstr "Add Folder"
+
+#: ..\LabelEdit\LabelEditControlV2.cs:1378
+msgid "Make Array"
+msgstr "Make Array"
+
+#: ..\LabelEdit\LabelEditControl.cs:1247
+msgid "Ellipse/Circle"
+msgstr ""
+
+#: ..\LabelEdit\LabelEditControl.cs:1489
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:340
+#: ..\LabelEdit\LabelEditControlV2.cs:1283
+msgid "Zoom Value"
+msgstr "Zoom Value"
+
+#: ..\LabelEdit\LabelEditControl.cs:1291
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:233
+#: ..\LabelEdit\LabelEditControlV2.cs:1176
+msgid "Undo"
+msgstr "Undo"
+
+#: ..\LabelEdit\LabelEditControl.cs:1617
+msgid "Round Rectangle"
+msgstr ""
+
+#: ..\LabelEdit\LabelEditControl.cs:1395
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:289
+#: ..\LabelEdit\LabelEditControlV2.cs:1232
+msgid "x10 Grid"
+msgstr "x10 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:815 ..\LabelEdit\LabelEditControlM.cs:683
+#: ..\LabelEdit\LabelEditControlV2.cs:794
+msgid "Mouse Y : "
+msgstr "Mouse Y : "
+
+#: ..\LabelEdit\LabelEditControl.cs:813 ..\LabelEdit\LabelEditControlM.cs:681
+#: ..\LabelEdit\LabelEditControlV2.cs:792
+msgid "Board H : "
+msgstr "Board H : "
+
+#: ..\LabelEdit\LabelEditControl.cs:1424
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:306
+#: ..\LabelEdit\LabelEditControlV2.cs:1249
+msgid "0.5"
+msgstr "0.5"
+
+#: ..\LabelEdit\LabelEditControl.cs:1198
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:193
+#: ..\LabelEdit\LabelEditControlV2.cs:1136
+msgid "Image"
+msgstr "Image"
+
+#: ..\LabelEdit\LabelEditControl.cs:811 ..\LabelEdit\LabelEditControlM.cs:679
+#: ..\LabelEdit\LabelEditControlV2.cs:790
+msgid "Shape Y : "
+msgstr "Shape Y : "
+
+#: ..\LabelEdit\LabelEditControl.cs:1179
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:183
+#: ..\LabelEdit\LabelEditControlV2.cs:1126
+msgid "Simple TextBox"
+msgstr "Simple TextBox"
+
+#: ..\LabelEdit\LabelEditControlV2.cs:1114
+msgid "Save As Yax"
+msgstr "Save As Yax"
+
+#: ..\LabelEdit\LabelEditControl.cs:1277
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:225
+#: ..\LabelEdit\LabelEditControlV2.cs:1168
+msgid "Delete All"
+msgstr "Delete All"
+
+#: ..\LabelEdit\LabelEditControl.cs:1440
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:314
+#: ..\LabelEdit\LabelEditControlV2.cs:1257
+msgid "Open Template"
+msgstr "Open Template"
+
+#: ..\LabelEdit\LabelEditControl.cs:1374
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:277
+#: ..\LabelEdit\LabelEditControlV2.cs:1220
+msgid "x3 Grid"
+msgstr "x3 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:1173
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:180
+#: ..\LabelEdit\LabelEditControlV2.cs:1123
+msgid "Shapes"
+msgstr "Shapes"
+
+#: ..\LabelEdit\LabelEditControl.cs:403 ..\LabelEdit\LabelEditControlM.cs:271
+#: ..\LabelEdit\LabelEditControlV2.cs:382
+msgid "Bitmap (*.bmp)|*.bmp||"
+msgstr "Bitmap (*.bmp)|*.bmp||"
+
+#: ..\LabelEdit\LabelEditControl.cs:1416
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:301
+#: ..\LabelEdit\LabelEditControlV2.cs:1244
+msgid "Other(mm)"
+msgstr "Other(mm)"
+
+#: ..\LabelEdit\LabelEditControl.cs:814 ..\LabelEdit\LabelEditControlM.cs:682
+#: ..\LabelEdit\LabelEditControlV2.cs:793
+msgid "Mouse X : "
+msgstr "Mouse X : "
+
+#: ..\LabelEdit\LabelEditControlV2.cs:941
+msgid "Image List File(*.ini) |*.ini"
+msgstr "Image List File(*.ini) |*.ini"
+
+#: ..\LabelEdit\LabelEditControl.cs:1381
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:281
+#: ..\LabelEdit\LabelEditControlV2.cs:1224
+msgid "x5 Grid"
+msgstr "x5 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:454 ..\LabelEdit\LabelEditControl.cs:529
+#: ..\LabelEdit\LabelEditControl.cs:1139 ..\LabelEdit\LabelEditControlM.cs:322
+#: ..\LabelEdit\LabelEditControlM.cs:397
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:168
+#: ..\LabelEdit\LabelEditControlV2.cs:433
+#: ..\LabelEdit\LabelEditControlV2.cs:928
+#: ..\LabelEdit\LabelEditControlV2.cs:1103
+msgid "Load XML"
+msgstr "Load XML"
+
+#: ..\LabelEdit\LabelEditControl.cs:810 ..\LabelEdit\LabelEditControlM.cs:678
+#: ..\LabelEdit\LabelEditControlV2.cs:789
+msgid "Shape X : "
+msgstr "Shape X : "
+
+#: ..\LabelEdit\LabelEditControl.cs:1447
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:318
+#: ..\LabelEdit\LabelEditControlV2.cs:1261
+msgid "Clear"
+msgstr "Clear"
+
+#: ..\LabelEdit\LabelEditControl.cs:420 ..\LabelEdit\LabelEditControl.cs:493
+#: ..\LabelEdit\LabelEditControl.cs:1116 ..\LabelEdit\LabelEditControlM.cs:288
+#: ..\LabelEdit\LabelEditControlM.cs:361
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:154
+#: ..\LabelEdit\LabelEditControlV2.cs:399
+#: ..\LabelEdit\LabelEditControlV2.cs:472
+#: ..\LabelEdit\LabelEditControlV2.cs:1089
+msgid "Save Binary"
+msgstr "Save Binary"
+
+#: ..\LabelEdit\LabelEditControl.cs:881 ..\LabelEdit\LabelEditControlM.cs:749
+#: ..\LabelEdit\LabelEditControlV2.cs:859
+msgid ""
+"Bitmap File(*.bmp) |*.bmp| JPG File(*.jpg) |*.jpg|*.bmp| PDF File(*.pdf) |"
+"*.pdf|"
+msgstr ""
+"Bitmap File(*.bmp) |*.bmp| JPG File(*.jpg) |*.jpg|*.bmp| PDF File(*.pdf) |"
+"*.pdf|"
+
+#: ..\LabelEdit\LabelEditControl.cs:1312
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:245
+#: ..\LabelEdit\LabelEditControlV2.cs:1188
+msgid "Send Back"
+msgstr "Send Back"
+
+#: ..\Treeview_Rearrange\Form1.cs:60
+msgid "Enable drag drop rearrange support"
+msgstr "Enable drag drop rearrange support"
+
+#: ..\LabelEdit\LabelEditControl.cs:1186
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:187
+#: ..\LabelEdit\LabelEditControlV2.cs:1130
+msgid "Rich Text"
+msgstr "Rich Text"
+
+#: ..\LabelEdit\LabelEditControl.cs:1205
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:197
+#: ..\LabelEdit\LabelEditControlV2.cs:1140
+msgid "BarCode"
+msgstr "BarCode"
+
+#: ..\LabelEdit\LabelEditControl.cs:1409
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:297
+#: ..\LabelEdit\LabelEditControlV2.cs:1240
+msgid "x20 Grid"
+msgstr "x20 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:1110
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:151
+#: ..\LabelEdit\LabelEditControlV2.cs:1086
+msgid "File"
+msgstr "File"
+
+#: ..\LabelEdit\LabelEditControl.cs:1360
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:269
+#: ..\LabelEdit\LabelEditControlV2.cs:1212
+msgid "x1 Grod"
+msgstr "x1 Grod"
+
+#: ..\LabelEdit\LabelEditControlV2.cs:508
+msgid "Load SXML"
+msgstr "Load SXML"
+
+#: ..\LabelEdit\LabelEditControl.cs:518 ..\LabelEdit\LabelEditControl.cs:530
+#: ..\LabelEdit\LabelEditControlM.cs:386 ..\LabelEdit\LabelEditControlM.cs:398
+#: ..\LabelEdit\LabelEditControlV2.cs:497
+#: ..\LabelEdit\LabelEditControlV2.cs:509
+msgid "XML Shape File(*.sxml) |*.sxml"
+msgstr "XML Shape File(*.sxml) |*.sxml"
+
+#: ..\LabelEdit\LabelEditControl.cs:1319
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:249
+#: ..\LabelEdit\LabelEditControlV2.cs:1192
+msgid "Sort X"
+msgstr "Sort X"
+
+#: ..\LabelEdit\LabelEditControl.cs:1326
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:253
+#: ..\LabelEdit\LabelEditControlV2.cs:1196
+msgid "Sort Y"
+msgstr "Sort Y"
+
+#: ..\LabelEdit\LabelEditControl.cs:1226
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:209
+#: ..\LabelEdit\LabelEditControlV2.cs:1152
+msgid "Background Image"
+msgstr "Background Image"
+
+#: ..\LabelEdit\LabelEditControl.cs:1264
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:218
+#: ..\LabelEdit\LabelEditControlV2.cs:1161
+msgid "View"
+msgstr "View"
+
+#: ..\LabelEdit\LabelEditControl.cs:1455
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:323
+#: ..\LabelEdit\LabelEditControlV2.cs:1266
+msgid "Head Line"
+msgstr "Head Line"
+
+#: ..\LabelEdit\LabelEditControl.cs:1353
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:265
+#: ..\LabelEdit\LabelEditControlV2.cs:1208
+msgid "No Grid"
+msgstr "No Grid"
+
+#: ..\LabelEdit\LabelEditControlV2.cs:940
+msgid "Save Ini"
+msgstr "Save Ini"
+
+#: ..\LabelEdit\LabelEditControl.cs:1146
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:172
+#: ..\LabelEdit\LabelEditControlV2.cs:1107
+msgid "Export Bitmap"
+msgstr "Export Bitmap"
+
+#: ..\Treeview_Rearrange\Form1.cs:69
+msgid "Treeview Rearrange"
+msgstr "Treeview Rearrange"
+
+#: ..\LabelEdit\LabelEditControl.cs:1347
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:262
+#: ..\LabelEdit\LabelEditControlV2.cs:1205
+msgid "Background Grid"
+msgstr "Background Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:1402
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:293
+#: ..\LabelEdit\LabelEditControlV2.cs:1236
+msgid "x15 Grid"
+msgstr "x15 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:1602
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:428
+#: ..\LabelEdit\LabelEditControlV2.cs:1370
+msgid "rulerControl2"
+msgstr "rulerControl2"
+
+#: ..\LabelEdit\LabelEditControl.cs:1473
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:331
+#: ..\LabelEdit\LabelEditControlV2.cs:1274
+msgid "Zoom In"
+msgstr "Zoom In"
+
+#: ..\LabelEdit\LabelEditControl.cs:812 ..\LabelEdit\LabelEditControlM.cs:680
+#: ..\LabelEdit\LabelEditControlV2.cs:791
+msgid "Board W : "
+msgstr "Board W : "
+
+#: ..\LabelEdit\LabelEditControl.cs:402 ..\LabelEdit\LabelEditControlM.cs:270
+#: ..\LabelEdit\LabelEditControlV2.cs:381
+msgid "Save Bitmap"
+msgstr "Save Bitmap"
+
+#: ..\LabelEdit\LabelEditControl.cs:1434
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:311
+#: ..\LabelEdit\LabelEditControlV2.cs:1254
+msgid "Edit Template"
+msgstr "Edit Template"
+
+#: ..\LabelEdit\LabelEditControl.cs:1305
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:241
+#: ..\LabelEdit\LabelEditControlV2.cs:1184
+msgid "Bring Front"
+msgstr "Bring Front"
+
+#: ..\LabelEdit\LabelEditControl.cs:1502
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:347
+#: ..\LabelEdit\LabelEditControlV2.cs:1290
+msgid "Zoom Fit"
+msgstr "Zoom Fit"
+
+#: ..\LabelEdit\LabelEditControl.cs:431 ..\LabelEdit\LabelEditControl.cs:505
+#: ..\LabelEdit\LabelEditControl.cs:1124 ..\LabelEdit\LabelEditControlM.cs:299
+#: ..\LabelEdit\LabelEditControlM.cs:373
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:159
+#: ..\LabelEdit\LabelEditControlV2.cs:410
+#: ..\LabelEdit\LabelEditControlV2.cs:484
+#: ..\LabelEdit\LabelEditControlV2.cs:1094
+msgid "Load Binary"
+msgstr "Load Binary"
+
+#: ..\LabelEdit\LabelEditControl.cs:1270
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:221
+#: ..\LabelEdit\LabelEditControlV2.cs:1164
+msgid "Delete Selected Shape"
+msgstr "Delete Selected Shape"
+
+#: ..\LabelEdit\LabelEditControl.cs:1388
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:285
+#: ..\LabelEdit\LabelEditControlV2.cs:1228
+msgid "x8 Grid"
+msgstr "x8 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:1153
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:176
+#: ..\LabelEdit\LabelEditControlV2.cs:1111
+msgid "Exit"
+msgstr "Exit"
+
+#: ..\Treeview_Rearrange\Form1.cs:48
+msgid "Add Node"
+msgstr "Add Node"
+
+#: ..\LabelEdit\LabelEditControl.cs:443 ..\LabelEdit\LabelEditControl.cs:455
+#: ..\LabelEdit\LabelEditControlM.cs:311 ..\LabelEdit\LabelEditControlM.cs:323
+#: ..\LabelEdit\LabelEditControlV2.cs:422
+#: ..\LabelEdit\LabelEditControlV2.cs:434
+#: ..\LabelEdit\LabelEditControlV2.cs:917
+#: ..\LabelEdit\LabelEditControlV2.cs:929
+msgid "XML Shape File(*.xml) |*.xml"
+msgstr "XML Shape File(*.xml) |*.xml"
+
+#: ..\LabelEdit\LabelEditControl.cs:880 ..\LabelEdit\LabelEditControlM.cs:748
+#: ..\LabelEdit\LabelEditControlV2.cs:858
+msgid "Load Backgroung Image"
+msgstr "Load Backgroung Image"
+
+#: ..\LabelEdit\LabelEditControl.cs:1219
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:205
+#: ..\LabelEdit\LabelEditControlV2.cs:1148
+msgid "UnGroup"
+msgstr "UnGroup"
+
+#: ..\LabelEdit\LabelEditControl.cs:1367
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:273
+#: ..\LabelEdit\LabelEditControlV2.cs:1216
+msgid "x2 Grid"
+msgstr "x2 Grid"
+
+#: ..\LabelEdit\LabelEditControl.cs:421 ..\LabelEdit\LabelEditControl.cs:432
+#: ..\LabelEdit\LabelEditControl.cs:494 ..\LabelEdit\LabelEditControl.cs:506
+#: ..\LabelEdit\LabelEditControlM.cs:289 ..\LabelEdit\LabelEditControlM.cs:300
+#: ..\LabelEdit\LabelEditControlM.cs:362 ..\LabelEdit\LabelEditControlM.cs:374
+#: ..\LabelEdit\LabelEditControlV2.cs:400
+#: ..\LabelEdit\LabelEditControlV2.cs:411
+#: ..\LabelEdit\LabelEditControlV2.cs:473
+#: ..\LabelEdit\LabelEditControlV2.cs:485
+msgid "Binary Shape(*.sbin) |*.sbin"
+msgstr "Binary Shape(*.sbin) |*.sbin"
+
+#: ..\LabelEdit\LabelEditControl.cs:1480
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:335
+#: ..\LabelEdit\LabelEditControlV2.cs:1278
+msgid "Zoom Out"
+msgstr "Zoom Out"
+
+#: ..\LabelEdit\LabelEditControl.cs:1240
+msgid "Rectangle"
+msgstr ""
+
+#: ..\LabelEdit\LabelEditControl.cs:1233
+#: ..\LabelEdit\LabelEditControlM.Designer.cs:213
+#: ..\LabelEdit\LabelEditControlV2.cs:1156
+msgid "Clear Backgroud"
+msgstr "Clear Backgroud"

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN. -->
+<ev:SubscriptionList xmlns:ev="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16"                                                                 xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/"                                                                      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"                                                                                   xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16 ../schemas/LedmEvents.xsd                                 http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+  <dd:Version>
+    <dd:Revision>SVN.3295</dd:Revision>
+  </dd:Version>
+  <ev:Subscription>
+    <ev:SubscriptionId>1</ev:SubscriptionId>
+    <dd:RetryDurationInSeconds>0</dd:RetryDurationInSeconds>
+    <ev:EventList>
+       <dd:UnqualifiedEventCategory>ScanEvent</dd:UnqualifiedEventCategory>
+    </ev:EventList>
+    <ev:ClientAccessData>
+       <ev:ProtocolType>USBRaw</ev:ProtocolType>
+       <dd:USBInterface>FF#CC#00</dd:USBInterface>
+    </ev:ClientAccessData>
+  </ev:Subscription>
+</ev:SubscriptionList>

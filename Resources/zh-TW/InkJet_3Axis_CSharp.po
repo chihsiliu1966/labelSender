@@ -1,0 +1,1751 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2025-06-11 13:58:37+0800\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.5\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ..\BackPressureControl.cs:73 ..\BackPressureControl.Designer.cs:187
+#: ..\ModuleControl.cs:58 ..\ModuleControl.cs:62
+#: ..\ModuleControl.Designer.cs:380
+msgid "Overflow"
+msgstr "爆墨"
+
+#: ..\JettingProcessSinglePass.cs:62
+msgid "Width Offset"
+msgstr "寬度偏移"
+
+#: ..\JettingCommandPanel.cs:125
+msgid "Reset HW"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:93
+msgid "Bit Invert"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:119
+msgid "Offline"
+msgstr "離線"
+
+#: ..\JettingProcessScanning.cs:165 ..\JettingProcessScanning.cs:191
+msgid "(X)"
+msgstr ""
+
+#: ..\JettingCommandPanel.Designer.cs:111
+#, fuzzy
+msgid "MISC"
+msgstr "_離線_"
+
+#: ..\JettingProcessCommand.cs:87
+msgid "Please use Scanline Shift Ini to load Job(s)"
+msgstr "請使用 Scanline Shift Ini 載入作業"
+
+#: ..\StepMove.Designer.cs:550
+msgid "C Limit -"
+msgstr ""
+
+#: ..\BackPressureControl.cs:71 ..\MainInkTankControl.cs:90
+#: ..\PurgeControl.cs:139
+msgid "time"
+msgstr "時間"
+
+#: ..\ModuleControl.cs:51 ..\ModuleControl.cs:53
+#: ..\ModuleControl.Designer.cs:182 ..\ModuleControl.Designer.cs:344
+#, fuzzy
+msgid "delay s"
+msgstr "延後時間"
+
+#: ..\MotionInform.Designer.cs:351
+msgid "C Pos Abs"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:76 ..\JettingProcessScanning.Designer.cs:530
+msgid "Coverage"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:95 ..\JettingProcessImageInform.cs:97
+#: ..\JettingProcessScanning.cs:188
+msgid "Width"
+msgstr "寬"
+
+#: ..\InkJetControlData\JettingControlData.cs:258
+msgid "_MS_INIT_"
+msgstr "_等待初始化_"
+
+#: ..\MainInkTankStatus.Designer.cs:46
+#, fuzzy
+msgid "Main Tank1"
+msgstr "大墨瓶"
+
+#: ..\InkJetControlData\JettingControlData.cs:296
+msgid "Connect Problem"
+msgstr "連線有問題"
+
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:85
+msgid "Add Node"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:324
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:336
+msgid ":Not BMP format"
+msgstr ":不是 BMP 格式"
+
+#: ..\JettingHotFolderView.Designer.cs:275
+msgid "Details"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:75
+msgid "Parser Status"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:369
+msgid "C Pos Rel"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:101
+#, fuzzy
+msgid "Job Height mm"
+msgstr "工作高度"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:658
+#: ..\InkJetControlData\JettingControlniProcess.cs:928
+msgid "Move To Print Position"
+msgstr "移至列印位置"
+
+#: ..\Jog.Designer.cs:167
+msgid "Origin"
+msgstr ""
+
+#: ..\Jog.Designer.cs:119 ..\StepMove.Designer.cs:372
+msgid "Z-"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:282
+msgid "_MS_EXIT_"
+msgstr "_程式結束中_"
+
+#: ..\PositionDisplay.Designer.cs:96
+msgid "Rel"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:94 ..\StepMove.Designer.cs:268
+msgid "Y Limit +"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:977
+msgid "  + ExtraCopies:"
+msgstr " + 額外副本:"
+
+#: ..\JettingProcessScanning.Designer.cs:114 ..\TunePattern.Designer.cs:198
+msgid "Scan"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:686
+msgid "Watch Folder"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:109
+msgid "VersionInfo"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:30 ..\JettingProcessCommand.Designer.cs:135
+msgid "Job Process"
+msgstr "選檔"
+
+#: ..\InkJetControlData\CodeFileCeramicApplication.cs:40
+msgid " Ceramic Machine not exist!!"
+msgstr " 陶瓷機不存在!"
+
+#: ..\MaintainPassword.Designer.cs:61
+msgid "MaintainPassword"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:230
+msgid "Remove All Files"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:169 ..\JettingProcessScanning.cs:195
+msgid "(Y)"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:976
+msgid "DesiredPrintCopies:"
+msgstr "所需列印份數:"
+
+#: ..\splash\AnchorControlPropertyEdit.cs:20
+#, fuzzy
+msgid "Main"
+msgstr "大墨瓶"
+
+#: ..\JettingProcessScanning.cs:85
+#, fuzzy
+msgid "Start Position mm"
+msgstr "位移"
+
+#: ..\MainInkTankStatus.cs:38
+msgid "Main Tank"
+msgstr "大墨瓶"
+
+#: ..\PropertyPrintSetting.Designer.cs:56
+msgid "Application"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:236
+msgid "Changed"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:100 ..\JettingProcessScanning.Designer.cs:410
+msgid "Power"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:74 ..\StepMove.Designer.cs:246
+msgid "X Limit +"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:55
+msgid "Version Information"
+msgstr ""
+
+#: ..\PositionDisplay.Designer.cs:158
+msgid "Abs"
+msgstr ""
+
+#: ..\JettingProcessCeramic.Designer.cs:260
+msgid "Dry Run"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:268
+msgid "Ink filled go on"
+msgstr "請補充才能繼續列印"
+
+#: ..\InkJetControlData\JettingControlData.cs:261
+msgid "_MS_MISC_"
+msgstr "_離線_"
+
+#: ..\JettingProcessImageInform.cs:96
+#, fuzzy
+msgid "Height dpi"
+msgstr "高"
+
+#: ..\JettingProcessState.Designer.cs:62
+#: ..\splash\SplashScreenForm.Designer.cs:84
+msgid "Current Progress"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:98
+#: ..\JettingProcessImageInform.Designer.cs:167
+msgid "BPP"
+msgstr ""
+
+#: ..\Jog.Designer.cs:190 ..\StepMove.Designer.cs:506
+msgid "C+"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:203
+msgid "ZLimit H"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:317
+msgid "Ready"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:321
+msgid "96 x 96"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:87 ..\JettingProcessScanning.Designer.cs:499
+#: ..\TunePattern.Designer.cs:147
+msgid "Thickness"
+msgstr "厚度"
+
+#: ..\JettingProcessCeramic.Designer.cs:363
+msgid "IP"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:25
+msgid "PH Module"
+msgstr "噴頭模組"
+
+#: ..\JettingProcessScanning.cs:85 ..\JettingProcessScanning.Designer.cs:94
+#: ..\TunePattern.Designer.cs:168
+msgid "Start Position"
+msgstr "位移"
+
+#: ..\JettingProcessState.Designer.cs:149
+#, fuzzy
+msgid "Connect"
+msgstr "連線有問題"
+
+#: ..\MainInkTankControl.Designer.cs:53
+msgid "Pump"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:183
+msgid "XLimit H"
+msgstr ""
+
+#: ..\MonitorJobList5.cs:40 ..\MonitorJobListOrg.Designer.cs:227
+msgid "Index"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:119
+msgid "Remove"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:290
+msgid "Choose Columns..."
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:76
+msgid "Start End Config"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:307
+msgid "C"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:265
+msgid "Pane"
+msgstr ""
+
+#: ..\JettingProcessDropwatch.cs:26
+msgid "Jetting Frequency"
+msgstr "頻率"
+
+#: ..\ModuleControl.cs:56 ..\ModuleControl.cs:60
+#: ..\ModuleControl.Designer.cs:281
+msgid "Recirculate"
+msgstr "循環"
+
+#: ..\MonitorJobListOrg.Designer.cs:308
+msgid "Total"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:92
+#: ..\JettingProcessImageInform.Designer.cs:228
+msgid "Image Info"
+msgstr "影像資訊"
+
+#: ..\ReservoirControl.Designer.cs:75
+msgid "checkBox1"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:275
+#, fuzzy
+msgid "X Pos Pause"
+msgstr "暫停"
+
+#: ..\JettingProcessScanning.cs:11 ..\JettingProcessSinglePass.cs:10
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:443
+#: ..\InkJetControlData\JettingControlPublic.cs:264
+msgid ":Not Exist"
+msgstr ":不存在"
+
+#: ..\JettingProcessScanning.cs:173 ..\JettingProcessScanning.cs:199
+msgid "(Z)"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:140
+#, fuzzy
+msgid "Cycle Start"
+msgstr " 開始"
+
+#: ..\JettingProcessScanning.cs:98 ..\JettingProcessScanning.Designer.cs:381
+msgid "Mode"
+msgstr "模式"
+
+#: ..\AxisLimitState.Designer.cs:84 ..\StepMove.Designer.cs:574
+msgid "XLimit -"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:151 ..\JettingProcessCeramic.Designer.cs:184
+msgid "C axis RPM"
+msgstr "C軸轉速"
+
+#: ..\StepMove.Designer.cs:289
+msgid "Home A"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:86
+#, fuzzy
+msgid "Print Speed mm/s"
+msgstr "列印速度"
+
+#: ..\FlashPurgeControl.cs:117 ..\FlashPurgeControl.Designer.cs:178
+#: ..\JettingHotFolderView.Designer.cs:86 ..\MainInkTankControl.cs:91
+#: ..\MainInkTankControl.Designer.cs:129 ..\PurgeControl.cs:140
+#: ..\PurgeControl.Designer.cs:129 ..\StepMove.cs:454
+#: ..\StepMove.Designer.cs:212
+msgid "Stop"
+msgstr "停止"
+
+#: ..\JettingHotFolderView.Designer.cs:331
+msgid "toolStripButton1"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:175
+#, fuzzy
+msgid "Z Pos Pause"
+msgstr "暫停"
+
+#: ..\MotionInform.Designer.cs:360
+#, fuzzy
+msgid "C Pos Pause"
+msgstr "暫停"
+
+#: ..\JettingProcessCeramic.cs:13 ..\JettingProcessImageInform.cs:18
+#: ..\TunePattern.cs:22
+msgid "Not Exist"
+msgstr "不存在"
+
+#: ..\FlashPurgeControl.cs:120 ..\FlashPurgeControl.Designer.cs:141
+#, fuzzy
+msgid "Interval s"
+msgstr "間隔"
+
+#: ..\JettingProcessImageInform.Designer.cs:279 ..\TunePattern.Designer.cs:220
+#, fuzzy
+msgid "Job Height (mm)"
+msgstr "工作高度"
+
+#: ..\JettingHotFolderView.cs:239 ..\JettingHotFolderView.cs:250
+#: ..\JettingHotFolderView.cs:263
+msgid " In process"
+msgstr " 進行中"
+
+#: ..\MonitorJobList5.cs:100
+msgid "40"
+msgstr ""
+
+#: ..\ModuleControl.cs:59 ..\ModuleControl.Designer.cs:82
+msgid "Peripheral Service"
+msgstr "噴墨功能"
+
+#: ..\JettingHotFolderView.Designer.cs:105
+msgid "List View"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:120 ..\JettingCommandPanel.Designer.cs:99
+#: ..\JettingHotFolderView.Designer.cs:93 ..\PositionDisplay.Designer.cs:85
+msgid "Pause"
+msgstr "暫停"
+
+#: ..\PropertyPrintSetting.Designer.cs:123
+#, fuzzy
+msgid "Print Setting"
+msgstr "列印速度"
+
+#: ..\InkJetControlData\JettingControlData.cs:276
+msgid "_MS_STANDBY_"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:120 ..\JettingProcessCeramic.Designer.cs:164
+#: ..\ScanlineShiftForm.cs:58 ..\ScanlineShiftForm.Designer.cs:67
+msgid "Nozzle Distance Ini"
+msgstr "Nozzle Distance 描述檔"
+
+#: ..\PropertyPrintStatus.Designer.cs:45
+#, fuzzy
+msgid "Peripheral Status"
+msgstr "噴墨功能"
+
+#: ..\AxisLimitState.Designer.cs:114 ..\LogMessage.Designer.cs:112
+#: ..\StepMove.cs:452 ..\StepMove.Designer.cs:170
+msgid "Error"
+msgstr "錯誤"
+
+#: ..\PropertyPrintStatus.Designer.cs:65
+msgid "Motion Status"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:299
+msgid "PH"
+msgstr ""
+
+#: ..\Jog.Designer.cs:237 ..\StepMove.Designer.cs:319
+msgid "X+"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:123 ..\JettingCommandPanel.Designer.cs:157
+msgid "Init"
+msgstr "初始化"
+
+#: ..\InkJetControlData\JettingControlPublic.cs:269
+msgid "Ink Not filled abort"
+msgstr "墨水未填充中止"
+
+#: ..\StepMove.cs:450
+msgid "Speed"
+msgstr "速度"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:687
+#: ..\InkJetControlData\JettingControlniProcess.cs:884
+msgid " is pressed"
+msgstr " 被按下"
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:393 ..\LogMessage.Designer.cs:152
+msgid "Message"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:216
+msgid "Y Pos Rel"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:245
+msgid "TParser"
+msgstr ""
+
+#: ..\BackPressureControl.Designer.cs:91 ..\BackPressureControl.Designer.cs:130
+#: ..\BackPressureControl.Designer.cs:149
+#: ..\BackPressureControl.Designer.cs:168
+#: ..\BackPressureControl.Designer.cs:177
+#: ..\JettingProcessDropwatch.Designer.cs:47
+#: ..\JettingProcessDropwatch.Designer.cs:121
+#: ..\JettingProcessImageInform.Designer.cs:77
+#: ..\JettingProcessImageInform.Designer.cs:86
+#: ..\JettingProcessImageInform.Designer.cs:105
+#: ..\JettingProcessImageInform.Designer.cs:136
+#: ..\JettingProcessImageInform.Designer.cs:156
+#: ..\JettingProcessImageInform.Designer.cs:268
+#: ..\JettingProcessRefInform.Designer.cs:59
+#: ..\JettingProcessRefInform.Designer.cs:79
+#: ..\JettingProcessRefInform.Designer.cs:99
+#: ..\JettingProcessScanning.Designer.cs:103
+#: ..\JettingProcessScanning.Designer.cs:124
+#: ..\JettingProcessScanning.Designer.cs:134
+#: ..\JettingProcessScanning.Designer.cs:155
+#: ..\MainInkTankControl.Designer.cs:119 ..\ModuleControl.Designer.cs:191
+#: ..\ModuleControl.Designer.cs:260 ..\ModuleControl.Designer.cs:324
+#: ..\ModuleControl.Designer.cs:353 ..\PurgeControl.Designer.cs:96
+#: ..\StepMove.Designer.cs:340 ..\StepMove.Designer.cs:405
+#: ..\StepMove.Designer.cs:426 ..\StepMove.Designer.cs:436
+#: ..\StepMove.Designer.cs:446 ..\StepMove.Designer.cs:456
+#: ..\StepMove.Designer.cs:466 ..\StepMove.Designer.cs:476
+#: ..\StepMove.Designer.cs:496 ..\StepMove.Designer.cs:528
+#: ..\TunePattern.Designer.cs:229
+msgid "-1"
+msgstr ""
+
+#: ..\Jog.Designer.cs:62
+msgid "Jog"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:164 ..\JettingProcessCeramic.Designer.cs:400
+msgid "AC At XY1"
+msgstr "AC 在 XY1"
+
+#: ..\StepMove.cs:451 ..\StepMove.Designer.cs:192
+#, fuzzy
+msgid "Distance mm"
+msgstr "距離"
+
+#: ..\JettingProcessRefInform.Designer.cs:50
+msgid "PH DPI"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:410 ..\JettingProcessScanning.cs:581
+msgid "Customized"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:177 ..\JettingProcessScanning.cs:203
+msgid "(A)"
+msgstr ""
+
+#: ..\TunePattern.cs:40
+msgid "Print Tune Pattern"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:135 ..\JettingProcessCeramic.Designer.cs:322
+#: ..\JettingProcessScanning.cs:133 ..\JettingProcessScanning.Designer.cs:488
+msgid "Cup(s) Request"
+msgstr "杯子需求量"
+
+#: ..\Jog.Designer.cs:202 ..\StepMove.Designer.cs:517
+msgid "C-"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:236 ..\PositionDisplay.Designer.cs:52
+msgid "X"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:62
+#: ..\JettingProcessSinglePass.Designer.cs:163
+#, fuzzy
+msgid "Width Offset mm"
+msgstr "寬度偏移"
+
+#: ..\Notification\Notification.designer.cs:52
+msgid "Body goes here and here and here and here and here"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:348
+msgid ":BMP header different Height DPI"
+msgstr ":BMP header 不同高度 DPI"
+
+#: ..\JettingProcessScanning.cs:104 ..\JettingProcessScanning.Designer.cs:468
+#, fuzzy
+msgid "Off Delay mm"
+msgstr "延後關燈"
+
+#: ..\JettingProcessScanning.Designer.cs:177
+msgid "+1 Pass"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:871
+msgid " No File to be printed!!"
+msgstr " 沒有要列印的文件!"
+
+#: ..\MotionInform.Designer.cs:387
+#, fuzzy
+msgid "B Pos Pause"
+msgstr "暫停"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:759
+#: ..\InkJetControlData\JettingControlniProcess.cs:964
+msgid "(DesiredPrintCopies:"
+msgstr "(所需列印份數:"
+
+#: ..\ModuleControl.cs:50
+msgid "On time"
+msgstr "開啟時間"
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:434
+msgid "tabPage1"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:66
+msgid "bit Invert"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:281
+msgid "Band"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:147
+msgid "H dpi"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:158
+#, fuzzy
+msgid "Current State"
+msgstr ":不正確狀態"
+
+#: ..\PropertyPrintEngine.Designer.cs:66
+msgid "Parser Engine Info"
+msgstr ""
+
+#: ..\ModuleControl.cs:50 ..\ModuleControl.Designer.cs:334
+#, fuzzy
+msgid "On time s"
+msgstr "開啟時間"
+
+#: ..\JettingHotFolderView.cs:633 ..\JettingHotFolderView.Designer.cs:308
+msgid "Thumbnail Size"
+msgstr "縮圖"
+
+#: ..\LogMessage.Designer.cs:141
+msgid "Warning"
+msgstr ""
+
+#: ..\Jog.Designer.cs:260
+#, fuzzy
+msgid "Clean Position"
+msgstr "位移"
+
+#: ..\splash\AnchorPropertyEdit.Designer.cs:88
+msgid "AnchorPropertyEdit"
+msgstr ""
+
+#: ..\ReservoirControl.cs:38
+#, fuzzy
+msgid "Solenoid "
+msgstr "背壓閥"
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:238
+#, fuzzy
+msgid "Maintain"
+msgstr "大墨瓶"
+
+#: ..\Jog.Designer.cs:271
+#, fuzzy
+msgid "Cap Position"
+msgstr "位移"
+
+#: ..\BackPressureControl.cs:68 ..\BackPressureControl.Designer.cs:140
+msgid "kPa"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:353
+msgid ":BMP header different BPP"
+msgstr ":BMP header 不同的BPP"
+
+#: ..\StepMove.Designer.cs:330
+msgid "Home Y"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:266
+msgid "X Pos Rel"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:178
+#, fuzzy
+msgid "Image"
+msgstr "影像資訊"
+
+#: ..\TunePattern.cs:39
+msgid "Tune Pattern File"
+msgstr ""
+
+#: ..\JettingCommandPanel.Designer.cs:227
+msgid "Idle"
+msgstr ""
+
+#: ..\StepMove.cs:450 ..\StepMove.Designer.cs:160
+#, fuzzy
+msgid "Speed mm/s"
+msgstr "速度"
+
+#: ..\MotionInform.Designer.cs:225
+#, fuzzy
+msgid "Y Pos Pause"
+msgstr "暫停"
+
+#: ..\MotionInform.Designer.cs:116
+#, fuzzy
+msgid "A Pos Pause"
+msgstr "暫停"
+
+#: ..\JettingProcessCeramic.cs:42
+#: ..\InkJetControlData\CodeFileCeramicApplication.cs:39
+msgid "Ceramic Machine"
+msgstr "陶瓷機"
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:318
+msgid ": File incorrect!"
+msgstr ": 文件不正確!"
+
+#: ..\ScanlineShiftForm.cs:60 ..\ScanlineShiftForm.Designer.cs:101
+msgid "Band Stitching Mask"
+msgstr "刷與刷之間 Mask"
+
+#: ..\MaintainPassword.cs:12 ..\MaintainPassword.Designer.cs:51
+#: ..\ModuleControl.cs:54 ..\ModuleControl.Designer.cs:112
+msgid "Password"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:166
+msgid "Z Pos Rel"
+msgstr ""
+
+#: ..\jettingprintstatus.designer.cs:91
+msgid "Printing Status"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:245
+#, fuzzy
+msgid "Thumbnails"
+msgstr "縮圖"
+
+#: ..\JettingProcessRefInform.Designer.cs:110
+#, fuzzy
+msgid "Direction Reverse"
+msgstr "雙向"
+
+#: ..\JettingProcessImageInform.cs:94 ..\JettingProcessImageInform.cs:96
+#: ..\JettingProcessScanning.cs:162
+msgid "Height"
+msgstr "高"
+
+#: ..\Jog.Designer.cs:225 ..\StepMove.Designer.cs:278
+msgid "X-"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataHelper.cs:809
+msgid "Button Foreground color"
+msgstr ""
+
+#: ..\ModuleControl.cs:57 ..\ModuleControl.cs:61
+#: ..\ModuleControl.Designer.cs:202
+msgid "Heater"
+msgstr "加熱"
+
+#: ..\PropertyPrintSetting.Designer.cs:96
+#, fuzzy
+msgid "Print Mode Config"
+msgstr "列印模式"
+
+#: ..\JettingProcessCeramic.cs:341
+msgid "not valid value!"
+msgstr "無效值!"
+
+#: ..\JettingProcessCeramic.cs:62
+msgid "GeniJet Server"
+msgstr "GeniJet 伺服器"
+
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:92
+msgid "Remove Node"
+msgstr ""
+
+#: ..\Jog.Designer.cs:282
+#, fuzzy
+msgid "Flash Purge Position"
+msgstr "待機閃噴"
+
+#: ..\JettingProcessDropwatch.cs:25 ..\JettingProcessDropwatch.Designer.cs:112
+msgid "Copies"
+msgstr "副本"
+
+#: ..\PurgeControl.cs:136 ..\PurgeControl.cs:137 ..\PurgeControl.Designer.cs:53
+#: ..\PurgeControl.Designer.cs:118
+msgid "Purge"
+msgstr "擠墨"
+
+#: ..\JettingProcessScanning.cs:95 ..\JettingProcessScanning.Designer.cs:353
+msgid "UV Lamp"
+msgstr "UV 燈"
+
+#: ..\JettingProcessCommand.cs:29 ..\JettingProcessCommand.Designer.cs:145
+msgid "Tune Pattern"
+msgstr ""
+
+#: ..\JettingProcessCeramic.Designer.cs:222
+msgid "Pulse for Tigger"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:155 ..\JettingProcessCeramic.Designer.cs:382
+msgid "Jet Speed Hz"
+msgstr "噴射速度 Hz"
+
+#: ..\BackPressureControl.cs:72
+msgid "leakage"
+msgstr "洩壓"
+
+#: ..\JettingProcessScanning.cs:104
+msgid "Off Delay"
+msgstr "延後關燈"
+
+#: ..\JettingProcessScanning.cs:89 ..\JettingProcessScanning.Designer.cs:550
+msgid "Skip Band"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:279
+msgid "_MS_IDLE_"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:509 ..\TunePattern.Designer.cs:157
+#: ..\TunePattern.Designer.cs:177 ..\TunePattern.Designer.cs:187
+msgid "0"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:102
+msgid "On Delay"
+msgstr "延後開燈"
+
+#: ..\Jog.Designer.cs:178 ..\StepMove.Designer.cs:394
+msgid "A+"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:86
+msgid "Print Engine Info"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:143
+msgid "Pulse for Trigger"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:19 ..\TunePattern.cs:23
+msgid "Not Support"
+msgstr "不支援"
+
+#: ..\TunePattern.Designer.cs:311
+msgid "TunePattern"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:343
+msgid ":BMP header different Width DPI"
+msgstr ":BMP header 不同寬度 DPI"
+
+#: ..\PropertyPrintSetting.Designer.cs:106
+#: ..\PropertyPrintStatus.Designer.cs:95
+msgid "_PROP_ALL_"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:273
+msgid "ALimit H"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:285
+msgid "_MS_RUNNING_"
+msgstr "_忙碌中_"
+
+#: ..\MonitorJobListOrg.Designer.cs:254
+msgid "TJob"
+msgstr ""
+
+#: ..\BackPressureControl.cs:72 ..\BackPressureControl.Designer.cs:121
+#, fuzzy
+msgid "leakage s"
+msgstr "洩壓"
+
+#: ..\MonitorJobListOrg.Designer.cs:272
+#, fuzzy
+msgid "Scanline"
+msgstr "在線"
+
+#: ..\JettingProcessCommand.cs:32 ..\JettingProcessCommand.Designer.cs:124
+msgid "Waveform"
+msgstr "波型"
+
+#: ..\InkJetControlData\JettingControlDataHelper.cs:814
+msgid "Background Image File"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:121 ..\JettingCommandPanel.Designer.cs:87
+msgid "Online"
+msgstr "在線"
+
+#: ..\JettingProcessImageInform.cs:97
+#, fuzzy
+msgid "Width dpi"
+msgstr "寬"
+
+#: ..\JettingCommandPanel.cs:245
+msgid "Printer Engine Error: Please view 'Message'"
+msgstr "印表機引擎錯誤：請查看'Message'"
+
+#: ..\JettingProcessImageInform.cs:95
+msgid "Width mm (pixel)"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:86
+msgid "A"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:94
+msgid "Height mm (pixel)"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:336
+msgid "Flush"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:119 ..\FlashPurgeControl.Designer.cs:160
+#, fuzzy
+msgid "Duration s"
+msgstr "持續時間"
+
+#: ..\ScanlineShiftForm.cs:61 ..\ScanlineShiftForm.Designer.cs:118
+msgid "PH Stitching Mask"
+msgstr "PH與PH之間 Mask"
+
+#: ..\AxisLimitState.Designer.cs:213
+msgid "ALimit +"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:934
+msgid "Server Not Ready!! Cannot Print!!"
+msgstr "伺服器未準備好!無法列印!"
+
+#: ..\MotionInform.Designer.cs:125
+msgid "A Pos Rel"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:243
+msgid "ALimit -"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:636
+#: ..\InkJetControlData\JettingControlniProcess.cs:663
+msgid "Ceramic Machine Parameter is different!!!"
+msgstr "陶瓷機參數不同!!"
+
+#: ..\AxisLimitState.Designer.cs:65
+msgid "Motion State"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:25
+#, fuzzy
+msgid "PH Module dpi"
+msgstr "噴頭模組"
+
+#: ..\JettingProcessScanning.cs:80 ..\JettingProcessScanning.Designer.cs:166
+msgid "Print Pass"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:314
+msgid "48 x 48"
+msgstr ""
+
+#: ..\StepMove.cs:451
+msgid "Distance"
+msgstr "距離"
+
+#: ..\JettingProcessImageInform.Designer.cs:127
+msgid "W mm(pixel)"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:193
+msgid "Cancell Sending Job"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:181
+msgid "A Limit -"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:486
+msgid "Home C"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:15
+msgid ":Incorrect State"
+msgstr ":不正確狀態"
+
+#: ..\MonitorJobListOrg.Designer.cs:327
+msgid "label12"
+msgstr ""
+
+#: ..\ReservoirControl.cs:37 ..\ReservoirControl.Designer.cs:51
+msgid "Reservoir"
+msgstr "小墨瓶"
+
+#: ..\ReservoirControl.Designer.cs:121 ..\ReservoirControl.Designer.cs:155
+msgid "liquidContainerControl2"
+msgstr ""
+
+#: ..\BackPressureControl.cs:67 ..\BackPressureControl.Designer.cs:198
+#: ..\BackPressureControl.Designer.cs:209
+msgid "Pressure"
+msgstr "壓力"
+
+#: ..\JettingProcessScanning.cs:181 ..\JettingProcessScanning.cs:207
+msgid "(B)"
+msgstr ""
+
+#: ..\MainInkTankControl.cs:87 ..\MainInkTankControl.cs:88
+#: ..\MainInkTankControl.Designer.cs:81
+msgid "Ink Fill"
+msgstr "補墨"
+
+#: ..\JettingProcessSinglePass.cs:65
+#: ..\JettingProcessSinglePass.Designer.cs:234
+msgid "Single Pass Mode"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:177
+#, fuzzy
+msgid "Ceramic Print"
+msgstr "陶瓷機"
+
+#: ..\JettingCommandPanel.cs:122 ..\JettingCommandPanel.Designer.cs:144
+msgid "Resume"
+msgstr "繼續"
+
+#: ..\ReservoirControl.cs:37
+#, fuzzy
+msgid "Reservoir "
+msgstr "小墨瓶"
+
+#: ..\Jog.Designer.cs:155 ..\StepMove.Designer.cs:361
+msgid "Y+"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:267
+msgid "_MS_PRINT_PREPARE_"
+msgstr "_噴印模組處理_"
+
+#: ..\JettingHotFolderView.cs:635
+msgid "Listenning"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:134 ..\StepMove.Designer.cs:224
+msgid "Z Limit -"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:201
+#, fuzzy
+msgid "Bi direction"
+msgstr "雙向"
+
+#: ..\FlashPurgeControl.cs:114 ..\FlashPurgeControl.cs:115
+#: ..\FlashPurgeControl.Designer.cs:58 ..\FlashPurgeControl.Designer.cs:88
+msgid "Flash Purge"
+msgstr "待機閃噴"
+
+#: ..\PropertyPrintEngine.Designer.cs:106
+#, fuzzy
+msgid "Log Info"
+msgstr "影像資訊"
+
+#: ..\FlashPurgeControl.cs:120 ..\JettingProcessCommand.cs:31
+#: ..\JettingProcessCommand.Designer.cs:113
+msgid "Interval"
+msgstr "間隔"
+
+#: ..\JettingProcessCeramic.cs:139 ..\JettingProcessCeramic.Designer.cs:241
+msgid "Cup(s) To be printed"
+msgstr "杯子待列印量"
+
+#: ..\JettingProcessImageInform.Designer.cs:96
+msgid "H mm(pixel)"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:771
+msgid "CeramicCompletedPrintCopies:"
+msgstr "陶瓷完成列印副本:"
+
+#: ..\PropertyPrintSetting.Designer.cs:46
+#, fuzzy
+msgid "Waveform Config"
+msgstr "波型"
+
+#: ..\MotionInform.Designer.cs:186
+msgid "Y"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:255
+msgid "Gallery"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:67
+#: ..\JettingProcessSinglePass.Designer.cs:203
+#, fuzzy
+msgid "Minimum Gap mm"
+msgstr "最小距離"
+
+#: ..\JettingProcessRefInform.cs:23
+msgid "PlateWidth"
+msgstr "噴頭底板寬"
+
+#: ..\JettingHotFolderView.Designer.cs:112
+#, fuzzy
+msgid "Thumb View"
+msgstr "縮圖"
+
+#: ..\MainInkTankStatus.cs:38
+#, fuzzy
+msgid "Main Tank "
+msgstr "大墨瓶"
+
+#: ..\JettingProcessScanning.cs:102 ..\JettingProcessScanning.Designer.cs:439
+#, fuzzy
+msgid "On Delay mm"
+msgstr "延後開燈"
+
+#: ..\JettingProcessCeramic.cs:118 ..\JettingProcessCeramic.Designer.cs:123
+#: ..\JettingProcessScanning.cs:137 ..\JettingProcessScanning.Designer.cs:323
+msgid "Ceramic Mode"
+msgstr "陶瓷模式"
+
+#: ..\StepMove.Designer.cs:86
+msgid "Step"
+msgstr ""
+
+#: ..\Jog.Designer.cs:107 ..\StepMove.Designer.cs:350
+msgid "A-"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:91
+msgid "Motion Version"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:264
+msgid "_MS_PRINT_STOP_"
+msgstr "_噴印模組靜止_"
+
+#: ..\InkJetControlData\JettingControlData.cs:270
+msgid "_MS_PRINT_PRINTING_"
+msgstr "_噴印模組列印中_"
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:353
+msgid "Motion"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:22
+msgid "Dir Rev"
+msgstr ""
+
+#: ..\TemperatureStatus.cs:23
+msgid "Head"
+msgstr "噴頭"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:866
+msgid " File to be printed!!"
+msgstr " 文件要列印!"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:760
+#: ..\InkJetControlData\JettingControlniProcess.cs:965
+msgid ", Sent:"
+msgstr ", 發送:"
+
+#: ..\JettingProcessRefInform.cs:24
+msgid "Unit Nozzle"
+msgstr "每刷 Nozzle 數"
+
+#: ..\JettingProcessScanning.cs:185 ..\JettingProcessScanning.cs:211
+msgid "(C)"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:772
+msgid " == DesiredPrintCopies:"
+msgstr " == 所需列印份數:"
+
+#: ..\JettingProcessScanning.cs:87
+#, fuzzy
+msgid "Thickness mm"
+msgstr "厚度"
+
+#: ..\JettingProcessScanning.cs:86
+msgid "Print Speed"
+msgstr "列印速度"
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:213
+msgid "Drop Watch"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:299
+msgid "Home X"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:84
+msgid "Module Information"
+msgstr ""
+
+#: ..\TemperatureStatus.Designer.cs:91
+msgid "Head Temp."
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:61
+msgid "Start Sensor To PH"
+msgstr "噴頭與啟動傳感器距離"
+
+#: ..\ScanlineShiftForm.Designer.cs:144
+#, fuzzy
+msgid "ScanlineShiftForm"
+msgstr "Scanline Shift 描述檔"
+
+#: ..\AxisLimitState.Designer.cs:283
+msgid "BLimit H"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataHelper.cs:808
+msgid "Button Background color"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:82
+msgid "Pritn Engine Version"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:110 ..\JettingProcessCommand.cs:28
+#: ..\JettingProcessCommand.Designer.cs:85 ..\TunePattern.Designer.cs:285
+msgid "Print"
+msgstr "列印"
+
+#: ..\JettingCommandPanel.cs:124 ..\JettingCommandPanel.Designer.cs:170
+msgid "Standby"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:63
+#: ..\JettingProcessSinglePass.Designer.cs:145
+#, fuzzy
+msgid "Height Offset mm"
+msgstr "高度偏移"
+
+#: ..\JettingProcessSinglePass.cs:61 ..\JettingProcessSinglePass.Designer.cs:69
+#, fuzzy
+msgid "Start Sensor To PH mm"
+msgstr "噴頭與啟動傳感器距離"
+
+#: ..\MotionInform.Designer.cs:157
+msgid "Z Pos Abs"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:223
+msgid "BLimit +"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:193
+msgid "YLimit H"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:520
+msgid "Media"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:288
+msgid "_MS_ERROR_"
+msgstr "_錯誤_"
+
+#: ..\AxisLimitState.Designer.cs:253
+msgid "BLimit -"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:121 ..\FlashPurgeControl.Designer.cs:189
+msgid "Flash After Purge"
+msgstr "擠墨後閃噴"
+
+#: ..\PropertyPrintEngine.Designer.cs:123
+#, fuzzy
+msgid "Print Engine"
+msgstr "列印模式"
+
+#: ..\VersionInfo.Designer.cs:64
+msgid "ParserVersion"
+msgstr ""
+
+#: ..\BackPressureControl.cs:71 ..\BackPressureControl.Designer.cs:101
+#: ..\MainInkTankControl.cs:90 ..\MainInkTankControl.Designer.cs:110
+#: ..\PurgeControl.cs:139 ..\PurgeControl.Designer.cs:107
+#, fuzzy
+msgid "time s"
+msgstr "時間"
+
+#: ..\JettingProcessSinglePass.cs:63
+msgid "Height Offset"
+msgstr "高度偏移"
+
+#: ..\ModuleControl.cs:51 ..\ModuleControl.cs:53
+msgid "delay"
+msgstr "延後時間"
+
+#: ..\BackPressureControl.cs:69 ..\BackPressureControl.Designer.cs:159
+msgid "Slope"
+msgstr "斜率"
+
+#: ..\JettingProcessImageInform.cs:101
+msgid "Job Height"
+msgstr "工作高度"
+
+#: ..\JettingProcessSinglePass.cs:67
+msgid "Minimum Gap"
+msgstr "最小距離"
+
+#: ..\AxisLimitState.Designer.cs:104 ..\StepMove.Designer.cs:257
+msgid "Y Limit -"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:714
+#: ..\InkJetControlData\JettingControlniProcess.cs:911
+msgid " Start"
+msgstr " 開始"
+
+#: ..\InkJetControlData\JettingControlData.cs:255
+msgid "_MS_NONE_"
+msgstr "_尚未連結完成_"
+
+#: ..\PropertyPrintSetting.Designer.cs:66
+msgid "HW Config"
+msgstr ""
+
+#: ..\Jog.Designer.cs:131 ..\StepMove.Designer.cs:383
+msgid "Y-"
+msgstr ""
+
+#: ..\ModuleControl.cs:52 ..\ModuleControl.Designer.cs:270
+msgid "degree"
+msgstr "度"
+
+#: ..\TemperatureStatus.cs:21 ..\TemperatureStatus.Designer.cs:50
+msgid "Temperature"
+msgstr "溫度"
+
+#: ..\StepMove.cs:453 ..\StepMove.Designer.cs:561
+msgid "Abs Move"
+msgstr "絕對移動"
+
+#: ..\MainInkTankStatus.Designer.cs:73
+msgid "T1"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:504
+msgid ": Received!"
+msgstr ": 已收到!"
+
+#: ..\JettingProcessSinglePass.Designer.cs:242
+#: ..\JettingProcessSinglePass.Designer.cs:253
+msgid "Active"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:202
+msgid "A limit +"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:85
+msgid "Director Status"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:396
+msgid "B Pos Rel"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:114 ..\JettingProcessScanning.Designer.cs:333
+msgid "Right"
+msgstr "右"
+
+#: ..\Jog.Designer.cs:215
+msgid "Limit"
+msgstr ""
+
+#: ..\TunePattern.Designer.cs:114
+msgid "Select Tune Pattern"
+msgstr ""
+
+#: ..\FlashPurgeControl.Designer.cs:131
+#, fuzzy
+msgid "count"
+msgstr "次數"
+
+#: ..\PropertyPrintEngine.Designer.cs:96
+#, fuzzy
+msgid "Peripheral Engine Info"
+msgstr "噴墨功能"
+
+#: ..\JettingProcessScanning.cs:70 ..\JettingProcessScanning.Designer.cs:189
+msgid "Speed Up"
+msgstr ""
+
+#: ..\BackPressureControl.cs:91
+msgid " kPa"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:99
+#: ..\JettingProcessImageInform.Designer.cs:289 ..\TunePattern.cs:37
+#: ..\TunePattern.Designer.cs:264
+msgid "Color Mode"
+msgstr "Color 模式"
+
+#: ..\JettingProcessRefInform.Designer.cs:70
+#, fuzzy
+msgid "PrintNozzle"
+msgstr "每刷 Nozzle 數"
+
+#: ..\splash\SplashScreenForm.Designer.cs:155
+#, fuzzy
+msgid "GeniJet"
+msgstr "GeniJet 伺服器"
+
+#: ..\TemperatureStatus.Designer.cs:81
+msgid "Temp. Ctrl."
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:634
+msgid "Folder Listener Utility"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:220
+msgid "Remove Selected Files"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:106
+msgid "Printing Infomation"
+msgstr ""
+
+#: ..\TunePattern.Designer.cs:126
+msgid "File"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:131 ..\JettingProcessCeramic.Designer.cs:342
+msgid "Cup(s) printed"
+msgstr "杯子印刷量"
+
+#: ..\MotionInform.Designer.cs:378
+msgid "B Pos Abs"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:107 ..\JettingProcessScanning.Designer.cs:343
+msgid "Left"
+msgstr "左"
+
+#: ..\StepMove.Designer.cs:309
+msgid "Home Z"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:330
+msgid "B"
+msgstr ""
+
+#: ..\JettingProcessDropwatch.cs:26 ..\JettingProcessDropwatch.Designer.cs:57
+#, fuzzy
+msgid "Jetting Frequency Hz"
+msgstr "頻率"
+
+#: ..\JettingProcessRefInform.cs:23 ..\JettingProcessRefInform.Designer.cs:90
+#, fuzzy
+msgid "PlateWidth mm"
+msgstr "噴頭底板寬"
+
+#: ..\JettingProcessImageInform.Designer.cs:116
+msgid "V dpi"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:66
+#: ..\JettingProcessSinglePass.Designer.cs:184
+#, fuzzy
+msgid "Interval Length mm"
+msgstr "間隔長度"
+
+#: ..\PropertyPrintEngine.Designer.cs:56
+msgid "Director Engine Info"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:118
+msgid "Count"
+msgstr "次數"
+
+#: ..\Notification\Notification.designer.cs:65
+msgid "title goes here"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:46
+msgid "All"
+msgstr ""
+
+#: ..\InkJetControlData\CodeFile4.cs:78
+msgid "Disconnecting:"
+msgstr "斷開連線:"
+
+#: ..\ReservoirControl.cs:38
+msgid "Solenoid"
+msgstr "背壓閥"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:613
+#: ..\InkJetControlData\JettingControlniProcess.cs:851
+msgid " is running!! Press OFFLINE to disable"
+msgstr " 正在運行!按下“離線”停止"
+
+#: ..\PropertyPrintEngine.Designer.cs:76
+msgid "Motion Engine Info"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:55 ..\PropertyPrintStatus.Designer.cs:111
+#, fuzzy
+msgid "Print Status"
+msgstr "列印速度"
+
+#: ..\TemperatureStatus.cs:22
+msgid "Controller"
+msgstr "溫控器"
+
+#: ..\JettingHotFolderView.Designer.cs:210
+msgid "Add Files..."
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:195
+msgid "Single Pass"
+msgstr ""
+
+#: ..\ModuleControl.Designer.cs:125
+#, fuzzy
+msgid "Auto Ink Pump"
+msgstr "自動補墨"
+
+#: ..\MonitorJobListOrg.Designer.cs:290
+msgid "Unit"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:84
+#, fuzzy
+msgid "Print Speed(mm)"
+msgstr "列印速度"
+
+#: ..\VersionInfo.Designer.cs:73
+#, fuzzy
+msgid "Peripheral Version"
+msgstr "噴墨功能"
+
+#: ..\ModuleControl.cs:52
+#, fuzzy
+msgid "degree °C"
+msgstr "度"
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:753
+#: ..\InkJetControlData\JettingControlniProcess.cs:958
+msgid "File cannot be printed!! Stop Process!!"
+msgstr "文件無法列印!停止進程!"
+
+#: ..\JettingProcessState.Designer.cs:131
+msgid "Machine State"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.Designer.cs:172
+msgid "ForcePD"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:263
+#, fuzzy
+msgid "JobStart"
+msgstr " 開始"
+
+#: ..\ModuleControl.cs:55 ..\ModuleControl.cs:63
+msgid "Auto Ink Fill"
+msgstr "自動補墨"
+
+#: ..\JettingProcessSinglePass.cs:60 ..\JettingProcessSinglePass.Designer.cs:88
+msgid "Background Times"
+msgstr "列印次數"
+
+#: ..\JettingHotFolderView.cs:188
+msgid "Finish Sending Job:"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:33 ..\JettingProcessCommand.Designer.cs:74
+#: ..\TunePattern.Designer.cs:296
+msgid "Set Parameter"
+msgstr "設定參數"
+
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:148
+msgid "Edit  GUI Property"
+msgstr ""
+
+#: ..\Jog.Designer.cs:143 ..\StepMove.Designer.cs:415
+msgid "Z+"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:207
+msgid "Y Pos Abs"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:107
+msgid "A Pos Abs"
+msgstr ""
+
+#: ..\ScanlineShiftForm.cs:59 ..\ScanlineShiftForm.Designer.cs:84
+msgid "Cup Mask"
+msgstr "瓷杯 Mask"
+
+#: ..\StepMove.Designer.cs:539
+msgid "C limit +"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:119 ..\JettingProcessCeramic.Designer.cs:144
+#: ..\JettingProcessScanning.cs:141 ..\JettingProcessScanning.Designer.cs:292
+#: ..\ScanlineShiftForm.cs:57 ..\ScanlineShiftForm.Designer.cs:58
+msgid "Scanline Shift Ini"
+msgstr "Scanline Shift 描述檔"
+
+#: ..\AxisLimitState.Designer.cs:293
+msgid "CLimit H"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:145 ..\TunePattern.Designer.cs:209
+msgid "Advance"
+msgstr ""
+
+#: ..\Notification\Notification.designer.cs:85
+msgid "EDGE Shop Flag Notification"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:124 ..\StepMove.Designer.cs:235
+msgid "Z Limit +"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:805
+#: ..\InkJetControlData\JettingControlniProcess.cs:1006
+msgid " Finished!!!"
+msgstr " 完成的!"
+
+#: ..\VersionInfo.Designer.cs:100
+#, fuzzy
+msgid "Director Version"
+msgstr "雙向"
+
+#: ..\FlashPurgeControl.cs:119
+msgid "Duration"
+msgstr "持續時間"
+
+#: ..\jettingprintstatus.designer.cs:80
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:139
+#: ..\splash\AnchorPropertyEdit.Designer.cs:79
+msgid "PropertyGridToolBar"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:233
+msgid "CLimit +"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:136
+msgid "Z"
+msgstr ""
+
+#: ..\BackPressureControl.cs:70 ..\BackPressureControl.Designer.cs:111
+msgid "Intercept"
+msgstr "截距"
+
+#: ..\AxisLimitState.Designer.cs:263
+msgid "CLimit -"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:269
+#, fuzzy
+msgid "No Job In process"
+msgstr " 進行中"
+
+#: ..\Jog.Designer.cs:249
+#, fuzzy
+msgid "Print Position"
+msgstr "位移"
+
+#: ..\JettingProcessScanning.cs:67
+msgid "Bi Direction"
+msgstr "雙向"
+
+#: ..\InkJetControlData\JettingControlPublic.cs:266
+msgid "Tank Level Is Low!!Please Refill!!"
+msgstr "大墨瓶液位低!請補充!!"
+
+#: ..\InkJetControlData\JettingControlData.cs:273
+msgid "_MS_PRINT_PAUSE_"
+msgstr "_噴印模組暫停_"
+
+#: ..\JettingProcessCeramic.cs:147 ..\JettingProcessCeramic.Designer.cs:212
+msgid "A axis angle"
+msgstr "A軸角度"
+
+#: ..\JettingProcessScanning.cs:73
+msgid "+1Pass"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:267
+msgid "Tank Level Is Low!! Please Refill to con't print!!!"
+msgstr "大墨瓶液位低!請補充才能繼續列印!"
+
+#: ..\InkJetControlData\JettingControlPublic.cs:265
+msgid ":Not support"
+msgstr ":不支持"
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:159
+#, fuzzy
+msgid "Scanning Mode"
+msgstr "列印模式"
+
+#: ..\JettingProcessSinglePass.cs:66
+msgid "Interval Length"
+msgstr "間隔長度"
+
+#: ..\JettingProcessImageInform.cs:100
+#: ..\JettingProcessImageInform.Designer.cs:312 ..\TunePattern.cs:38
+#: ..\TunePattern.Designer.cs:275
+msgid "Print Mode"
+msgstr "列印模式"
+
+#: ..\MotionInform.Designer.cs:257
+msgid "X Pos abs"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:86
+#, fuzzy
+msgid "Interval Config"
+msgstr "間隔長度"
+
+#: ..\JettingProcessScanning.cs:100
+msgid "Power %"
+msgstr ""
+
+#~ msgid "Abort"
+#~ msgstr "取消"

@@ -1,0 +1,701 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PdfRasterization\n"
+"POT-Creation-Date: 2022-05-21 18:50:48+0800\n"
+"PO-Revision-Date: 2022-05-21 18:50+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Language ko-KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+"Language: ko-KR\n"
+
+#: ..\MainForm.Designer.cs:217
+msgid "Word Template"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1078
+msgid "0"
+msgstr ""
+
+#: ..\Main\RipForm.cs:812
+msgid "User Abort Save As File"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:122 ..\PageRangeForm.Designer.cs:82
+msgid "OK"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:228
+msgid "Rotation:"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:348
+msgid "Export bitmaps"
+msgstr ""
+
+#: ..\PageRangeForm.Designer.cs:64
+msgid "End page:"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:71
+msgid "Vertical:"
+msgstr ""
+
+#: ..\PageRangeForm.Designer.cs:111
+msgid "Show Range of Pages"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:518
+msgid "Get Text"
+msgstr ""
+
+#: ..\Main\RipForm.cs:952
+#, csharp-format
+msgid "Keywords: {0}"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:860
+msgid "Office 2010 - Black"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:66
+msgid "Match case"
+msgstr ""
+
+#: ..\Main\RipForm.cs:241
+msgid "Threshold"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:269
+msgid "Preview and print the document"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:124
+msgid "Horizontal"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:228
+msgid "Word 97 - 2003"
+msgstr ""
+
+#: ..\StandardRemotePrintEngineContainer.Designer.cs:52
+msgid "toolStrip1"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:534
+msgid "Select everything"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:404 ..\PdfRasterizationControl.Designer.cs:551
+msgid "Coordinates:"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:347 ..\PdfRasterizationControl.Designer.cs:391
+msgid "Zoom:"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:255
+msgid "Save As"
+msgstr ""
+
+#: ..\PdfPageControl.cs:59 ..\PdfRasterizationControl.cs:59
+#: ..\Main\RipForm.cs:1010
+msgid ","
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:230 ..\PdfRasterizationControl.Designer.cs:244
+msgid "Rotate Current Page"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:194 ..\PdfRasterizationControl.Designer.cs:201
+msgid "&Render to Bitmaps"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:129
+msgid "Search"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:156 ..\PdfRasterizationControl.Designer.cs:161
+#: ..\Main\RipForm.Designer.cs:260
+msgid "E&xit"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:134
+msgid "Vertical"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:117 ..\PdfRasterizationControl.Designer.cs:122
+msgid "&File"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:879
+msgid "Office 2007 - Blue"
+msgstr ""
+
+#: ..\ProdunctionRecordControl.cs:123 ..\ProdunctionRecordControl.cs:143
+#: ..\ProdunctionRecordControl.cs:165 ..\ProdunctionRecordControl.cs:185
+#: ..\ProdunctionRecordControl.cs:205
+msgid " End:Take {0}s"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:256
+msgid "Offset X:"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:284
+msgid "Offset Y:"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:512
+msgid "Go To"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:110
+msgid "Find &Next"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:274 ..\PdfRasterizationControl.Designer.cs:295
+#: ..\Main\RipForm.cs:959
+msgid "Information"
+msgstr ""
+
+#: ..\StandardRemotePrintEngineContainer.Designer.cs:71
+msgid "送圖"
+msgstr ""
+
+#: ..\PrintPageForm.Designer.cs:49
+msgid "PrintPageForm"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:147
+msgid "Editing"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:494
+msgid "Find"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:485
+msgid "Set as default value"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:398 ..\PdfRasterizationControl.Designer.cs:545
+msgid "(page)"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1181
+msgid "Load Pdf Print System Config Ini FileL{0}"
+msgstr ""
+
+#: ..\Main\RipForm.cs:957
+#, csharp-format
+msgid "Modified Date: {0}"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:239
+msgid "Find add-ins for other file formats"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:507 ..\PdfRasterizationControl.Designer.cs:481
+msgid "Rotate Right"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1156
+msgid "As A server"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:487 ..\PdfRasterizationControl.Designer.cs:456
+msgid "Fit Best"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:175 ..\PdfRasterizationControl.Designer.cs:182
+msgid "&Tools"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:336
+msgid "Recent Document 1"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:410 ..\PdfRasterizationControl.Designer.cs:557
+msgid "(coordinates)"
+msgstr ""
+
+#: ..\Main\RipForm.cs:245
+msgid "PDF"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:519
+msgid "Get Text From Current Page"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:291
+msgid "Quick Print"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:497
+msgid "Show Toolbar"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:174 ..\Main\RipForm.Designer.cs:250
+msgid "Save Job"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:232
+msgid "Delete Current Page"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:437 ..\PdfRasterizationControl.Designer.cs:379
+msgid ">"
+msgstr ""
+
+#: ..\Main\RipForm.cs:954
+#, csharp-format
+msgid "Subject: {0}"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:450
+msgid "Create new theme colors..."
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:257 ..\PdfRasterizationControl.Designer.cs:271
+msgid "Rotate 270°"
+msgstr ""
+
+#: ..\PageRangeForm.cs:24 ..\Main\RipForm.Designer.cs:550
+msgid "1"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1047
+msgid "No PDF File"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:165 ..\Main\RipForm.Designer.cs:245
+msgid "Open Job"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:441
+msgid "Colors"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:503
+msgid "Replace"
+msgstr ""
+
+#: ..\Main\RipForm.cs:777
+msgid "User Abort Save File"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:463
+msgid "Some other option"
+msgstr ""
+
+#: ..\StandardRemotePrintEngineContainer.Designer.cs:82
+msgid "開始列印"
+msgstr ""
+
+#: ..\Main\RipForm.cs:953
+#, csharp-format
+msgid "Producer: {0}"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:428
+msgid "Style set"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:268
+msgid "Job"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1148 ..\Main\RipForm.cs:1151
+msgid "Print Max Width"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:457 ..\PdfRasterizationControl.Designer.cs:421
+msgid "-"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:897
+msgid "Office 2007 - Silver"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:190
+msgid "Save Job as"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:869
+msgid "Sparkle - Blue"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:195
+msgid "Save a copy of the document"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:888
+msgid "System"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:543
+msgid "Select Text"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:90
+msgid "Margin:"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:283
+msgid "Show range of pages"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:88
+msgid "Highlight all matches"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:182 ..\PdfRasterizationControl.Designer.cs:189
+msgid "&Find"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:113
+msgid "Orientation"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:167
+msgid "Scale X:"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:200
+msgid "Scale Y:"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:206 ..\PdfRasterizationControl.Designer.cs:213
+msgid "Cut margins when printing"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:915
+msgid "Office 2007 - Black"
+msgstr ""
+
+#: ..\PDFForm.Designer.cs:52
+msgid "PDFForm"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:305
+msgid "Test"
+msgstr ""
+
+#: ..\Main\RipForm.cs:240
+msgid "Dither in Range"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:477 ..\PdfRasterizationControl.Designer.cs:446
+msgid "Fit Height"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:971
+msgid "270 degree"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:133 ..\PageRangeForm.Designer.cs:93
+#: ..\PrintMultiplePagesForm.Designer.cs:156
+msgid "Cancel"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:352
+msgid "Recent Document 3"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:419
+msgid "Change Styles"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1176
+msgid "PdfPrintSystemConfig File:{0} Not Exist"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:243 ..\PdfRasterizationControl.Designer.cs:257
+msgid "Rotate 90°"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:906
+msgid "Office 2003"
+msgstr ""
+
+#: ..\Main\RipForm.cs:955
+#, csharp-format
+msgid "Title: {0}"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:236 ..\PdfRasterizationControl.Designer.cs:250
+msgid "Rotate 0°"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:124 ..\PdfRasterizationControl.Designer.cs:129
+msgid "&Open"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:427 ..\PdfRasterizationControl.Designer.cs:369
+msgid "<"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:511 ..\Main\RipForm.Designer.cs:526
+msgid "400"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:792
+msgid "Theme"
+msgstr ""
+
+#: ..\ProdunctionRecordControl.cs:131 ..\ProdunctionRecordControl.cs:136
+#: ..\ProdunctionRecordControl.cs:151 ..\ProdunctionRecordControl.cs:157
+#: ..\ProdunctionRecordControl.cs:173 ..\ProdunctionRecordControl.cs:178
+#: ..\ProdunctionRecordControl.cs:193 ..\ProdunctionRecordControl.cs:198
+msgid " start"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:1096
+msgid "tabPage3"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:1075
+msgid "tabPage2"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:1022 ..\Main\RipForm.Designer.cs:1115
+msgid "tabPage1"
+msgstr ""
+
+#: ..\Main\RipForm.cs:866
+msgid "User Abort Open File"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:62
+#: ..\PrintMultiplePagesForm.Designer.cs:81
+msgid "2"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:851
+msgid "Office 2010 - Silver"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:52
+msgid "Horizontal:"
+msgstr ""
+
+#: ..\PrintMultiplePagesForm.Designer.cs:100
+msgid "5"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:213 ..\PdfRasterizationControl.Designer.cs:220
+msgid "Shrink to margins when printing"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:250
+msgid "Other Formats"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:138
+msgid "Start"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:156 ..\Main\RipForm.Designer.cs:240
+msgid "New Job"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:404
+msgid "ribbonButtonList1"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:319
+msgid "Exit Ribbon Demo"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1161
+msgid "Server IP"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:328
+msgid "Ribbon Demo Options"
+msgstr ""
+
+#: ..\Form1.Designer.cs:39
+msgid "Form1"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:439
+msgid "Rip"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:447 ..\PdfRasterizationControl.Designer.cs:411
+msgid "+"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1164
+msgid "Center to Zero Edge"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1148 ..\Main\RipForm.cs:1151 ..\Main\RipForm.cs:1156
+#: ..\Main\RipForm.cs:1161 ..\Main\RipForm.cs:1164
+msgid "System Setting"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:289 ..\PdfRasterizationControl.Designer.cs:311
+msgid "Transfrom PDF"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:842
+msgid "Office 2010 - Blue"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:47
+msgid "Find:"
+msgstr ""
+
+#: ..\Main\RipForm.cs:951
+#, csharp-format
+msgid "Creator: {0}"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:1284
+msgid "Pdf Print"
+msgstr ""
+
+#: ..\StandardRemotePrintEngineContainer.Designer.cs:61
+msgid "機器初始化"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:552
+msgid "Select text with similar format"
+msgstr ""
+
+#: ..\Main\RipForm.cs:247
+msgid "Modbus"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:316
+msgid "Bpp"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:508
+msgid "Show Bookmarks"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:77
+msgid "Match whole word"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:264 ..\MainForm.Designer.cs:280
+#: ..\PdfPageControl.Designer.cs:283 ..\PrintMultiplePagesForm.Designer.cs:144
+msgid "Print"
+msgstr ""
+
+#: ..\Main\RipForm.cs:1159
+msgid "Port"
+msgstr ""
+
+#: ..\PdfRasterizationControl.Designer.cs:571
+msgid "Rip Page"
+msgstr ""
+
+#: ..\SearchForm.Designer.cs:99
+msgid "Find &Previous"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:66
+msgid "Horizontal DPI:"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:497 ..\PdfRasterizationControl.Designer.cs:471
+msgid "Rotate Left"
+msgstr ""
+
+#: ..\Main\RipForm.cs:239
+msgid "Dither"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:311
+msgid "Close"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:325 ..\PdfPageControl.Designer.cs:392
+#: ..\PdfRasterizationControl.Designer.cs:349
+#: ..\PdfRasterizationControl.Designer.cs:539
+msgid "Page:"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:467 ..\PdfRasterizationControl.Designer.cs:436
+msgid "Fit Width"
+msgstr ""
+
+#: ..\ExportBitmapsForm.Designer.cs:95
+msgid "Vertical DPI:"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:1044 ..\Main\RipForm.Designer.cs:1050
+#: ..\Main\RipForm.Designer.cs:1056
+msgid "toolStripStatusLabel1"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:143 ..\PdfRasterizationControl.Designer.cs:148
+#: ..\PrintMultiplePagesForm.Designer.cs:177
+msgid "Print Multiple Pages"
+msgstr ""
+
+#: ..\PdfPageControl.Designer.cs:250 ..\PdfRasterizationControl.Designer.cs:264
+msgid "Rotate 180°"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:472
+msgid "Fonts"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:525
+msgid "Select"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:396
+msgid "Styles"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:344
+msgid "Recent Document 2"
+msgstr ""
+
+#: ..\PageRangeForm.Designer.cs:46
+msgid "Start page:"
+msgstr ""
+
+#: ..\Main\RipForm.cs:246
+msgid "Prt"
+msgstr ""
+
+#: ..\Main\RipForm.cs:956
+#, csharp-format
+msgid "Create Date: {0}"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:576
+msgid "Ribbon Demo Form"
+msgstr ""
+
+#: ..\Main\SetupForm.Designer.cs:49
+msgid "SetupForm"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:302 ..\PdfPageControl.Designer.cs:136
+#: ..\PdfRasterizationControl.Designer.cs:141
+msgid "Print Preview"
+msgstr ""
+
+#: ..\MainForm.Designer.cs:206
+msgid "Word Document"
+msgstr ""
+
+#: ..\Main\RipForm.Designer.cs:702
+msgid "Job Control"
+msgstr ""
+
+#: ..\Main\RipForm.cs:950
+#, csharp-format
+msgid "Author: {0}"
+msgstr ""

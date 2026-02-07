@@ -1,0 +1,604 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Axuno.TextTemplating</name>
+    </assembly>
+    <members>
+        <member name="M:Axuno.TextTemplating.ITemplateRenderer.RenderAsync(System.String,System.Object,System.String,System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Renders a text template.
+            </summary>
+            <param name="templateName">The template name</param>
+            <param name="model">An optional model object that is used in the template.</param>
+            <param name="cultureName">Culture name. Uses the <see cref="P:System.Globalization.CultureInfo.CurrentUICulture"/> if not specified</param>
+            <param name="globalContext">A dictionary which can be used to import global objects to the template</param>
+            <returns>Returns the rendered text template.</returns>
+        </member>
+        <member name="T:Axuno.TextTemplating.ITypeList">
+            <summary>
+            A shortcut for <see cref="T:Axuno.TextTemplating.ITypeList`1"/> to use object as base type.
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.ITypeList`1">
+            <summary>
+            Extends <see cref="T:System.Collections.Generic.IList`1"/> to add restriction a specific base type.
+            </summary>
+            <typeparam name="TBaseType">Base Type of <see cref="T:System.Type"/>s in this list</typeparam>
+        </member>
+        <member name="M:Axuno.TextTemplating.ITypeList`1.Add``1">
+            <summary>
+            Adds a type to list.
+            </summary>
+            <typeparam name="T">Type</typeparam>
+        </member>
+        <member name="M:Axuno.TextTemplating.ITypeList`1.TryAdd``1">
+            <summary>
+            Adds a type to list if it's not already in the list.
+            </summary>
+            <typeparam name="T">Type</typeparam>
+        </member>
+        <member name="M:Axuno.TextTemplating.ITypeList`1.Contains``1">
+            <summary>
+            Checks if a type exists in the list.
+            </summary>
+            <typeparam name="T">Type</typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.ITypeList`1.Remove``1">
+            <summary>
+            Removes a type from list
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="T:Axuno.TextTemplating.StringExtensions">
+            <summary>
+            Extension methods for String class.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.EnsureEndsWith(System.String,System.Char,System.StringComparison)">
+            <summary>
+            Adds a char to end of given string if it does not ends with the char.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.EnsureStartsWith(System.String,System.Char,System.StringComparison)">
+            <summary>
+            Adds a char to beginning of given string if it does not starts with the char.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.IsNullOrEmpty(System.String)">
+            <summary>
+            Indicates whether this string is null or an System.String.Empty string.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.IsNullOrWhiteSpace(System.String)">
+            <summary>
+            indicates whether this string is null, empty, or consists only of white-space characters.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.Left(System.String,System.Int32)">
+            <summary>
+            Gets a substring of a string from beginning of the string.
+            </summary>
+            <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="str"/> is null</exception>
+            <exception cref="T:System.ArgumentException">Thrown if <paramref name="len"/> is bigger that string's length</exception>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.NormalizeLineEndings(System.String)">
+            <summary>
+            Converts line endings in the string to <see cref="P:System.Environment.NewLine"/>.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.NthIndexOf(System.String,System.Char,System.Int32)">
+            <summary>
+            Gets index of nth occurrence of a char in a string.
+            </summary>
+            <param name="str">source string to be searched</param>
+            <param name="c">Char to search in the source string</param>
+            <param name="n">Count of the occurrence</param>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.RemovePostFix(System.String,System.String[])">
+            <summary>
+            Removes first occurrence of the given postfixes from end of the given string.
+            </summary>
+            <param name="str">The string.</param>
+            <param name="postFixes">one or more postfix.</param>
+            <returns>Modified string or the same string if it has not any of given postfixes</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.RemovePostFix(System.String,System.StringComparison,System.String[])">
+            <summary>
+            Removes first occurrence of the given postfixes from end of the given string.
+            </summary>
+            <param name="str">The string.</param>
+            <param name="comparisonType">String comparison type</param>
+            <param name="postFixes">one or more postfix.</param>
+            <returns>Modified string or the same string if it has not any of given postfixes</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.RemovePreFix(System.String,System.String[])">
+            <summary>
+            Removes first occurrence of the given prefixes from beginning of the given string.
+            </summary>
+            <param name="str">The string.</param>
+            <param name="preFixes">one or more prefix.</param>
+            <returns>Modified string or the same string if it has not any of given prefixes</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.RemovePreFix(System.String,System.StringComparison,System.String[])">
+            <summary>
+            Removes first occurrence of the given prefixes from beginning of the given string.
+            </summary>
+            <param name="str">The string.</param>
+            <param name="comparisonType">String comparison type</param>
+            <param name="preFixes">one or more prefix.</param>
+            <returns>Modified string or the same string if it has not any of given prefixes</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ReplaceFirst(System.String,System.String,System.String,System.StringComparison)">
+            <summary>
+            Replaces the first occurrence of the search string
+            </summary>
+            <param name="str"></param>
+            <param name="search"></param>
+            <param name="replace"></param>
+            <param name="comparisonType"></param>
+            <returns>Replaces the first occurrence of the search string and returns the result.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.Right(System.String,System.Int32)">
+            <summary>
+            Gets a substring of a string from end of the string.
+            </summary>
+            <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="str"/> is null</exception>
+            <exception cref="T:System.ArgumentException">Thrown if <paramref name="len"/> is bigger that string's length</exception>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.Split(System.String,System.String)">
+            <summary>
+            Uses string.Split method to split given string by given separator.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.Split(System.String,System.String,System.StringSplitOptions)">
+            <summary>
+            Uses string.Split method to split given string by given separator.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.SplitToLines(System.String)">
+            <summary>
+            Uses string.Split method to split given string by <see cref="P:System.Environment.NewLine"/>.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.SplitToLines(System.String,System.StringSplitOptions)">
+            <summary>
+            Uses string.Split method to split given string by <see cref="P:System.Environment.NewLine"/>.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToCamelCase(System.String,System.Boolean)">
+            <summary>
+            Converts PascalCase string to camelCase string.
+            </summary>
+            <param name="str">String to convert</param>
+            <param name="useCurrentCulture">set true to use current culture. Otherwise, invariant culture will be used.</param>
+            <returns>camelCase of the string</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToSentenceCase(System.String,System.Boolean)">
+            <summary>
+            Converts given PascalCase/camelCase string to sentence (by splitting words by space).
+            Example: "ThisIsSampleSentence" is converted to "This is a sample sentence".
+            </summary>
+            <param name="str">String to convert.</param>
+            <param name="useCurrentCulture">set true to use current culture. Otherwise, invariant culture will be used.</param>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToKebabCase(System.String,System.Boolean)">
+            <summary>
+            Converts given PascalCase/camelCase string to kebab-case.
+            </summary>
+            <param name="str">String to convert.</param>
+            <param name="useCurrentCulture">set true to use current culture. Otherwise, invariant culture will be used.</param>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToSnakeCase(System.String)">
+            <summary>
+            Converts given PascalCase/camelCase string to snake case.
+            Example: "ThisIsSampleSentence" is converted to "this_is_a_sample_sentence".
+            https://github.com/npgsql/npgsql/blob/dev/src/Npgsql/NameTranslation/NpgsqlSnakeCaseNameTranslator.cs#L51
+            </summary>
+            <param name="str">String to convert.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToEnum``1(System.String)">
+            <summary>
+            Converts string to enum value.
+            </summary>
+            <typeparam name="T">Type of enum</typeparam>
+            <param name="value">String value to convert</param>
+            <returns>Returns enum object</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToEnum``1(System.String,System.Boolean)">
+            <summary>
+            Converts string to enum value.
+            </summary>
+            <typeparam name="T">Type of enum</typeparam>
+            <param name="value">String value to convert</param>
+            <param name="ignoreCase">Ignore case</param>
+            <returns>Returns enum object</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToMd5(System.String)">
+            <summary>
+            Gets the <see cref="T:System.Security.Cryptography.MD5"/> hash for a string.
+            </summary>
+            <param name="str"></param>
+            <returns>The <see cref="T:System.Security.Cryptography.MD5"/> hash for the string.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.ToPascalCase(System.String,System.Boolean)">
+            <summary>
+            Converts camelCase string to PascalCase string.
+            </summary>
+            <param name="str">String to convert</param>
+            <param name="useCurrentCulture">set true to use current culture. Otherwise, invariant culture will be used.</param>
+            <returns>PascalCase of the string</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.Truncate(System.String,System.Int32)">
+            <summary>
+            Gets a substring of a string from beginning of the string if it exceeds maximum length.
+            </summary>
+            <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="str"/> is null</exception>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.TruncateFromBeginning(System.String,System.Int32)">
+            <summary>
+            Gets a substring of a string from Ending of the string if it exceeds maximum length.
+            </summary>
+            <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="str"/> is null</exception>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.TruncateWithPostfix(System.String,System.Int32)">
+            <summary>
+            Gets a substring of a string from beginning of the string if it exceeds maximum length.
+            It adds a "..." postfix to end of the string if it's truncated.
+            Returning string can not be longer than maxLength.
+            </summary>
+            <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="str"/> is null</exception>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.TruncateWithPostfix(System.String,System.Int32,System.String)">
+            <summary>
+            Gets a substring of a string from beginning of the string if it exceeds maximum length.
+            It adds given <paramref name="postfix"/> to end of the string if it's truncated.
+            Returning string can not be longer than maxLength.
+            </summary>
+            <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="str"/> is null</exception>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.GetBytes(System.String)">
+            <summary>
+            Converts given string to a byte array using <see cref="P:System.Text.Encoding.UTF8"/> encoding.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.StringExtensions.GetBytes(System.String,System.Text.Encoding)">
+            <summary>
+            Converts given string to a byte array using the given <paramref name="encoding"/>
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.TemplateContentProvider">
+            <summary>
+            Template content provider
+            </summary>
+            <remarks>
+            Inject as transient
+            </remarks>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateDefinition.#ctor(System.String,System.Type,System.Boolean,System.String,System.String)">
+            <summary>
+            CTOR.
+            </summary>
+            <param name="name"></param>
+            <param name="localizationResource"></param>
+            <param name="isLayout"></param>
+            <param name="layout"></param>
+            <param name="defaultCultureName"></param>
+        </member>
+        <member name="F:Axuno.TextTemplating.TemplateDefinition.MaxNameLength">
+            <summary>
+            The maximum length allowed for a template name.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.Name">
+            <summary>
+            Gets the template name.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.IsLayout">
+            <summary>
+            Returns <see langword="true"/> if the template is a layout template, else <see langword="false"/>
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.Layout">
+            <summary>
+            Gets or sets the layout to use for this template.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.IsInlineLocalized">
+            <summary>
+            If <see langword="true"/> the virtual path targets a template file,
+            if <see langword="false"/> the virtual path targets a directory, which should contain template files with the culture name (e.g. "en.tpl").
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.LocalizationResource">
+            <summary>
+            Gets or sets the localization resource type to use for this template.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.DefaultCultureName">
+            <summary>
+            Gets the default culture name.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.Item(System.String)">
+            <summary>
+            Gets or sets a key-value of the <see cref="P:Axuno.TextTemplating.TemplateDefinition.Properties"/> dictionary.
+            </summary>
+            <param name="name">The name of the property.</param>
+            <returns>
+            Returns the value in the <see cref="P:Axuno.TextTemplating.TemplateDefinition.Properties"/> dictionary by given index,
+            or <see langword="null"/> if the given index is not present in the <see cref="P:Axuno.TextTemplating.TemplateDefinition.Properties"/> dictionary.
+            </returns>
+        </member>
+        <member name="P:Axuno.TextTemplating.TemplateDefinition.Properties">
+            <summary>
+            Can be used to get or set custom properties for this template.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateDefinition.WithProperty(System.String,System.Object)">
+            <summary>
+            Sets a property in the <see cref="P:Axuno.TextTemplating.TemplateDefinition.Properties"/> dictionary.
+            This is a shortcut for nested calls on this object.
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.TemplateDefinitionManager">
+            <summary>
+            Temple definition manager
+            </summary>
+            <remarks>
+            Inject as singleton
+            </remarks>
+        </member>
+        <member name="T:Axuno.TextTemplating.TemplateDefinitionProvider">
+            <summary>
+            Template definition provider abstract class.
+            </summary>
+            <remarks>
+            Inject derived classes as transient.
+            </remarks>
+        </member>
+        <member name="T:Axuno.TextTemplating.TemplateRenderer">
+            <summary>
+            Template renderer.
+            </summary>
+            <remarks>
+            Inject as transient.
+            </remarks>
+        </member>
+        <member name="F:Axuno.TextTemplating.TemplateRenderer.TemplateContentProvider">
+            <summary>
+            Gets the <see cref="T:Axuno.TextTemplating.ITemplateContentProvider"/>.
+            </summary>
+        </member>
+        <member name="F:Axuno.TextTemplating.TemplateRenderer.TemplateDefinitionManager">
+            <summary>
+            Gets the <see cref="T:Axuno.TextTemplating.ITemplateDefinitionProvider"/>.
+            </summary>
+        </member>
+        <member name="F:Axuno.TextTemplating.TemplateRenderer.StringLocalizerFactory">
+            <summary>
+            Gets the <see cref="T:Microsoft.Extensions.Localization.IStringLocalizerFactory"/>.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateRenderer.#ctor(Axuno.TextTemplating.ITemplateContentProvider,Axuno.TextTemplating.ITemplateDefinitionManager,Microsoft.Extensions.Localization.IStringLocalizerFactory)">
+            <summary>
+            Creates a new instance of a <see cref="T:Axuno.TextTemplating.TemplateRenderer"/> class.
+            </summary>
+            <param name="templateContentProvider"></param>
+            <param name="templateDefinitionManager"></param>
+            <param name="stringLocalizerFactory"></param>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateRenderer.RenderAsync(System.String,System.Object,System.String,System.Collections.Generic.Dictionary{System.String,System.Object})">
+            <summary>
+            Renders a text template.
+            </summary>
+            <param name="templateName">The template name</param>
+            <param name="model">An optional model object that is used in the template.</param>
+            <param name="cultureName">Culture name. Uses the <see cref="P:System.Globalization.CultureInfo.CurrentUICulture"/> if not specified</param>
+            <param name="globalContext">A dictionary which can be used to import global objects to the template</param>
+            <returns>Returns the rendered text template.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateRenderer.RenderInternalAsync(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Object)">
+            <summary>
+            Renders a text template.
+            </summary>
+            <param name="templateName">The template name</param>
+            <param name="model">An optional model object that is used in the template.</param>
+            <param name="globalContext">A dictionary which can be used to import global objects to the template</param>
+            <returns>Returns the rendered text template.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateRenderer.RenderSingleTemplateAsync(Axuno.TextTemplating.TemplateDefinition,System.Collections.Generic.Dictionary{System.String,System.Object},System.Object)">
+            <summary>
+            Renders a text template.
+            </summary>
+            <param name="templateDefinition">The template definition</param>
+            <param name="globalContext">A dictionary which can be used to import global objects to the template</param>
+            <param name="model">An optional model object that is used in the template.</param>
+            <returns>Returns the rendered text template.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateRenderer.RenderTemplateContentWithScribanAsync(Axuno.TextTemplating.TemplateDefinition,System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Object)">
+            <summary>
+            Renders a text template with Scriban.
+            </summary>
+            <param name="templateDefinition">The template definition</param>
+            <param name="templateContent">The template content</param>
+            <param name="globalContext">A dictionary which can be used to import global objects to the template</param>
+            <param name="model">An optional model object that is used in the template.</param>
+            <returns>Returns the rendered text template.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.TemplateRenderer.CreateScribanTemplateContext(Axuno.TextTemplating.TemplateDefinition,System.Collections.Generic.Dictionary{System.String,System.Object},System.Object)">
+            <summary>
+            Creates a new Scriban <see cref="T:Scriban.TemplateContext"/>.
+            </summary>
+            <param name="templateDefinition">The <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.</param>
+            <param name="globalContext">The global context.</param>
+            <param name="model">The model to render the template.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Axuno.TextTemplating.TextTemplatingOptions">
+            <summary>
+            Class for options applied to text templating.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.TextTemplatingOptions.#ctor">
+            <summary>
+            CTOR.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TextTemplatingOptions.DefinitionProviders">
+            <summary>
+            Gets a <see cref="T:Axuno.TextTemplating.ITypeList"/> of <see cref="T:Axuno.TextTemplating.ITemplateDefinitionProvider"/>s.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.TextTemplatingOptions.ContentContributors">
+            <summary>
+            Gets a <see cref="T:Axuno.TextTemplating.ITypeList"/> of <see cref="T:Axuno.TextTemplating.ITemplateContentContributor"/>s.
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.TypeList">
+            <summary>
+            A shortcut for <see cref="T:Axuno.TextTemplating.TypeList`1"/> to use object as base type.
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.TypeList`1">
+            <summary>
+            Extends <see cref="T:System.Collections.Generic.List`1"/> to add restriction a specific base type.
+            </summary>
+            <typeparam name="TBaseType">Base Type of <see cref="T:System.Type"/>s in this list</typeparam>
+        </member>
+        <member name="P:Axuno.TextTemplating.TypeList`1.Count">
+            <summary>
+            Gets the count.
+            </summary>
+            <value>The count.</value>
+        </member>
+        <member name="P:Axuno.TextTemplating.TypeList`1.IsReadOnly">
+            <summary>
+            Gets a value indicating whether this instance is read only.
+            </summary>
+            <value><c>true</c> if this instance is read only; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Axuno.TextTemplating.TypeList`1.Item(System.Int32)">
+            <summary>
+            Gets or sets the <see cref="T:System.Type"/> at the specified index.
+            </summary>
+            <param name="index">Index.</param>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.#ctor">
+            <summary>
+            Creates a new <see cref="T:Axuno.TextTemplating.TypeList`1"/> object.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Add``1">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Add(System.Type)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Insert(System.Int32,System.Type)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.IndexOf(System.Type)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Contains``1">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Contains(System.Type)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Remove``1">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Remove(System.Type)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.RemoveAt(System.Int32)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.Clear">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.CopyTo(System.Type[],System.Int32)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.TypeList`1.GetEnumerator">
+            <inheritdoc/>
+        </member>
+        <member name="M:Axuno.TextTemplating.VirtualFiles.FileInfoExtensions.ReadAsStringAsync(Microsoft.Extensions.FileProviders.IFileInfo,System.Text.Encoding)">
+            <summary>
+            Reads file content as string using the given <paramref name="encoding"/>.
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory">
+            <summary>
+            Localized template content reader factory
+            </summary>
+            <remarks>
+            Inject as singleton
+            </remarks>
+        </member>
+        <member name="P:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory.VirtualFileProvider">
+            <summary>
+            Gets the <see cref="T:Microsoft.Extensions.FileProviders.IFileProvider"/>.
+            </summary>
+        </member>
+        <member name="P:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory.ReaderCache">
+            <summary>
+            Gets the reader cache.
+            </summary>
+        </member>
+        <member name="F:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory.SyncObj">
+            <summary>
+            The <see cref="T:System.Threading.SemaphoreSlim"/> synchronization object.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory.#ctor(Microsoft.Extensions.FileProviders.IFileProvider)">
+            <summary>
+            CTOR.
+            </summary>
+            <param name="virtualFileProvider">The <see cref="T:Microsoft.Extensions.FileProviders.IFileProvider"/> to use.</param>
+        </member>
+        <member name="M:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory.CreateAsync(Axuno.TextTemplating.TemplateDefinition)">
+            <summary>
+            Gets the <see cref="T:Axuno.TextTemplating.VirtualFiles.ILocalizedTemplateContentReader"/> for the <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.
+            </summary>
+            <param name="templateDefinition">The <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.</param>
+            <returns>The <see cref="T:Axuno.TextTemplating.VirtualFiles.ILocalizedTemplateContentReader"/> for the <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.</returns>
+        </member>
+        <member name="M:Axuno.TextTemplating.VirtualFiles.LocalizedTemplateContentReaderFactory.CreateInternalAsync(Axuno.TextTemplating.TemplateDefinition)">
+            <summary>
+            Gets the <see cref="T:Axuno.TextTemplating.VirtualFiles.ILocalizedTemplateContentReader"/> for the <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.
+            </summary>
+            <param name="templateDefinition">The <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.</param>
+            <returns>The <see cref="T:Axuno.TextTemplating.VirtualFiles.ILocalizedTemplateContentReader"/> for the <see cref="T:Axuno.TextTemplating.TemplateDefinition"/>.</returns>
+        </member>
+        <member name="T:Axuno.TextTemplating.VirtualFiles.SemaphoreSlimExtensions.DisposeAction">
+            <summary>
+            This class can be used to provide an action when
+            Dispose method is called.
+            </summary>
+        </member>
+        <member name="M:Axuno.TextTemplating.VirtualFiles.SemaphoreSlimExtensions.DisposeAction.#ctor(System.Action)">
+            <summary>
+            Creates a new <see cref="T:Axuno.TextTemplating.VirtualFiles.SemaphoreSlimExtensions.DisposeAction"/> object.
+            </summary>
+            <param name="action">Action to be executed when this object is disposed.</param>
+        </member>
+        <member name="M:Axuno.TextTemplating.VirtualFiles.SemaphoreSlimExtensions.DisposeAction.Dispose">
+            <summary>
+            Invokes the <see cref="T:System.Action"/>.
+            </summary>
+        </member>
+        <member name="T:Axuno.TextTemplating.VirtualFiles.VirtualFileTemplateContentContributor">
+            <summary>
+            Virtual file template content contributor
+            </summary>
+            <remarks>
+            Inject as transient
+            </remarks>
+        </member>
+    </members>
+</doc>

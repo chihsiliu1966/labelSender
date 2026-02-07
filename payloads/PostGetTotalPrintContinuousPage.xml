@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ompcap:OemsiMediapathFunc xmlns:ompcap="http://www.hp.com/schemas/imaging/con/ledm/oemsimediapathcap/2008/03/21">
+<ompcap:CmdCode>2</ompcap:CmdCode>
+<ompcap:Result>0</ompcap:Result>
+<ompcap:InputParam type="string">OEM_TOTAL_PRINTER_PAGE_COUNT</ompcap:InputParam>
+<ompcap:OutputParam type="sint32">1043</ompcap:OutputParam>
+</ompcap:OemsiMediapathFunc>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<io:Profile xmlns:io="http://www.hp.com/schemas/imaging/con/ledm/iomgmt/2008/11/30" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:wifi="http://www.hp.com/schemas/imaging/con/wifi/2009/06/26" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation=" http://www.hp.com/schemas/imaging/con/ledm/iomgmt/2008/11/30 ../../schemas/IoMgmt.xsd http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../../schemas/dd/DataDictionaryMasterLEDM.xsd">
+<io:AdapterProfile>
+<io:EthProfile>
+<io:EnergyEfficientEthernet>disabled</io:EnergyEfficientEthernet>
+</io:EthProfile>
+</io:AdapterProfile>
+</io:Profile>

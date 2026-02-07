@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<secdyn:SecurityDyn 
+      xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/securitydyn/2008/02/01 ../schemas/SecurityDyn.xsd"
+      xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/"
+      xmlns:secdyn="http://www.hp.com/schemas/imaging/con/ledm/securitydyn/2008/02/01"
+      xmlns:security="http://www.hp.com/schemas/imaging/con/security/2009/02/11"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dd:Version>
+    <dd:Revision>SVN-IPG-LEDM.1142</dd:Revision>
+    <dd:Date>2017-02-07</dd:Date>
+  </dd:Version>
+  <secdyn:EncryptionStrength>high</secdyn:EncryptionStrength>
+  <secdyn:OpenSSLFIPSState>disabled</secdyn:OpenSSLFIPSState>
+</secdyn:SecurityDyn>

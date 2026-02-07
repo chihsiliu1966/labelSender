@@ -1,0 +1,9 @@
+Group,name,interval,color,method1,url1,filename1,xpath1,method2,url2,filename2,xpath2,method3,url3,filename3,xpath3
+,Open Mech Session,,0xFEEEFC,POST,/OemsiMediapath/Mech/Session,,,,,,,,,,
+,Get Mech Session Status,,0xFEEEFC,GET,/OemsiMediapath/Mech/Session/1,,//ompdyn:MechStatus,,,,,,,,
+,Get Mech Session Output,,0xFEEEFC,GET,/OemsiMediapath/Mech/Session/1,,//ompdyn:MechOutput0,,,,,,,,
+,Close Mech Session,,0xFEEEFC,DELETE,/OemsiMediapath/Mech/Session/1,,,,,,,,,,
+,Check the Wiper Sled Web Remaining,,0xC3DBDC,PUT,/OemsiMediapath/Mech/Session/1,checkSled_PutPayload.xml,,,,,,,,,
+,Eject the Wiper Sled,,0xC3DBDC,PUT,/OemsiMediapath/Mech/Session/1,ejectSled_PutPayload.xml,,,,,,,,,
+,Install the Wiper Sled,,0xC3DBDC,PUT,/OemsiMediapath/Mech/Session/1,installSled_PutPayload.xml,,,,,,,,,
+,Calibrate the Wiper Sled,,0xC3DBDC,PUT,/OemsiMediapath/Mech/Session/1,calibrateSled_PutPayload.xml,,,,,,,,,

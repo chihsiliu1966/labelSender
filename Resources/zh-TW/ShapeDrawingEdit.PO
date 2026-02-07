@@ -1,0 +1,1335 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ShapeDrawingEdit\n"
+"POT-Creation-Date: 2026-01-27 16:59:13+0800\n"
+"PO-Revision-Date: 2025-10-25 00:52+0800\n"
+"Last-Translator: EMAIL@ADDRESS\n"
+"Language-Team: Language zh-TW\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+#: ..\Shapes\Group.cs:477
+msgid "Show Border"
+msgstr "顯示邊框"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:496
+msgid "Output ICC"
+msgstr "輸出ICC"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:378
+msgid "Auto Update Count"
+msgstr "自動更新"
+
+#: ..\Shapes\ShapeElement.cs:658
+msgid "Left resize Mode"
+msgstr "左調整大小模式"
+
+#: ..\Shapes\Barcode2.cs:252
+msgid "編碼文字"
+msgstr "編碼文字"
+
+#: ..\Shapes\SimpleTextBox.cs:60
+msgid "Text of the textbox"
+msgstr "文本框的內本"
+
+#: ..\Shapes\ImageBox.cs:170 ..\Shapes\ImageBoxTemplate.cs:113
+msgid "Set/Unset image as transparent"
+msgstr "將圖像設置/取消設置為透明"
+
+#: ..\Shapes\ShapeElement.cs:1202
+msgid "形狀填滿"
+msgstr "形狀填滿"
+
+#: ..\Shapes\ShapeElement.cs:1126
+#, fuzzy
+msgid "Shape Color"
+msgstr "專色"
+
+#: ..\Shapes\Barcode.cs:311 ..\Shapes\Barcode2.cs:175
+#: ..\Shapes\BarcodeZinNet.cs:619
+msgid "背景顏色"
+msgstr "背景顏色"
+
+#: ..\Controls\DrawingBoard.cs:3595
+msgid "ExportToMChMemBmSIMD:No Shape Information"
+msgstr "ExportToMChMemBmSIMD：無形狀信息"
+
+#: ..\Forms\RichTextBoxForm.cs:362
+msgid "Left Alignment"
+msgstr "左對齊"
+
+#: ..\Shapes\ShapeElement.cs:1285
+msgid "Center of gradient color to focus"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:1011
+#, fuzzy
+msgid "Barcode Orientation"
+msgstr "輸出方向"
+
+#: ..\Shapes\Group.cs:70
+msgid "Mirror of the shapes on Y axis"
+msgstr "Y 軸上形狀的鏡像"
+
+#: ..\Shapes\ShapeElement.cs:265
+msgid "By Color"
+msgstr "以顏色"
+
+#: ..\Shapes\Group.cs:126
+msgid "Group Zoom value on X axis"
+msgstr ""
+
+#: ..\Controls\DrawingBoard.cs:3978
+#: ..\Controls\BoardBackup\DrawingBoard.cs:3325
+msgid "Ellipse/Circle"
+msgstr "橢圓/圓"
+
+#: ..\Shapes\Group.cs:187
+msgid "Overridden EndColorPosition"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:365 ..\Shapes\Barcode2.cs:212
+msgid "Security Level"
+msgstr "安全等級"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:38
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:57
+msgid "1 Bit/Plane"
+msgstr ""
+
+#: ..\Controls\ToolStripColorPicker.cs:126
+msgid ""
+"The text that appears as a tooltip (the color name will be render  "
+"automatically if defined to do so."
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:523 ..\Shapes\ShapeElement.cs:546
+msgid "Order"
+msgstr "順序"
+
+#: ..\Shapes\Barcode.cs:121 ..\Shapes\Barcode2.cs:49
+#: ..\Shapes\BarcodeZinNet.cs:479
+msgid "條碼型式"
+msgstr "條碼型式"
+
+#: ..\Shapes\Group.cs:450
+msgid "Pen Width"
+msgstr "筆寬"
+
+#: ..\Shapes\ShapeElement.cs:1413
+msgid "Zoom value of the group at x coordinate"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:481 ..\Forms\RichTextBoxForm.cs:352
+#: ..\Forms\SimpleTextForm.cs:451
+msgid "Background Color"
+msgstr "背景顏色"
+
+#: ..\Shapes\ShapeElement.cs:1038
+msgid "中心X(mm)"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:805 ..\ColorQRCode\ColorQrCode.cs:854
+#: ..\ColorQRCode\ColorQrCode.cs:888 ..\ColorQRCode\ColorQrCode.cs:950
+#: ..\ColorQRCode\ColorQrCode.cs:988 ..\ColorQRCode\ColorQrCode.cs:1011
+msgid "Standard"
+msgstr "標準"
+
+#: ..\Shapes\ShapeElement.cs:601
+msgid "Indicates whether shape generates corner name for each corner or not"
+msgstr "指示它是否是閉合形狀"
+
+#: ..\Shapes\Polygon.cs:42
+msgid "Region of the polygon"
+msgstr ""
+
+#: ..\Shapes\SimpleTextBox.cs:139
+msgid "Font"
+msgstr "字體"
+
+#: ..\Shapes\SimpleTextBox.cs:120 ..\Shapes\SimpleTextBox.cs:139
+msgid ""
+"Specifies whether the text in the object is left-aligned, right-aligned, "
+"centered, or justified"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:273
+msgid "Spot Capability?"
+msgstr "可變動?"
+
+#: ..\Controls\ToolStripColorPicker.cs:107
+msgid "Value indicating whether to render the color name to the tool tip text."
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:334 ..\Shapes\Barcode.cs:112
+#: ..\Shapes\BarcodeZinNet.cs:398 ..\Shapes\ImageBox.cs:161
+#: ..\Shapes\ShapeElement.cs:315 ..\Shapes\SimpleTextBox.cs:51
+msgid "Shape can be Variable or not"
+msgstr "元件可以可變或不可變"
+
+#: ..\Controls\GradientPanel.cs:25
+msgid "The left/upper color for the gradient panel."
+msgstr ""
+
+#: ..\Shapes\Barcode2.cs:283
+msgid "排列"
+msgstr ""
+
+#: ..\Shapes\ImageBox.cs:428
+#, csharp-format
+msgid "Image:{0} file not exist!"
+msgstr "圖片：{0} 文件不存在！"
+
+#: ..\Shapes\Group.cs:70 ..\Shapes\Group.cs:89 ..\Shapes\Polygon.cs:42
+msgid "Layout"
+msgstr "佈局"
+
+#: ..\Shapes\Barcode.cs:502 ..\Shapes\Barcode2.cs:275
+#: ..\Shapes\BarcodeZinNet.cs:784
+msgid "方向"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:267 ..\Shapes\Barcode2.cs:149
+msgid "條碼外框寬度"
+msgstr "條碼外框寬度"
+
+#: ..\Shapes\RoundedRect.cs:32
+msgid "Arc width of the round of the roundrectangles"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:677
+msgid "Action when group of shapes are resized from east side"
+msgstr ""
+
+#: ..\Shapes\Polygon.cs:75
+msgid "Indicates whether is it a curved shape or not"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:523 ..\Shapes\BarcodeZinNet.cs:803
+msgid "對齊方式"
+msgstr "對齊方式"
+
+#: ..\Shapes\Group.cs:164
+msgid "Use Gradient Color"
+msgstr "使用漸變色"
+
+#: ..\Shapes\Arc.cs:83
+msgid "End cap style of arc"
+msgstr "圓弧端蓋樣式"
+
+#: ..\Shapes\Arc.cs:66
+msgid "Start cap style of arc"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1245
+msgid "Alpha value of the color"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:547 ..\Shapes\Barcode.cs:466
+#: ..\Shapes\BarcodeZinNet.cs:745
+msgid "編碼訊息"
+msgstr "編碼訊息"
+
+#: ..\RTF\FormTest.Designer.cs:100
+msgid "test"
+msgstr ""
+
+#: ..\Shapes\Group.cs:304
+msgid "Color Alpha"
+msgstr "顏色Alpha"
+
+#: ..\Controls\DrawingBoard.cs:492 ..\Controls\DrawingBoard.cs:507
+#: ..\Controls\DrawingBoard.cs:551 ..\Controls\DrawingBoard.cs:566
+#: ..\Controls\DrawingBoard.cs:581 ..\Controls\DrawingBoard.cs:585
+#: ..\Controls\DrawingBoard.cs:589 ..\Controls\DrawingBoard.cs:603
+#: ..\Controls\BoardBackup\DrawingBoard.cs:321
+#: ..\Controls\BoardBackup\DrawingBoard.cs:336
+#: ..\Controls\BoardBackup\DrawingBoard.cs:380
+#: ..\Controls\BoardBackup\DrawingBoard.cs:392
+#: ..\Controls\BoardBackup\DrawingBoard.cs:403
+#: ..\Controls\BoardBackup\DrawingBoard.cs:409
+#: ..\Controls\BoardBackup\DrawingBoard.cs:415
+#: ..\Controls\BoardBackup\DrawingBoard.cs:427
+msgid "Label"
+msgstr "標籤"
+
+#: ..\Shapes\Polygon.cs:92
+msgid "Indicates whether is it a closed shape or not"
+msgstr "指示它是否是閉合形狀"
+
+#: ..\Shapes\ColoredPoint.cs:18
+msgid "Color of the point element"
+msgstr "點元素的顏色"
+
+#: ..\Shapes\Group.cs:281
+msgid "Gradient angle value of the group shapes"
+msgstr ""
+
+#: ..\Shapes\SimpleTextBox.cs:106
+msgid "Can not Set Non Visible Value"
+msgstr ""
+
+#: ..\Shapes\Group.cs:89
+msgid "X Mirror"
+msgstr "X鏡射"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:483
+msgid "Printer Input ICC"
+msgstr "打印機輸入ICC"
+
+#: ..\Shapes\Group.cs:365
+msgid "Fill color of the group"
+msgstr "組的填充顏色"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:231
+msgid "Size X (Pixel)"
+msgstr "尺寸 X（像素）"
+
+#: ..\Shapes\ShapeElement.cs:348
+msgid "Variable Shape"
+msgstr "可變動"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:405
+msgid "WaitPages"
+msgstr "等待頁面"
+
+#: ..\Shapes\ShapeElement.cs:386
+msgid "Use Macros of system to Expand"
+msgstr "使用擴展"
+
+#: ..\Shapes\ShapeElement.cs:1086
+msgid "線形"
+msgstr "線形"
+
+#: ..\RTF\FormTest.Designer.cs:119
+msgid "Testformular"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:72
+msgid "1 Spot Color"
+msgstr "單專色"
+
+#: ..\ColorQRCode\ColorQrCode.cs:334 ..\Shapes\Barcode.cs:112
+#: ..\Shapes\BarcodeZinNet.cs:398 ..\Shapes\ImageBox.cs:161
+#: ..\Shapes\ShapeElement.cs:315 ..\Shapes\ShapeElement.cs:330
+#: ..\Shapes\ShapeElement.cs:348 ..\Shapes\ShapeElement.cs:386
+#: ..\Shapes\SimpleTextBox.cs:51
+msgid "Variable Capability"
+msgstr "可變動"
+
+#: ..\Shapes\ShapeElement.cs:386
+msgid "Macro Expand"
+msgstr "展開"
+
+#: ..\YAX\YAXSerializer.cs:994
+msgid "Wrong File Version:{0}"
+msgstr "文件版本錯誤：{0}"
+
+#: ..\Controls\GradientPanel.cs:43
+msgid "The right/lower color for the gradient panel."
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:620
+msgid "Up resize Mode"
+msgstr "向上調整大小模式"
+
+#: ..\Shapes\Group.cs:327
+msgid "Is group supposed to be added a graphic path or not"
+msgstr ""
+
+#: ..\Controls\ContextMenuForm.cs:143
+msgid "ContextMenuPanel"
+msgstr ""
+
+#: ..\Forms\RichTextBoxForm.cs:388 ..\Forms\SimpleTextForm.cs:486
+msgid "OK"
+msgstr "好的"
+
+#: ..\Shapes\ShapeElement.cs:798
+msgid "可旋轉"
+msgstr "可旋轉"
+
+#: ..\Shapes\ShapeElement.cs:639
+msgid "Down resize Mode"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1061
+msgid "中心Y(mm)"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:40
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:59
+msgid "2 Bit/Plane"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1222
+msgid "填滿顏色"
+msgstr "填滿顏色"
+
+#: ..\Shapes\ShapeElement.cs:1106
+msgid "物件是否有外框"
+msgstr "物件是否有外框"
+
+#: ..\Shapes\Line.cs:150
+msgid "Line cap style of the start of the line"
+msgstr ""
+
+#: ..\Forms\RichTextBoxForm.cs:369
+msgid "Center Alignment"
+msgstr "中心對齊"
+
+#: ..\Forms\PolygonForm.cs:103
+msgid "&OK"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:418
+msgid "Printer output BPP, if Output Format > 2 bpp"
+msgstr "打印機輸出 BPP，如果輸出格式 > 2 bpp"
+
+#: ..\Shapes\Barcode.cs:741
+msgid "Membm is Empty"
+msgstr "為空"
+
+#: ..\Forms\RichTextBoxForm.cs:414
+msgid "Rich TextBox Form"
+msgstr ""
+
+#: ..\Forms\RichTextBoxForm.cs:318 ..\Forms\SimpleTextForm.cs:460
+msgid "Underline"
+msgstr "底線"
+
+#: ..\Forms\RichTextBoxForm.cs:376
+msgid "Right Alignment"
+msgstr "右對齊"
+
+#: ..\Shapes\ShapeElement.cs:1305
+msgid "Gradient color"
+msgstr "使用漸變色"
+
+#: ..\Shapes\ShapeElement.cs:348
+msgid "Variable Shape or Not"
+msgstr "可變動"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:496
+msgid "Printer Output ICC"
+msgstr "打印機輸出ICC"
+
+#: ..\Shapes\Group.cs:504
+msgid "Dash Style"
+msgstr "破折號風格"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:89
+msgid "Use Macro"
+msgstr "使用擴展"
+
+#: ..\Controls\DrawingBoard.cs:2110 ..\Controls\DrawingBoard.cs:2130
+#: ..\Controls\DrawingBoard.cs:2151
+msgid "Warning"
+msgstr "警告"
+
+#: ..\Shapes\ShapeElement.cs:677
+msgid "Right resize Mode"
+msgstr "右調整大小模式"
+
+#: ..\ColorQRCode\ColorQrCode.cs:988
+msgid ""
+"Specifies whether to use compact mode for QR codeWhen compaction is "
+"performed the value for CharacterSet is ignored."
+msgstr "指定是否對 QR 碼使用壓縮模式。執行壓縮時，CharacterSet 的值將被忽略。"
+
+#: ..\Shapes\ImageBox.cs:62 ..\Shapes\ImageBox.cs:170 ..\Shapes\ImageBox.cs:185
+#: ..\Shapes\ImageBoxTemplate.cs:50 ..\Shapes\ImageBoxTemplate.cs:113
+msgid "Image"
+msgstr "圖片"
+
+#: ..\Shapes\Barcode2.cs:283
+msgid "條碼排列方式"
+msgstr "條碼排列方式"
+
+#: ..\Shapes\ShapeElement.cs:1126
+msgid "Color to Draw Shape/Outline"
+msgstr "繪製形狀/輪廓的顏色"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:48
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:61
+msgid "8 Bit/Plane"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:829
+msgid ""
+"Don't add a white area around the generated barcode if the requested size is "
+"larger than then barcode."
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1182
+msgid "OutLine Width"
+msgstr "輪廓線寬度"
+
+#: ..\ColorQRCode\ColorQrCode.cs:457
+#, fuzzy
+msgid "Barcode Color"
+msgstr "背景顏色"
+
+#: ..\Controls\DrawingBoard.cs:2110 ..\Controls\DrawingBoard.cs:2130
+#: ..\Controls\DrawingBoard.cs:2151
+msgid "CheckShapesPos: Have Invalid Shapes"
+msgstr "CheckShapesPos：具有重疊形狀"
+
+#: ..\Controls\ToolStripColorPicker.cs:107
+#: ..\Controls\ToolStripColorPicker.cs:126
+msgid "Behavior"
+msgstr "行為"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:437
+msgid "Have Spot Colors?"
+msgstr "有專色嗎？"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:448
+msgid "Spot Colors"
+msgstr "專色"
+
+#: ..\Controls\ToolStripColorPicker.cs:51
+msgid ""
+"Specifies whether to display the image, text and underline on the button."
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:286 ..\Shapes\Barcode2.cs:156
+#: ..\Shapes\BarcodeZinNet.cs:594
+msgid "條碼顏色"
+msgstr "條碼顏色"
+
+#: ..\Shapes\Group.cs:327
+msgid "Is GraphPath"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:229 ..\Shapes\Barcode2.cs:125
+msgid "條碼寬度(mm)."
+msgstr "條碼寬度(mm)."
+
+#: ..\ColorQRCode\ColorQrCode.cs:532
+msgid "Scale"
+msgstr ""
+
+#: ..\Shapes\Group.cs:421
+msgid "Pen  color of each shape in group"
+msgstr "組內每個形狀的筆顏色"
+
+#: ..\ColorQRCode\ColorQrCode.cs:435 ..\Shapes\Barcode.cs:210
+#: ..\Shapes\Barcode2.cs:108 ..\Shapes\BarcodeZinNet.cs:536
+msgid "條碼文字比例,條碼字高 to 文字字高, 10 ~ 10:1 "
+msgstr "條碼文字比例,條碼字高 to 文字字高, 10 ~ 10:1 "
+
+#: ..\Shapes\Barcode.cs:405 ..\Shapes\Barcode2.cs:227
+#: ..\Shapes\BarcodeZinNet.cs:701
+msgid "條碼模式"
+msgstr "條碼模式"
+
+#: ..\Shapes\ShapeElement.cs:1413 ..\Shapes\ShapeElement.cs:1434
+msgid "Group"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:357
+msgid "Repeat"
+msgstr "重複"
+
+#: ..\Shapes\ShapeElement.cs:1106
+msgid "外框"
+msgstr "外框"
+
+#: ..\ColorQRCode\ColorQrCode.cs:457
+#, fuzzy
+msgid "Color"
+msgstr "以顏色"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:323
+msgid "Interval"
+msgstr "間隔"
+
+#: ..\Shapes\Barcode.cs:425 ..\Shapes\Barcode2.cs:235
+#: ..\Shapes\BarcodeZinNet.cs:717
+msgid "文字編碼模式"
+msgstr "文字編碼模式"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:43
+msgid "4 Bit/Plane"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:835
+msgid "是群組"
+msgstr "是群組"
+
+#: ..\Shapes\Barcode.cs:672 ..\Shapes\BarcodeZinNet.cs:230
+msgid "m_Barcode.Text Is Empty"
+msgstr "m_Barcode.Text 為空"
+
+#: ..\Controls\DrawingBoard.cs:2364 ..\Shapes\ImageBox.cs:392
+msgid "Question"
+msgstr "問題"
+
+#: ..\Shapes\Group.cs:164
+msgid "Indicates gradient-coloring is enabled on each shape in group"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:581 ..\Shapes\Barcode.cs:564
+#: ..\Shapes\Barcode2.cs:310 ..\Shapes\BarcodeZinNet.cs:845
+msgid "選項"
+msgstr "選項"
+
+#: ..\Forms\RichTextBoxForm.cs:323 ..\Forms\SimpleTextForm.cs:468
+msgid "Strikeout"
+msgstr "刪除線"
+
+#: ..\Controls\DrawingBoard.cs:3966
+#: ..\Controls\BoardBackup\DrawingBoard.cs:3313
+msgid "Rectangle"
+msgstr "長方形"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:405
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:418
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:437
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:448
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:483
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:496
+msgid "Printer"
+msgstr "印表機"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:405
+msgid "Wait Pages"
+msgstr "等待頁面"
+
+#: ..\Shapes\SimpleTextBox.cs:79
+msgid "Insert delimeter"
+msgstr "插入符號"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:196
+msgid "DPM Y"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:532
+#, fuzzy
+msgid "Barcode Scale"
+msgstr "條碼"
+
+#: ..\Shapes\Group.cs:365
+msgid "Fill Color"
+msgstr "填色"
+
+#: ..\Shapes\SimpleTextBox.cs:120
+msgid "Text Alignment"
+msgstr "文本對齊"
+
+#: ..\ColorQRCode\ColorQrCode.cs:854
+msgid "Specifies what degree of error correction to use."
+msgstr "指定要使用的糾錯程度。"
+
+#: ..\Forms\RichTextBoxForm.cs:330
+msgid "Bullet"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:437
+msgid "Have Spot"
+msgstr "有專色"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:74
+msgid "2 Spot Color"
+msgstr "雙專色"
+
+#: ..\Shapes\Line.cs:168
+msgid "Line End Cap"
+msgstr "線終點型式"
+
+#: ..\Shapes\Group.cs:504
+msgid "Dash Style of the shape group"
+msgstr "形狀組的Dash樣式"
+
+#: ..\Shapes\ShapeElement.cs:620
+msgid "Action when group of shapes are resized from north side"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:446 ..\Shapes\Barcode2.cs:244
+msgid "空白寬度"
+msgstr "空白寬度"
+
+#: ..\Shapes\Group.cs:394
+msgid "Is filling enabled in group or not"
+msgstr "群組是否啟用填充"
+
+#: ..\ColorQRCode\ColorQrCode.cs:334 ..\Shapes\Barcode.cs:112
+#: ..\Shapes\BarcodeZinNet.cs:398 ..\Shapes\ImageBox.cs:161
+#: ..\Shapes\ShapeElement.cs:315 ..\Shapes\SimpleTextBox.cs:51
+msgid "Have Variable Capability?"
+msgstr "可變資料？"
+
+#: ..\Shapes\Arc.cs:100
+msgid "Start angle arc shape"
+msgstr ""
+
+#: ..\Shapes\Group.cs:258
+msgid "Gradient dimension value of the group shapes"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:572 ..\Shapes\Barcode.cs:558
+#: ..\Shapes\Barcode2.cs:305 ..\Shapes\BarcodeZinNet.cs:837
+msgid "條碼影像寬度"
+msgstr "條碼影像寬度"
+
+#: ..\ColorQRCode\ColorQrCode.cs:888
+msgid "Specifies what character encoding to use where applicable."
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1391
+msgid "Gradient color angle"
+msgstr "梯度角"
+
+#: ..\Shapes\ShapeElement.cs:1015
+msgid "高度(mm)"
+msgstr "高度(mm)"
+
+#: ..\Forms\PolygonForm.cs:114
+msgid "Polygon"
+msgstr ""
+
+#: ..\Controls\OfficeColorPicker.cs:72 ..\Controls\ToolStripColorPicker.cs:87
+msgid "Data"
+msgstr "數據"
+
+#: ..\ShapeManager.cs:191 ..\ShapeManager.cs:212
+msgid "Ungroup {0}, id{1}"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:395
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:401
+msgid "Page Orientation"
+msgstr "輸出方向"
+
+#: ..\ColorQRCode\ColorQrCode.cs:565 ..\Shapes\Barcode.cs:552
+#: ..\Shapes\Barcode2.cs:300 ..\Shapes\BarcodeZinNet.cs:830
+msgid "條碼影像高度"
+msgstr "條碼影像高度"
+
+#: ..\Shapes\ImageBox.cs:424
+#, csharp-format
+msgid "Image:{0} Open!"
+msgstr ""
+
+#: ..\Shapes\Group.cs:108 ..\Shapes\Group.cs:126 ..\Shapes\Group.cs:145
+#: ..\Shapes\ShapeElement.cs:620 ..\Shapes\ShapeElement.cs:639
+#: ..\Shapes\ShapeElement.cs:658 ..\Shapes\ShapeElement.cs:677
+msgid "Group Behaviour"
+msgstr "群組行為"
+
+#: ..\Controls\ToolStripColorPicker.cs:87
+msgid "Gets or sets the color assign to the color picker control."
+msgstr ""
+
+#: ..\Shapes\Line.cs:132
+msgid "Text that is written in the center of the line"
+msgstr "寫在行中央的文本"
+
+#: ..\ColorQRCode\ColorQrCode.cs:781
+msgid ""
+"Specifies margin, in pixels, to use when generating the barcode. The meaning "
+"can vary by format; for example it controls margin before and after the "
+"barcode horizontally for most 1D formats."
+msgstr ""
+
+#: ..\ShapeManager.cs:203
+#, fuzzy
+msgid "Information"
+msgstr "迴轉"
+
+#: ..\ShapeManager.cs:1741
+msgid "Selected Objects is less than 2!"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:756 ..\ColorQRCode\ColorQrCode.cs:829
+msgid "Output options"
+msgstr ""
+
+#: ..\Shapes\Group.cs:304
+msgid "Color alpha value of the group shapes"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:502 ..\Shapes\Barcode2.cs:275
+#: ..\Shapes\BarcodeZinNet.cs:784
+msgid "條碼方向"
+msgstr "條碼方向"
+
+#: ..\Shapes\Group.cs:210
+msgid "Gradient color of the group shapes"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:950
+msgid ""
+"Specifies the exact version of QR code to be encoded. An integer, range 1 to "
+"40. If the data specified cannot fit within the required version, a "
+"WriterException will be thrown."
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:919
+msgid "位置X(mm)"
+msgstr "位置X(mm)"
+
+#: ..\Forms\RichTextBoxForm.cs:399 ..\Forms\SimpleTextForm.cs:500
+msgid "Cancel"
+msgstr "取消"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:368
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:378
+msgid "Screen Update"
+msgstr "屏幕更新"
+
+#: ..\Shapes\Barcode.cs:385 ..\Shapes\Barcode2.cs:219
+#: ..\Shapes\BarcodeZinNet.cs:687
+msgid "比例"
+msgstr "比例"
+
+#: ..\Forms\RichTextBoxForm.cs:340 ..\Forms\RichTextBoxForm.cs:341
+#: ..\Forms\SimpleTextForm.cs:437
+msgid "Font Color"
+msgstr "字體顏色"
+
+#: ..\ShapeManager.cs:1741
+#, fuzzy
+msgid "Error"
+msgstr "鏡像"
+
+#: ..\Shapes\ShapeElement.cs:601
+msgid "Display Corner Marks"
+msgstr "顯示角標"
+
+#: ..\Shapes\Group.cs:235
+msgid "Gradient color alpha value of the group shapes"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:241
+msgid "Size Y (Pixel)"
+msgstr "尺寸 Y（像素）"
+
+#: ..\ColorQRCode\ColorQrCode.cs:481
+#, fuzzy
+msgid "Barcode Background Color"
+msgstr "背景顏色"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:310
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:418
+msgid "BPP"
+msgstr ""
+
+#: ..\Shapes\Group.cs:89
+msgid "Mirror of the shapes on X axis"
+msgstr "X軸上的形狀鏡像"
+
+#: ..\Shapes\ShapeElement.cs:835
+msgid "是否為群組"
+msgstr "是否為群組"
+
+#: ..\Controls\ToolStripColorPicker.cs:139
+msgid " ()"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:164 ..\Shapes\Barcode2.cs:78
+#: ..\Shapes\BarcodeZinNet.cs:498
+msgid "型式名稱"
+msgstr "型式名稱"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:101
+msgid "Macro Data Source"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:89
+msgid "Working Data Source"
+msgstr ""
+
+#: ..\Shapes\Group.cs:108
+msgid "Group Display"
+msgstr "群組顯示"
+
+#: ..\Shapes\Barcode.cs:267 ..\Shapes\Barcode2.cs:149
+msgid "外框寬度"
+msgstr "外框寬度"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:368
+msgid "Auto Update Screen"
+msgstr "自動更新屏幕"
+
+#: ..\Shapes\Barcode.cs:248 ..\Shapes\Barcode2.cs:142
+msgid "外框型式"
+msgstr "外框型式"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:323
+msgid "Barcode Array"
+msgstr "條碼陣列"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:279
+msgid "DPI Y"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:285
+msgid "Spot Color Index"
+msgstr "專色索引"
+
+#: ..\ColorQRCode\ColorQrCode.cs:805
+msgid ""
+"Specifies whether the data should be encoded to the GS1 standard; if so a "
+"FNC1 character is added in front of the data."
+msgstr ""
+
+#: ..\Shapes\Group.cs:258
+msgid "Gradient Dimension"
+msgstr "梯度"
+
+#: ..\Shapes\Arc.cs:117
+msgid "Angle length of arc"
+msgstr "弧角長度"
+
+#: ..\Shapes\ShapeElement.cs:273 ..\Shapes\ShapeElement.cs:285
+#, fuzzy
+msgid "Spot Capability"
+msgstr "可變動"
+
+#: ..\Shapes\Barcode.cs:121 ..\Shapes\Barcode2.cs:49
+#: ..\Shapes\BarcodeZinNet.cs:479
+msgid "型式"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:448
+msgid "Printer Spot Colors"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:186
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:196
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:209
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:220
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:231
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:241
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:251
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:279
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:310
+msgid "Label Param"
+msgstr "標籤參數"
+
+#: ..\Shapes\ShapeElement.cs:1222
+msgid "Color that is used for filling the shape"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:248 ..\Shapes\Barcode2.cs:142
+msgid "條碼外框型式"
+msgstr "條碼外框型式"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:70
+msgid "Mixed Color"
+msgstr "混和顏色"
+
+#: ..\ColorQRCode\ColorQrCode.cs:781
+msgid "Output dimensions"
+msgstr ""
+
+#: ..\Shapes\Barcode.cs:286 ..\Shapes\Barcode2.cs:156
+#: ..\Shapes\BarcodeZinNet.cs:594
+msgid "顏色"
+msgstr "顏色"
+
+#: ..\Shapes\Group.cs:210
+msgid "Gradient Color"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:756
+msgid "Output only barcode, no Human Readable Interpretation."
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:273
+#, fuzzy
+msgid "Shape can be Spot Color or not"
+msgstr "元件可以可變或不可變"
+
+#: ..\Shapes\Group.cs:450
+msgid "Width of pen"
+msgstr ""
+
+#: ..\Shapes\Line.cs:150
+msgid "Line Start Cap"
+msgstr "線起點型式"
+
+#: ..\Shapes\Group.cs:164 ..\Shapes\Group.cs:187 ..\Shapes\Group.cs:210
+#: ..\Shapes\Group.cs:235 ..\Shapes\Group.cs:258 ..\Shapes\Group.cs:281
+#: ..\Shapes\Group.cs:304 ..\Shapes\ShapeElement.cs:1265
+#: ..\Shapes\ShapeElement.cs:1285 ..\Shapes\ShapeElement.cs:1305
+#: ..\Shapes\ShapeElement.cs:1347 ..\Shapes\ShapeElement.cs:1369
+#: ..\Shapes\ShapeElement.cs:1391
+msgid "Gradient"
+msgstr "坡度"
+
+#: ..\Shapes\SimpleTextBox.cs:79
+msgid "Insert delimeter per characters"
+msgstr "每個字符插入符號"
+
+#: ..\Controls\DrawingBoard.cs:3452
+msgid "ExportToMChMemDrawBm:No Shape Information"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1434
+msgid "Zoom value of the group at y coordinate"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:251
+msgid "DPI X"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1265
+msgid "Enable/Disable gradient brush"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:957
+msgid "位置Y(mm)"
+msgstr "位置Y(mm)"
+
+#: ..\Shapes\Line.cs:168
+msgid "Line cap style of the end of the line"
+msgstr "行尾的線帽樣式"
+
+#: ..\Shapes\Barcode.cs:385 ..\Shapes\Barcode2.cs:219
+#: ..\Shapes\BarcodeZinNet.cs:687
+msgid "條碼比例"
+msgstr "條碼比例"
+
+#: ..\ColorQRCode\ColorQrCode.cs:417 ..\ColorQRCode\ColorQrCode.cs:435
+#: ..\Shapes\Barcode.cs:121 ..\Shapes\Barcode.cs:164 ..\Shapes\Barcode.cs:189
+#: ..\Shapes\Barcode.cs:210 ..\Shapes\Barcode.cs:229 ..\Shapes\Barcode.cs:248
+#: ..\Shapes\Barcode.cs:267 ..\Shapes\Barcode.cs:286 ..\Shapes\Barcode.cs:311
+#: ..\Shapes\Barcode.cs:365 ..\Shapes\Barcode.cs:385 ..\Shapes\Barcode.cs:405
+#: ..\Shapes\Barcode.cs:425 ..\Shapes\Barcode.cs:446 ..\Shapes\Barcode.cs:466
+#: ..\Shapes\Barcode.cs:482 ..\Shapes\Barcode.cs:502 ..\Shapes\Barcode.cs:523
+#: ..\Shapes\Barcode.cs:552 ..\Shapes\Barcode.cs:558 ..\Shapes\Barcode.cs:564
+#: ..\Shapes\Barcode2.cs:49 ..\Shapes\Barcode2.cs:78 ..\Shapes\Barcode2.cs:101
+#: ..\Shapes\Barcode2.cs:108 ..\Shapes\Barcode2.cs:125
+#: ..\Shapes\Barcode2.cs:142 ..\Shapes\Barcode2.cs:149
+#: ..\Shapes\Barcode2.cs:156 ..\Shapes\Barcode2.cs:175
+#: ..\Shapes\Barcode2.cs:212 ..\Shapes\Barcode2.cs:219
+#: ..\Shapes\Barcode2.cs:227 ..\Shapes\Barcode2.cs:235
+#: ..\Shapes\Barcode2.cs:244 ..\Shapes\Barcode2.cs:252
+#: ..\Shapes\Barcode2.cs:267 ..\Shapes\Barcode2.cs:275
+#: ..\Shapes\Barcode2.cs:283 ..\Shapes\Barcode2.cs:300
+#: ..\Shapes\Barcode2.cs:305 ..\Shapes\Barcode2.cs:310
+#: ..\Shapes\BarcodeZinNet.cs:479 ..\Shapes\BarcodeZinNet.cs:498
+#: ..\Shapes\BarcodeZinNet.cs:518 ..\Shapes\BarcodeZinNet.cs:536
+#: ..\Shapes\BarcodeZinNet.cs:594 ..\Shapes\BarcodeZinNet.cs:619
+#: ..\Shapes\BarcodeZinNet.cs:687 ..\Shapes\BarcodeZinNet.cs:701
+#: ..\Shapes\BarcodeZinNet.cs:717 ..\Shapes\BarcodeZinNet.cs:745
+#: ..\Shapes\BarcodeZinNet.cs:764 ..\Shapes\BarcodeZinNet.cs:784
+#: ..\Shapes\BarcodeZinNet.cs:803 ..\Shapes\BarcodeZinNet.cs:830
+#: ..\Shapes\BarcodeZinNet.cs:837 ..\Shapes\BarcodeZinNet.cs:845
+msgid "條碼"
+msgstr "條碼"
+
+#: ..\Shapes\ShapeElement.cs:798
+msgid "可否旋轉"
+msgstr "可否旋轉"
+
+#: ..\Shapes\Group.cs:235
+msgid "Gradient Alpha"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:658
+msgid "Action when group of shapes are resized from west side"
+msgstr ""
+
+#: ..\Shapes\Group.cs:108
+msgid "Group display option"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:186
+msgid "DPM X"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:696
+msgid "外框大小"
+msgstr "外框大小"
+
+#: ..\Shapes\Group.cs:421
+msgid "Pen Color"
+msgstr "筆顏色"
+
+#: ..\Shapes\Barcode.cs:164 ..\Shapes\Barcode2.cs:78
+#: ..\Shapes\BarcodeZinNet.cs:498
+msgid "條碼型式名稱"
+msgstr "條碼型式名稱"
+
+#: ..\Shapes\ImageBox.cs:62 ..\Shapes\ImageBoxTemplate.cs:50
+msgid "Bitmap image that is contained by ImageBox"
+msgstr "位圖圖像"
+
+#: ..\RTF\FormTest.Designer.cs:106
+msgid "Tes1"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:340
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:357
+msgid "Operation Parameters"
+msgstr "運行參數"
+
+#: ..\Forms\PolygonForm.cs:91
+msgid "Edge Number :"
+msgstr "邊數 :"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:220
+msgid "Size Y (mm)"
+msgstr "尺寸 Y (mm)"
+
+#: ..\Shapes\Barcode.cs:229 ..\Shapes\Barcode2.cs:125
+#: ..\Shapes\ShapeElement.cs:994
+msgid "寬度(mm)"
+msgstr "寬度(mm)"
+
+#: ..\Shapes\Group.cs:477
+msgid "Draw borders around shapes"
+msgstr "在形狀周圍繪製邊框"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:483
+msgid "Input ICC"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:810
+msgid "旋轉角度"
+msgstr "旋轉角度"
+
+#: ..\Shapes\Line.cs:114
+msgid "Color of the text that is written"
+msgstr ""
+
+#: ..\Controls\GradientPanel.cs:61
+msgid "The direction of the linear gradient."
+msgstr ""
+
+#: ..\ShapeManager.cs:203
+msgid "Multi Selected Objects, To Ungroup?"
+msgstr ""
+
+#: ..\Shapes\Group.cs:145
+msgid "Group Zoom value on Y axis"
+msgstr ""
+
+#: ..\Shapes\ImageBox.cs:433
+msgid "Variable Image Input Empty"
+msgstr ""
+
+#: ..\Shapes\Group.cs:346
+msgid "Angle(Rotation) value of the shape group"
+msgstr ""
+
+#: ..\ColorQRCode\ColorQrCode.cs:581 ..\Shapes\Barcode.cs:564
+#: ..\Shapes\Barcode2.cs:310 ..\Shapes\BarcodeZinNet.cs:845
+msgid "條碼選項"
+msgstr "條碼選項"
+
+#: ..\Shapes\ShapeElement.cs:1347
+msgid "Gradient alpha value"
+msgstr "梯度角"
+
+#: ..\Shapes\Group.cs:394
+msgid "Fill Enabled"
+msgstr "填充啟用"
+
+#: ..\Shapes\Group.cs:126
+msgid "Group Zoom X"
+msgstr ""
+
+#: ..\Shapes\Group.cs:145
+msgid "Group Zoom Y"
+msgstr ""
+
+#: ..\Shapes\Line.cs:132 ..\Shapes\SimpleTextBox.cs:60
+msgid "Text"
+msgstr "文本"
+
+#: ..\Shapes\Barcode.cs:523 ..\Shapes\BarcodeZinNet.cs:803
+msgid "條碼對齊方式"
+msgstr "條碼對齊方式"
+
+#: ..\Shapes\ShapeElement.cs:639
+msgid "Action when group of shapes are resized from south side"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:101
+msgid "Data Source"
+msgstr "數據來源"
+
+#: ..\ColorQRCode\ColorQrCode.cs:547 ..\Shapes\Barcode.cs:466
+#: ..\Shapes\BarcodeZinNet.cs:745
+msgid "訊息訊息"
+msgstr "訊息訊息"
+
+#: ..\Shapes\Barcode.cs:311 ..\Shapes\Barcode2.cs:175
+#: ..\Shapes\BarcodeZinNet.cs:619
+msgid "條碼背景顏色"
+msgstr ""
+
+#: ..\Forms\RichTextBoxForm.cs:295 ..\Forms\SimpleTextForm.cs:382
+msgid "Microsoft Sans Serif"
+msgstr ""
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:209
+msgid "Size X (mm)"
+msgstr "尺寸 X (mm)"
+
+#: ..\ColorQRCode\ColorQrCode.cs:435 ..\Shapes\Barcode.cs:210
+#: ..\Shapes\Barcode2.cs:108 ..\Shapes\BarcodeZinNet.cs:536
+msgid "條碼文字比例"
+msgstr "條碼文字比例"
+
+#: ..\Controls\GradientPanel.cs:25 ..\Controls\GradientPanel.cs:43
+#: ..\Controls\GradientPanel.cs:61 ..\Controls\ToolStripColorPicker.cs:51
+#: ..\Shapes\Arc.cs:66 ..\Shapes\Arc.cs:83 ..\Shapes\Arc.cs:100
+#: ..\Shapes\Arc.cs:117 ..\Shapes\ColoredPoint.cs:18 ..\Shapes\Group.cs:327
+#: ..\Shapes\Group.cs:346 ..\Shapes\Group.cs:365 ..\Shapes\Group.cs:394
+#: ..\Shapes\Group.cs:421 ..\Shapes\Group.cs:450 ..\Shapes\Group.cs:477
+#: ..\Shapes\Group.cs:504 ..\Shapes\Polygon.cs:75 ..\Shapes\Polygon.cs:92
+#: ..\Shapes\Polygon.cs:109 ..\Shapes\RoundedRect.cs:32
+#: ..\Shapes\ShapeElement.cs:601 ..\Shapes\ShapeElement.cs:696
+#: ..\Shapes\ShapeElement.cs:764 ..\Shapes\ShapeElement.cs:798
+#: ..\Shapes\ShapeElement.cs:810 ..\Shapes\ShapeElement.cs:835
+#: ..\Shapes\ShapeElement.cs:919 ..\Shapes\ShapeElement.cs:957
+#: ..\Shapes\ShapeElement.cs:994 ..\Shapes\ShapeElement.cs:1015
+#: ..\Shapes\ShapeElement.cs:1038 ..\Shapes\ShapeElement.cs:1061
+#: ..\Shapes\ShapeElement.cs:1086 ..\Shapes\ShapeElement.cs:1106
+#: ..\Shapes\ShapeElement.cs:1126 ..\Shapes\ShapeElement.cs:1182
+#: ..\Shapes\ShapeElement.cs:1202 ..\Shapes\ShapeElement.cs:1222
+#: ..\Shapes\ShapeElement.cs:1245
+msgid "Appearance"
+msgstr "外型"
+
+#: ..\Forms\SimpleTextForm.cs:526
+msgid "SimpleTextForm"
+msgstr "簡單本文窗體"
+
+#: ..\ColorQRCode\ColorQrCode.cs:417 ..\Shapes\Barcode.cs:189
+#: ..\Shapes\Barcode2.cs:101 ..\Shapes\BarcodeZinNet.cs:518
+msgid "內容"
+msgstr "內容"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:395 ..\Shapes\Group.cs:346
+msgid "Rotation"
+msgstr "迴轉"
+
+#: ..\Shapes\SimpleTextBox.cs:84
+msgid "Delimeter Character"
+msgstr "分隔符號"
+
+#: ..\Shapes\ShapeElement.cs:1202
+msgid "填滿"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:1369
+msgid "Gradient color dimension"
+msgstr "漸變色維度"
+
+#: ..\Shapes\SimpleTextBox.cs:60 ..\Shapes\SimpleTextBox.cs:79
+#: ..\Shapes\SimpleTextBox.cs:84 ..\Shapes\SimpleTextBox.cs:111
+#: ..\Shapes\SimpleTextBox.cs:120 ..\Shapes\SimpleTextBox.cs:139
+msgid "Simple Text"
+msgstr "簡單本文"
+
+#: ..\ColorQRCode\ColorQrCode.cs:1011
+#, fuzzy
+msgid "Orientation"
+msgstr "輸出方向"
+
+#: ..\Shapes\Polygon.cs:109
+msgid "Indicates, whether corners of the polgon are fixed(immovable) or not"
+msgstr "表示多邊形的角是否固定（不可移動）"
+
+#: ..\Shapes\Barcode.cs:482 ..\Shapes\Barcode2.cs:267
+#: ..\Shapes\BarcodeZinNet.cs:764
+msgid "無文字: only 1D code"
+msgstr "無文字: only 1D code"
+
+#: ..\ColorQRCode\ColorQrCode.cs:457 ..\ColorQRCode\ColorQrCode.cs:481
+#: ..\ColorQRCode\ColorQrCode.cs:532 ..\ColorQRCode\ColorQrCode.cs:547
+#: ..\ColorQRCode\ColorQrCode.cs:565 ..\ColorQRCode\ColorQrCode.cs:572
+#: ..\ColorQRCode\ColorQrCode.cs:581 ..\Controls\DrawingBoard.cs:3972
+#: ..\Controls\BoardBackup\DrawingBoard.cs:3319
+msgid "Barcode"
+msgstr "條碼"
+
+#: ..\Controls\DrawingBoard.cs:3960
+#: ..\Controls\BoardBackup\DrawingBoard.cs:3307 ..\Shapes\Line.cs:114
+#: ..\Shapes\Line.cs:132 ..\Shapes\Line.cs:150 ..\Shapes\Line.cs:168
+msgid "Line"
+msgstr "線"
+
+#: ..\Shapes\ShapeElement.cs:2472
+msgid "{0} is not Template string"
+msgstr "{0} 不是模板字符串"
+
+#: ..\Shapes\SimpleTextBox.cs:111
+msgid "Extra Space"
+msgstr "額外空白"
+
+#: ..\Shapes\ImageBox.cs:185
+msgid "Use Size of Image"
+msgstr "使用圖像尺寸"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:46
+msgid "24 Bit/Plane"
+msgstr ""
+
+#: ..\Shapes\ShapeElement.cs:764
+msgid "Indicates whether shape element is selected or not"
+msgstr "指示它是否是閉合形狀"
+
+#: ..\Controls\DrawingBoard.cs:2364 ..\Shapes\ImageBox.cs:392
+msgid "Use Image Size?"
+msgstr "使用圖像尺寸？"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:401
+msgid "Mirror"
+msgstr "鏡像"
+
+#: ..\DrawingBoardBase\DrawingBoardLayout.cs:340
+msgid "Step Size"
+msgstr "步進大小"
+
+#: ..\Shapes\Line.cs:114
+msgid "Text Color"
+msgstr "文字顏色"
+
+#: ..\Shapes\Group.cs:70
+msgid "Y Mirror"
+msgstr "Y鏡射"
+
+#: ..\Shapes\Group.cs:281
+msgid "Gradient Angle"
+msgstr "梯度角"
+
+#: ..\Shapes\Barcode.cs:482 ..\Shapes\Barcode2.cs:267
+#: ..\Shapes\BarcodeZinNet.cs:764
+msgid "無文字"
+msgstr "無文字"
+
+#: ..\Shapes\ImageBox.cs:438
+msgid "Error Create Variable Image"
+msgstr "創建變量圖像時出錯"
+
+#: ..\Shapes\Group.cs:187
+msgid "End Color Position"
+msgstr "結束顏色位置"
+
+#: ..\Shapes\SimpleTextBox.cs:111
+msgid "Extra Character Space"
+msgstr "額外的字符空間"
+
+#: ..\Controls\OfficeColorPicker.cs:72
+msgid "The color selected in the dialog"
+msgstr "在對話框中選擇的顏色"
+
+#~ msgid "Object Color"
+#~ msgstr "顏色"
+
+#~ msgid "外框顏色"
+#~ msgstr "外框顏色"
+
+#~ msgid "外框用的顏色"
+#~ msgstr "外框用的顏色"

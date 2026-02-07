@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<man:Manifest
+    xmlns:man="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24"
+    xmlns:map="http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27"
+    xmlns:prdact="http://www.hp.com/schemas/imaging/con/ledm/prdact/2011/03/30"
+    xmlns:prdactcap="http://www.hp.com/schemas/imaging/con/ledm/prdactcap/2011/03/30"
+    xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24 ../schemas/Manifest.xsd
+    http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27 ../schemas/ResourceMap.xsd
+    http://www.hp.com/schemas/imaging/con/ledm/prdact/2011/03/30 ../schemas/ProductActions.xsd
+    http://www.hp.com/schemas/imaging/con/ledm/prdactcap/2011/03/30 ../schemas/ProductActionsCap.xsd
+    http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+    <dd:Version>
+        <dd:Revision>SVN-IPG-LEDM.29</dd:Revision>
+        <dd:Date>2011-03-30</dd:Date>
+    </dd:Version>
+    <man:InterfaceNamespaces>
+        <man:InterfaceNamespace>http://www.hp.com/schemas/imaging/con/ledm/prdact/2011/03/30</man:InterfaceNamespace>
+        <man:InterfaceNamespace>http://www.hp.com/schemas/imaging/con/ledm/prdactcap/2011/03/30</man:InterfaceNamespace>
+    </man:InterfaceNamespaces>
+    <map:ResourceMap>
+        <map:ResourceLink>
+            <dd:ResourceURI>/ProductActions</dd:ResourceURI>
+            <map:Base>Root</map:Base>
+        </map:ResourceLink>
+        <!-- Capabilities -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/ProductActionsCap.xml</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <prdact:ProductActionsResourceType>ProductActionsCap</prdact:ProductActionsResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Get</map:Verb>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <prdactcap:ProductActionsCap xsi:nil="true"/>
+            </map:XmlElement>
+        </map:ResourceNode>
+        <!-- Reset To Defaults -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/FactoryDefaults</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <prdact:ProductActionsResourceType>FactoryDefaults</prdact:ProductActionsResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Put</map:Verb>
+                    <map:Security>
+                        <map:SecureAccess>true</map:SecureAccess>
+                    </map:Security>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <prdact:FactoryDefaultToReset xsi:nil="true"/>
+            </map:XmlElement>
+        </map:ResourceNode>
+        <!-- Power Cycle -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/PowerCycle</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <prdact:ProductActionsResourceType>PowerCycle</prdact:ProductActionsResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Put</map:Verb>
+                    <map:Security>
+                        <map:SecureAccess>true</map:SecureAccess>
+                    </map:Security>
+                </map:Method>
+            </map:Methods>
+        </map:ResourceNode>
+        <!-- Power Off -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/PowerOff</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <prdact:ProductActionsResourceType>PowerOff</prdact:ProductActionsResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Put</map:Verb>
+                    <map:Security>
+                        <map:SecureAccess>true</map:SecureAccess>
+                    </map:Security>
+                </map:Method>
+            </map:Methods>
+        </map:ResourceNode>
+        <!-- ResetOnNextBoot -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/ResetOnNextBoot</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <prdact:ProductActionsResourceType>ResetOnNextBoot</prdact:ProductActionsResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Put</map:Verb>
+                    <map:Security>
+                        <map:SecureAccess>true</map:SecureAccess>
+                    </map:Security>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <prdact:ResetOnNextBoot xsi:nil="true"/>
+            </map:XmlElement>
+        </map:ResourceNode>
+    </map:ResourceMap>
+</man:Manifest>

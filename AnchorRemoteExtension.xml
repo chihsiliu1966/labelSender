@@ -1,0 +1,3644 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AnchorRemoteExtension</name>
+    </assembly>
+    <members>
+        <member name="T:AnchorRemoteExtension.AnchorExtension">
+            <summary>
+            The anchor extension to do routine function
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorExtension.StopWatch">
+            <summary>
+            The stop watch.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.#cctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.AnchorExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteNotInitilized(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            print engine is not inited
+            </summary>
+            <param name="AnchorEngineClient"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.HaveDataInBaord(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Have some raster data in print engine
+            </summary>
+            <param name="AnchorEngineClient"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.TakePrintEngineResetOnline(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Rest print Engine and take on line 
+            </summary>
+            <param name="PrintRemoteAPI"></param>
+            <param name="WaittimeInit"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.TakePrintEngineResetOnline(AnchorPrintEngineRemote.ClientAPI,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Rest print Engine and take on line 
+            </summary>
+            <param name="PrintRemoteAPI"></param>
+            <param name="WaittimeInit"></param>
+            <param name="WaitOffLine"></param>
+            <param name="OnDelayTime"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.TakePrintEngineToOnline(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Take the print engine to online.
+            </summary>
+            <param name="PrintRemoteAPI">The print remote API.</param>
+            <param name="WaittimeInit">The waittime init.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteReadyPrintStop(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Printer Is Ready To Print(Can print file)
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteReadyPrintStopEmtpyQueue(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Printer Is Ready To Print(Can print file) and print queue is empty
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteJobInQueue(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Remotes the job in queue.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>An int.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteEmtpyQueue(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote emtpy queue.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemotePrintFlushComplete(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote print flush complete.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteNotInit(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote not init.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteInPrinting(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote in printing.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteOffline(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote offline.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteExit(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote exit.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteError(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote error.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteStandBy(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote stand by.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteIDLE(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote IDLE.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemotePrintEngineState(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Remote the print engine state.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A _MACHINE_STATE_.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemoteReadyPrintSend(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Is remote ready print send.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteMoveX(AnchorPrintEngineRemote.ClientAPI,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move X axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteReadControllerStartCommandStatus(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the read controller start command status.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="reg">The reg.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteMoveY(AnchorPrintEngineRemote.ClientAPI,System.Int32,System.Double,System.Int32)">
+            <summary>
+             Machine Move Y axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteMoveZ(AnchorPrintEngineRemote.ClientAPI,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move Z axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteMoveScan(AnchorPrintEngineRemote.ClientAPI,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move Scan axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteSetSetUV_LeftLampPower(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the set set U V left lamp power.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="power">The power.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteSetSetUV_LeftLamp(AnchorPrintEngineRemote.ClientAPI,System.Double,System.Double)">
+            <summary>
+            Remotes the set set U V left lamp.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="leftMin">The left min.</param>
+            <param name="leftMax">The left max.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteSetSetUV_RightLamp(AnchorPrintEngineRemote.ClientAPI,System.Double,System.Double)">
+            <summary>
+            Remotes the set set U V right lamp.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="RightMin">The right min.</param>
+            <param name="RightMax">The right max.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteSetSetUV_RightLampPower(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the set set U V right lamp power.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="power">The power.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteAllAxisStop(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Remotes the all axis stop.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.DropWatchStart(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Drop watch start.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="f">The f.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.DropWatchStop(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Drop watch stop.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetXAxisPosition(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Remotes the get X axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetYAxisPosition(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Remotes the get Y axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetZAxisPosition(AnchorPrintEngineRemote.ClientAPI)">
+            <summary>
+            Remotes the get Z axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetMainTankLevel(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the get main tank level.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetSubtankLevel(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the get subtank level.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetSubTankTemperature(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the get sub tank temperature.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.RemoteGetHeadTemperature(AnchorPrintEngineRemote.ClientAPI,System.Int32)">
+            <summary>
+            Remotes the get head temperature.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemotePrintDataFlushOut(AnchorPrintEngineRemote.PrintEngineProcessingStatus)">
+            <summary>
+            Is the remote print data flush out or not
+            </summary>
+            <param name="status">The status.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IsRemotePrinterDisconnected(AnchorPrintEngineRemote.PrintEngineProcessingStatus)">
+            <summary>
+            Are the remote printer disconnected.
+            </summary>
+            <param name="status">The status.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.PutTaskDelay(System.Int32)">
+            <summary>
+            Puts the task delay.
+            </summary>
+            <param name="time">The time.</param>
+            <returns>A Task.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.UITaskDelay(System.Int32)">
+            <summary>
+            UIS the task delay.
+            </summary>
+            <param name="time">The time.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.UIEnsurePEMonitorFinishCycle(System.Int32)">
+            <summary>
+            Make UI thread wait other threas work but not stop UI thread response
+            </summary>
+            <param name="time"></param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.ProfileFunction(System.String,System.Action,System.Boolean)">
+            <summary>
+            Profiles the function.
+            </summary>
+            <param name="name">The name.</param>
+            <param name="action">The action.</param>
+            <param name="log">If true, log.</param>
+            <returns>A TimeSpan.</returns>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorExtension.AnchorAppSetupInfoFolder">
+            <summary>
+            Gets or Sets the anchor app setup info folder.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.InitLogSystem(System.String,System.String)">
+            <summary>
+            Inits the log system.
+            </summary>
+            <param name="defaultlogname">The defaultlogname.</param>
+            <param name="config">The config.</param>
+        </member>
+        <member name="T:AnchorRemoteExtension.AnchorExtension.IniParameterAttribute">
+            <summary>
+            The ini parameter attribute.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorExtension.IniParameterAttribute.Comment">
+            <summary>
+            The comment.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorExtension.IniParameterAttribute.Name">
+            <summary>
+            The name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorExtension.IniParameterAttribute.Index">
+            <summary>
+            The index.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.IniParameterAttribute.#ctor(System.String,System.String,System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.AnchorExtension.IniParameterAttribute"/> class.
+            </summary>
+            <param name="name">The name.</param>
+            <param name="comment">The comment.</param>
+            <param name="index">The index.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.ListOfPropertiesFromInstance(System.Type)">
+            <summary>
+            List of properties from instance.
+            </summary>
+            <param name="AType">The A type.</param>
+            <returns>An array of PropertyInfos</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.ListOfPropertiesFromInstance(System.Object)">
+            <summary>
+            List of properties from instance.
+            </summary>
+            <param name="InstanceOfAType">The instance of A type.</param>
+            <returns>An array of PropertyInfos</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.DictionaryOfPropertiesFromInstance(System.Object)">
+            <summary>
+            Dictionaries the of properties from instance.
+            </summary>
+            <param name="InstanceOfAType">The instance of A type.</param>
+            <returns><![CDATA[Dictionary<string, PropertyInfo>]]></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.GetEnum_PrimitiveField(System.Object,System.Reflection.FieldInfo,System.String)">
+            <summary>
+            Gets the field.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="field">The field.</param>
+            <param name="sec">The sec.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.SetEnum_PrimitiveField(System.Object,System.Reflection.FieldInfo,System.String,System.String)">
+            <summary>
+            Sets the field.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="field">The field.</param>
+            <param name="s">The s.</param>
+            <param name="sec">The sec.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.GetEnum_PrimitiveProperty(System.Object,System.Reflection.PropertyInfo,System.String)">
+            <summary>
+            Gets the property.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="field">The field.</param>
+            <param name="sec">The sec.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.SetEnum_PrimitiveProperty(System.Object,System.Reflection.PropertyInfo,System.String,System.String)">
+            <summary>
+            Sets the property.
+            </summary>
+            <param name="obj">The obj.</param>
+            <param name="field">The field.</param>
+            <param name="s">The s.</param>
+            <param name="sec">The sec.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorExtension.ImplementsInterface(System.Type,System.Type)">
+            <summary>
+            Implements interface.
+            </summary>
+            <param name="type">The type.</param>
+            <param name="interface">The interface.</param>
+            <exception cref="T:System.ArgumentNullException"></exception>
+            <returns>A bool.</returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.EnumExtensions">
+            <summary>
+            The enum extensions.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.EnumExtensions.Box``1(System.Object,System.Object,System.Func{``0,``0,System.Boolean})">
+            Helper function for handling the value types. Boxes the
+            params to object so that the cast can be called on them.
+        </member>
+        <member name="T:AnchorRemoteExtension.StringExtensions">
+            <summary>
+            The string extensions.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.Take(System.String,System.Int32,System.Boolean)">
+            Like linq take - takes the first x characters
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.EnsureStartsWith(System.String,System.String,System.Boolean)">
+            <summary>
+                Ensures that a string starts with a given prefix.
+            </summary>
+            <param name = "input"></param>
+            <param name = "prefix"></param>
+            <param name = "ignoreCase"></param>
+            <returns>The string value including the prefix</returns>
+            <example>
+                <code>
+                    var extension = "txt";
+                    var fileName = string.Concat(file.Name, extension.EnsureStartsWith(".", true));
+                </code>
+            </example>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.EnsureEndsWith(System.String,System.String,System.Boolean)">
+            <summary>
+                Ensures that a string ends with a given suffix.
+            </summary>
+            <param name = "input"></param>
+            <param name = "suffix"></param>
+            <param name = "ignoreCase"></param>
+            <returns>The string value including the suffix</returns>
+            <example>
+                <code>
+                    var url = "http://www.google.com";
+                    url = url.EnsureEndsWith("/", true));
+                </code>
+            </example>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.ToBoolean(System.String)">
+            <summary>
+            Converts a string to a Boolean. ArgumentException is thrown if fails
+            </summary>
+            <param name="input"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.RemoveLastCharacter(System.String)">
+            <summary>
+            Removes the last character from a string
+            </summary>
+            <param name="input"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.RemoveLast(System.String,System.Int32)">
+            <summary>
+            Removes the last number of characters from a string
+            </summary>
+            <param name="input"></param>
+            <param name="number"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.RemoveFirstCharacter(System.String)">
+            <summary>
+            Removes the first character from a string
+            </summary>
+            <param name="input"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.RemoveFirst(System.String,System.Int32)">
+            <summary>
+            Removes the first number of characters from a string
+            </summary>
+            <param name="input"></param>
+            <param name="number"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.RemoveAllSpecialCharacters(System.String)">
+            <summary>
+            Removes all special characters from the string.
+            </summary>
+            <param name="input"></param>
+            <returns>The adjusted string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.LeftOf(System.String,System.Char)">
+            <summary>
+            Returns the first part of the string, up until the character c. If c is not found in the
+            string the whole string is returned.
+            </summary>
+            <param name="input">String to truncate</param>
+            <param name="c">Separator</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.RightOf(System.String,System.Char)">
+            <summary>
+            Returns right part of the string, after the character c. If c is not found in the
+            string the whole string is returned.
+            </summary>
+            <param name="input">String to truncate</param>
+            <param name="c">Separator</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.DoesNotStartWith(System.String,System.String)">
+            <summary>
+            Returns true if string does not start with the pattern, otherwise false. If patern is null or empty, false will be returned.
+            </summary>
+            <param name="input"></param>
+            <param name="pattern"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.DoesNotEndWith(System.String,System.String)">
+            <summary>
+            Returns true if string does not end with the pattern, otherwise false. If patern is null or empty, false will be returned.
+            </summary>
+            <param name="input"></param>
+            <param name="pattern"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.FirstChar(System.String)">
+            <summary>
+            Returns first character in a string
+            </summary>
+            <param name="input"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.LastChar(System.String)">
+            <summary>
+            Returns last character in a string
+            </summary>
+            <param name="input"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.FirstChars(System.String,System.Int32)">
+            <summary>
+            Returns first number of characters in string
+            </summary>
+            <param name="input"></param>
+            <param name="number"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.UppercaseFirst(System.String)">
+            <summary>
+            Returns string with first char upercase
+            </summary>
+            <param name="input"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsEmpty(System.Collections.ICollection)">
+            <summary>
+            Tests if the collection is empty. Throws an <see cref="T:System.ArgumentNullException"/>
+            if the the value is null
+            </summary>
+            <param name="input">The collection to test.</param>
+            <returns>True if the collection is empty.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNull(System.Object)">
+            <summary>
+                Returns TRUE, if specified target reference equals null.
+                Otherwise returns FALSE.
+            </summary>
+            <param name = "input">Target reference. Can be null.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNull``1(``0)">
+            <summary>
+                Returns TRUE, if specified target reference equals null.
+                Otherwise returns FALSE.
+            </summary>
+            <typeparam name = "T">Type of target.</typeparam>
+            <param name = "input">Target reference. Can be null.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNotNull(System.Object)">
+            <summary>
+                Returns TRUE, if specified target reference does not equal null.
+                Otherwise returns FALSE.
+            </summary>
+            <param name = "input">Target reference. Can be null.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNotNull``1(``0)">
+            <summary>
+                Returns TRUE, if specified target reference does not equal null.
+                Otherwise returns FALSE.
+            </summary>
+            <typeparam name = "T">Type of target.</typeparam>
+            <param name = "input">Target reference. Can be null.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNullOrEmpty(System.Collections.ICollection)">
+            <summary>
+            Checks if a Collection is null or empty
+            </summary>
+            <param name="input">Target reference. Can be null.</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNullOrEmpty(System.Collections.IDictionary)">
+            <summary>
+            Checks if a Dictionary is null or empty
+            </summary>
+            <param name="input">Target reference. Can be null.</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNullOrEmpty(System.Collections.IList)">
+            <summary>
+            Checks if a List is null or empty
+            </summary>
+            <param name="input">Target reference. Can be null.</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNotNullOrEmpty(System.String)">
+            <summary>
+            Checks if an string is not null or empty
+            </summary>
+            <param name = "input">Target reference. Can be null.</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IfNullOrEmpty(System.String,System.String)">
+            <summary>
+                Checks if a string is null or empty and returns a default value if fails
+            </summary>
+            <param name = "value"></param>
+            <param name = "defaultValue"></param>
+            <returns>Either the string or the default value.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.StringExtensions.IsNullOrEmptyOrWhiteSpace(System.String)">
+            <summary>
+            It returns true if string is null or empty or just a white space otherwise it returns false
+            </summary>
+            <param name = "input">Target reference. Can be null.</param>
+            <returns></returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.AnchorEnumConverter">
+            <summary>
+            Enum typeConverter
+            用此類之前，必須保證在枚舉項中定義了Description
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorEnumConverter.dic">
+            <summary>
+            枚舉項集合
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.LoadDic(System.ComponentModel.ITypeDescriptorContext)">
+            <summary>
+            加载枚举项集合
+            </summary>
+            <param name="context"></param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.CanConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <param name="sourceType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.ConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <param name="culture"></param>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.CanConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <param name="destinationType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.GetStandardValuesSupported(System.ComponentModel.ITypeDescriptorContext)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.GetStandardValuesExclusive(System.ComponentModel.ITypeDescriptorContext)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.GetStandardValues(System.ComponentModel.ITypeDescriptorContext)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+            <param name="culture"></param>
+            <param name="value"></param>
+            <param name="destinationType"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorEnumConverter.GetEnumValueDesDic(System.Type)">
+            <summary>
+            记载枚举的值+描述
+            </summary>
+            <param name="enumType"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.AnchorGrpcExtension">
+            <summary>
+            The anchor extension to do routine function
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorGrpcExtension.StopWatch">
+            <summary>
+            The stop watch.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.#cctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.AnchorExtension"/> class.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteNotInitilized(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            print engine is not inited
+            </summary>
+            <param name="AnchorEngineClient"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.HaveDataInBaord(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Have some raster data in print engine
+            </summary>
+            <param name="AnchorEngineClient"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.TakePrintEngineResetOnline(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Rest print Engine and take on line 
+            </summary>
+            <param name="PrintRemoteAPI"></param>
+            <param name="WaittimeInit"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.TakePrintEngineResetOnline(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Rest print Engine and take on line 
+            </summary>
+            <param name="PrintRemoteAPI"></param>
+            <param name="WaittimeInit"></param>
+            <param name="WaitOffLine"></param>
+            <param name="OnDelayTime"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.TakePrintEngineToOnline(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Take the print engine to online.
+            </summary>
+            <param name="PrintRemoteAPI">The print remote API.</param>
+            <param name="WaittimeInit">The waittime init.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteReadyPrintStop(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Printer Is Ready To Print(Can print file)
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteReadyPrintStopEmtpyQueue(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Printer Is Ready To Print(Can print file) and print queue is empty
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteJobInQueue(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Remotes the job in queue.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>An int.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteEmtpyQueue(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote emtpy queue.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemotePrintFlushComplete(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote print flush complete.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteNotInit(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote not init.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteInPrinting(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote in printing.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteOffline(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote offline.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteExit(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote exit.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteError(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote error.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteStandBy(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote stand by.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteIDLE(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote IDLE.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemotePrintEngineState(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Remote the print engine state.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A _MACHINE_STATE_.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemoteReadyPrintSend(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Is remote ready print send.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteMoveX(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move X axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteReadControllerStartCommandStatus(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the read controller start command status.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="reg">The reg.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteMoveY(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32,System.Double,System.Int32)">
+            <summary>
+             Machine Move Y axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteMoveZ(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move Z axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteMoveScan(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move Scan axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteSetSetUV_LeftLampPower(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the set set U V left lamp power.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="power">The power.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteSetSetUV_LeftLamp(AnchorPrintEngineRemote.ClientAPIGrpc,System.Double,System.Double)">
+            <summary>
+            Remotes the set set U V left lamp.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="leftMin">The left min.</param>
+            <param name="leftMax">The left max.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteSetSetUV_RightLamp(AnchorPrintEngineRemote.ClientAPIGrpc,System.Double,System.Double)">
+            <summary>
+            Remotes the set set U V right lamp.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="RightMin">The right min.</param>
+            <param name="RightMax">The right max.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteSetSetUV_RightLampPower(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the set set U V right lamp power.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="power">The power.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteAllAxisStop(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Remotes the all axis stop.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DropWatchStart(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Drop watch start.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="f">The f.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DropWatchStop(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Drop watch stop.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetXAxisPosition(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Remotes the get X axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetYAxisPosition(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Remotes the get Y axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetZAxisPosition(AnchorPrintEngineRemote.ClientAPIGrpc)">
+            <summary>
+            Remotes the get Z axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetMainTankLevel(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the get main tank level.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetSubtankLevel(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the get subtank level.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetSubTankTemperature(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the get sub tank temperature.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.RemoteGetHeadTemperature(AnchorPrintEngineRemote.ClientAPIGrpc,System.Int32)">
+            <summary>
+            Remotes the get head temperature.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemotePrintDataFlushOut(AnchorPrintEngineRemote.PrintEngineProcessingStatus)">
+            <summary>
+            Is the remote print data flush out or not
+            </summary>
+            <param name="status">The status.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.IsRemotePrinterDisconnected(AnchorPrintEngineRemote.PrintEngineProcessingStatus)">
+            <summary>
+            Are the remote printer disconnected.
+            </summary>
+            <param name="status">The status.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DoPrintJobTpModeDialog(AnchorPrintEngineRemote.ClientAPIGrpc,System.String,System.Boolean,System.Double,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode dialog.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="testprintfolder">The testprintfolder.</param>
+            <param name="AlwaysForwardMode">If true, always forward mode.</param>
+            <param name="finalprintoffset">The finalprintoffset.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DoPrintJobTpModeWOffset(AnchorPrintEngineRemote.ClientAPIGrpc,System.String,System.Boolean,System.Double,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode W offset.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="AlwaysForwardMode">If true, always forward mode.</param>
+            <param name="finalprintoffset">The finalprintoffset.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DoPrintJobTpModeWOffset(AnchorPrintEngineRemote.ClientAPIGrpc,System.String,System.Double,System.String,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode W offset.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="finalprintoffset">The finalprintoffset.</param>
+            <param name="setprintmode">The setprintmode.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DoPrintJobTpModeOffsetXY(AnchorPrintEngineRemote.ClientAPIGrpc,System.String,System.Boolean,System.Double,System.Double,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode offset XY.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="NormalDir">If true, normal dir.</param>
+            <param name="finalprintoffsetx">The finalprintoffsetx.</param>
+            <param name="finalprintoffsety">The finalprintoffsety.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.DoPrintJobTpModeOffsetXY(AnchorPrintEngineRemote.ClientAPIGrpc,System.String,System.Double,System.Double,System.String,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode offset XY.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="finalprintoffsetx">The finalprintoffsetx.</param>
+            <param name="finalprintoffsety">The finalprintoffsety.</param>
+            <param name="setprintmode">The setprintmode.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.ColorModeIsTpMode(System.String)">
+            <summary>
+            Colors mode is tp mode.
+            </summary>
+            <param name="u">The U.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorGrpcExtension.CmdLock">
+            <summary>
+            The cmd lock.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.SendPrintEngineCommandLock(AnchorPrintEngineRemote.ClientAPIGrpc,System.String)">
+            <summary>
+            Send print engine command lock.
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="cmd">The cmd.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorGrpcExtension.PrintBmp(AnchorPrintEngineRemote.ClientAPIGrpc,System.String)">
+            <summary>
+            Print the bmp.
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.Extensions">
+            <summary>
+            The extensions.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.CenterFormToScreen(System.Windows.Forms.Form)">
+            <summary>
+            Center the form to screen.
+            </summary>
+            <param name="form">The form.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.IsDesignerHosted(System.Windows.Forms.Control)">
+            <summary>
+            Is designer hosted.
+            </summary>
+            <param name="ctrl">The ctrl.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.IsInDesignMode">
+            <summary>
+            Is in design mode.
+            </summary>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.IsInDesignMode(System.Windows.Forms.Control)">
+            <summary>
+            Extension method to return if the control is in design mode
+            </summary>
+            <param name="control">Control to examine</param>
+            <returns>True if in design mode, otherwise false</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.ResolveDesignMode(System.Windows.Forms.Control)">
+            <summary>
+            Method to test if the control or it's parent is in design mode
+            </summary>
+            <param name="control">Control to examine</param>
+            <returns>True if in design mode, otherwise false</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.GetAssemblyDirectory">
+            <summary>
+            Gets the assembly directory.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Extensions.GetApplicationVersion">
+            <summary>
+            Gets the application version.
+            </summary>
+            <returns>An AnchorVersion.</returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.Utililty">
+            <summary>
+            The utililty.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.DecodeFromUtf8(System.String)">
+            <summary>
+            Decodes the from utf8.
+            </summary>
+            <param name="utf8String">The utf8 string.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.SaveBitmapUsingExtension(System.Drawing.Bitmap,System.String)">
+            <summary>
+            Save bitmap using extension.
+            </summary>
+            <param name="bm">The bm.</param>
+            <param name="filename">The filename.</param>
+            <exception cref="T:System.NotSupportedException"></exception>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.RotateBitmap(System.Drawing.Bitmap,System.Single)">
+            <summary>
+            Rotates the bitmap.
+            </summary>
+            <param name="bm">The bm.</param>
+            <param name="angle">The angle.</param>
+            <returns>A Bitmap.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.GetPointBounds(System.Drawing.PointF[],System.Single@,System.Single@,System.Single@,System.Single@)">
+            <summary>
+            Get the point bounds.
+            </summary>
+            <param name="points">The points.</param>
+            <param name="xmin">The xmin.</param>
+            <param name="xmax">The xmax.</param>
+            <param name="ymin">The ymin.</param>
+            <param name="ymax">The ymax.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.TryConvertTo``1(System.String,System.Object@)">
+            <summary>
+            Try convert to.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="value">The value.</param>
+            <param name="result">The result.</param>
+            <exception cref="T:System.InvalidCastException"></exception>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.GetAssemblies">
+            <summary>
+            Gets the assemblies.
+            </summary>
+            <returns><![CDATA[IEnumerable<Assembly>]]></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.GetListOfEntryAssemblyWithReferences">
+            <summary>
+            Get the list of entry assembly with references.
+            </summary>
+            <returns><![CDATA[List<Assembly>]]></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.GetTypesImplementingInterface(System.String,System.String)">
+            <summary>
+            Gets the types implementing interface.
+            </summary>
+            <param name="interfaceTypeName">The interface type name.</param>
+            <param name="assembliesNameStartWith">The assemblies name start with.</param>
+            <returns><![CDATA[List<Type>]]></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.TypeImplementsInterface(System.Type,System.String)">
+            <summary>
+            Type implements interface.
+            </summary>
+            <param name="theType">The the type.</param>
+            <param name="interfaceName">The interface name.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.FixFilePathCasing(System.String)">
+            <summary>
+             Get real path with corrct case
+            </summary>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Utililty.FindRealFileNameWithCAPS(System.String)">
+            <summary>
+            Get real path with corrct case, It accepts both files and dirs.
+            </summary>
+            <param name="sDirOrFile"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.ObjectPrint">
+            <summary>
+            Object Print By Delegate
+            </summary>
+        </member>
+        <member name="T:AnchorRemoteExtension.AnchorApplicationInfo">
+            <summary>
+            This class provides information about the running application.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._productName">
+            <summary>
+            The product name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._version">
+            <summary>
+            The version.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._company">
+            <summary>
+            The company.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._copyright">
+            <summary>
+            The copyright.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._applicationPath">
+            <summary>
+            The application path.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._applicationId">
+            <summary>
+            The application id.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._assemblyId">
+            <summary>
+            The assembly id.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._userDataFolderById">
+            <summary>
+            The user data folder by id.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._userRoamingDataFolderById">
+            <summary>
+            The user roaming data folder by id.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._allUsersDataFolderById">
+            <summary>
+            The all users data folder by id.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._userDataFolder">
+            <summary>
+            The user data folder.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._userRoamingDataFolder">
+            <summary>
+            The user roaming data folder.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._allUsersDataFolder">
+            <summary>
+            The all users data folder.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.AnchorApplicationInfo._currentDomainConfigFile">
+            <summary>
+            The current domain config file.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.AnchorAppSetupInfoFolder">
+            <summary>
+            Gets or Sets the anchor app setup info folder.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ApplicationRunningFolder">
+            <summary>
+            Gets the application running folder.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ApplicationSettingFolder">
+            <summary>
+            Gets the application setting folder.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ApplicationAssemblyFolder">
+            <summary>
+            Gets the application assembly folder.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.AnchorApplicationConfigurationFileName">
+            <summary>
+            Gets or Sets the anchor application configuration file name.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.AnchorConfigurationFilePath">
+            <summary>
+            Gets the anchor configuration file path.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.#cctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.AnchorApplicationInfo"/> class.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ApplicationVersion">
+            <summary>
+            Gets the application version.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ProductName">
+            <summary>
+            Gets the product name of the application.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.Version">
+            <summary>
+            Gets the version number of the application.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.Company">
+            <summary>
+            Gets the company of the application.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.Copyright">
+            <summary>
+            Gets the copyright information of the application.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ApplicationPath">
+            <summary>
+            Gets the path for the executable file that started the application, not including the executable name.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.ApplicationId">
+            <summary>
+            Get the Application Guid
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.AssemblyId">
+            <summary>
+            Get the current assembly Guid.
+            <remarks>
+            Note that the Assembly Guid is not necessarily the same as the
+            Application Guid - if this code is in a DLL, the Assembly Guid
+            will be the Guid for the DLL, not the active EXE file.
+            </remarks>
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.UserDataFolderById">
+            <summary>
+            Get the current user data folder by id
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.UserRoamingDataFolderById">
+            <summary>
+            Get the current user roaming data folder by id
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.AllUsersDataFolderById">
+            <summary>
+            Get all users data folder by id
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.UserDataFolder">
+            <summary>
+            Get the current user data folder
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.UserRoamingDataFolder">
+            <summary>
+            Get the current user roaming data folder
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.AllUsersDataFolder">
+            <summary>
+            Get all users data folder
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.AnchorApplicationInfo.CurrentDomainConfigFile">
+            <summary>
+            Get current domain config file
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetProductName">
+            <summary>
+            Gets the product name.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetVersion">
+            <summary>
+            Gets the version.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetCompany">
+            <summary>
+            Gets the company.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetCopyright">
+            <summary>
+            Gets the copyright.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetApplicationPath">
+            <summary>
+            Gets the application path.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetApplicationId">
+            <summary>
+            Gets the application id.
+            </summary>
+            <returns>A Guid.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetAssemblyId">
+            <summary>
+            Gets the assembly id.
+            </summary>
+            <returns>A Guid.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetUserDataFolderById">
+            <summary>
+            Gets the user data folder by id.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetUserRoamingDataFolderById">
+            <summary>
+            Gets the user roaming data folder by id.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetAllUsersDataFolderById">
+            <summary>
+            Gets the all users data folder by id.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetUserDataFolder">
+            <summary>
+            Gets the user data folder.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetUserRoamingDataFolder">
+            <summary>
+            Gets the user roaming data folder.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetAllUsersDataFolder">
+            <summary>
+            Gets the all users data folder.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.CreatePath(System.String)">
+            <summary>
+            Creates the path.
+            </summary>
+            <param name="path">The path.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorApplicationInfo.GetCurrentDomainConfigFile">
+            <summary>
+            Gets the current domain config file.
+            </summary>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.SetDllDirectory(System.String)">
+            <summary>
+            Sets the dll directory.
+            </summary>
+            <param name="lpPathName">The lp path name.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.LoadLibrary(System.String)">
+            <summary>
+            Load library.
+            </summary>
+            <param name="lpFileName">The lp file name.</param>
+            <returns>An IntPtr.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.AddDllDirectory(System.String)">
+            <summary>
+            Add dll directory.
+            </summary>
+            <param name="NewDirectory">The new directory.</param>
+            <returns>An int.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.Set64Or32BitDllDir(System.String,System.String)">
+            <summary>
+            Set64s the or32 bit dll dir.
+            </summary>
+            <param name="x64DirName">The x64 dir name.</param>
+            <param name="x86DirName">The x86 dir name.</param>
+            <exception cref="N:System"></exception>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.Add64Or32BitDllDir(System.String,System.String)">
+            <summary>
+            Add64s the or32 bit dll dir.
+            </summary>
+            <param name="x64DirName">The x64 dir name.</param>
+            <param name="x86DirName">The x86 dir name.</param>
+            <exception cref="N:System"></exception>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.AddDllPath(System.String)">
+            <summary>
+            Add dll path.
+            </summary>
+            <param name="dllDirectory">The dll directory.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.SetNativeDllPath(System.String,System.String)">
+            <summary>
+            Sets the native dll path.
+            </summary>
+            <param name="dllDirectory">The dll directory.</param>
+            <param name="DLLName">The DLL name.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.TestNativeDllModule(System.String)">
+            <summary>
+            Test native dll module.
+            </summary>
+            <param name="DLLName">The DLL name.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.SetAnchorImagePath(System.String)">
+            <summary>
+            very important note, In/before this function could not use readonly or some initialized var, it will cause dll not load
+            </summary>
+            <param name="dllDirectory">default location = @"C:\Anchor\A_PE\GeniImage"</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.AnchorImageEnviroment.TestGeniImageModule">
+            <summary>
+            Test geni image module.
+            </summary>
+            <returns>A bool.</returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.ClientAPInterfaceExtension">
+            <summary>
+            The anchor extension to do routine function
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.#cctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.AnchorExtension"/> class.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.ClientAPInterfaceExtension.LabelRemoteRestartCmd">
+            <summary>
+            The label remote restart cmd.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RestartHostLabelPrintProcess(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Restarts the host label print process.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.ClientAPInterfaceExtension.LabelRemotePauseCmd">
+            <summary>
+            The label remote pause cmd.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PasueHostLabelPrintProcess(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Pasues the host label print process.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.ClientAPInterfaceExtension.LabelRemoteResumeCmd">
+            <summary>
+            The label remote resume cmd.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetPrinterStatus(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get printer status.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An AnchorPrintEngineRPC.PrintEngineInfoJson.PrinterStatus</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetPeripheralStatus(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get peripheral status.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An AnchorPrintEngineRPC.PrintEngineInfoJson.PeripheralStatus</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetAccumulateColor_FireCount(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get accumulate color fire count.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns><![CDATA[List<AnchorPrintEngineRPC.PrintEngineInfoJson.InkCount>]]></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetPrintEngineBoardStatus(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Get print engine board status.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <param name="type">The type.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A BoardStatus</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrinterFinish(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Printers finish.
+            </summary>
+            <param name="board">The board.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrinterReadyPrint(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Printers ready print.
+            </summary>
+            <param name="board">The board.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetPrintEngineBoardStatusAndCheckSeamless(AnchorPrintEngineRPC.ClientAPInterface,AnchorRemoteExtension.BoardStatus,System.Int32)">
+            <summary>
+            Get Print Board Status and check with last record to determini othe state
+            </summary>
+            <param name="clientapi"></param>
+            <param name="prevstatus"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrintedPageSinglePass(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Printed page single pass.
+            </summary>
+            <param name="board">The board.</param>
+            <returns>An int</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RestPrintedPageSinglePass(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Rest printed page single pass.
+            </summary>
+            <param name="board">The board.</param>
+            <returns>An int</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrintedPageScanning(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Printed page scanning.
+            </summary>
+            <param name="board">The board.</param>
+            <returns>An int</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RestPrintedPageScanning(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Rest printed page scanning.
+            </summary>
+            <param name="board">The board.</param>
+            <returns>An int</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrintProcessStatus(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Print process status.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A BoardStatus</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.ResumeHostLabelPrintProcess(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Resumes the host label print process.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteMoveX(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move X axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteReadControllerStartCommandStatus(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remotes the read controller start command status.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="reg">The reg.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteMoveY(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Double,System.Int32)">
+            <summary>
+             Machine Move Y axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteMoveZ(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move Z axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteMoveScan(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Double,System.Int32)">
+            <summary>
+            Machine Move Scan axis 
+            </summary>
+            <param name="abs">absolute movement</param>
+            <param name="distance">distance</param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteMoveXYZ(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Double,System.Double,System.Double,System.Int32)">
+            <summary>
+            Remote move XYZ.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="abs">The abs.</param>
+            <param name="x">The X.</param>
+            <param name="y">The Y.</param>
+            <param name="z">The Z.</param>
+            <param name="speed">The speed.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteMoveXY(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Double,System.Double,System.Int32)">
+            <summary>
+            Remote move XY.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="abs">The abs.</param>
+            <param name="x">The X.</param>
+            <param name="y">The Y.</param>
+            <param name="speed">The speed.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteSetSetUV_LeftLampPower(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remotes the set set U V left lamp power.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="power">The power.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteSetSetUV_LeftLamp(AnchorPrintEngineRPC.ClientAPInterface,System.Double,System.Double)">
+            <summary>
+            Remotes the set set U V left lamp.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="leftMin">The left min.</param>
+            <param name="leftMax">The left max.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteSetSetUV_RightLamp(AnchorPrintEngineRPC.ClientAPInterface,System.Double,System.Double)">
+            <summary>
+            Remotes the set set U V right lamp.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="RightMin">The right min.</param>
+            <param name="RightMax">The right max.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteSetSetUV_RightLampPower(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remotes the set set U V right lamp power.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="power">The power.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteAllAxisStop(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remotes the all axis stop.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DropWatchStart(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Drop watch start.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="f">The f.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DropWatchStop(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Drop watch stop.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetXAxisPosition(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remotes the get X axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetYAxisPosition(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remotes the get Y axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetZAxisPosition(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remotes the get Z axis position.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetXYZPosition(AnchorPrintEngineRPC.ClientAPInterface,System.Double@,System.Double@,System.Double@)">
+            <summary>
+            Get XYZ position.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="x">The X.</param>
+            <param name="y">The Y.</param>
+            <param name="z">The Z.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetXYZPositionNoUpdate(AnchorPrintEngineRPC.ClientAPInterface,System.Double@,System.Double@,System.Double@)">
+            <summary>
+            Get XYZ position no update.
+            </summary>
+            <param name="rapi">The rapi.</param>
+            <param name="x">The X.</param>
+            <param name="y">The Y.</param>
+            <param name="z">The Z.</param>
+            <exception cref="T:System.Exception"></exception>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetMainTankLevel(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remote get main tank level.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <param name="index">The index.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetAllMainTankLevel(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remote get all main tank level.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An array of bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetSubtankLevel(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remotes the get subtank level.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetAllSubtankLevel(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remote get all subtank level.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An array of bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetSubTankTemperature(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remotes the get sub tank temperature.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetAllSubTankTemperature(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remote get all sub tank temperature.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An array of double</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetRecirTankPumps(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remote get recir tank pumps.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <param name="index">The index.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetAllRecirTankPumps(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remote get all recir tank pumps.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An array of bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetRecirTankLevels(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remote get recir tank levels.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <param name="index">The index.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetAllRecirTankLevels(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remote get all recir tank levels.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An array of bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetHeadTemperature(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Remotes the get head temperature.
+            </summary>
+            <param name="api">The api.</param>
+            <param name="index">The index.</param>
+            <returns>A double.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteGetAllHeadTemperature(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remote get all head temperature.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>An array of double</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetBackPressure(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get back pressure.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <returns>A double</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetBackPressure2(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get back pressure2.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <returns>A double</returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.ClientAPInterfaceExtension.ePRINTERSTATE">
+            <summary>
+            The es PRINTERSTATES.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemotePrintDataFlushOut(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Is the remote print data flush out or not
+            </summary>
+            <param name="status">The status.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemotePrinterDisconnected(AnchorRemoteExtension.BoardStatus)">
+            <summary>
+            Are the remote printer disconnected.
+            </summary>
+            <param name="status">The status.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemoteNotInit(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is remote not init.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemoteError(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is remote error.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemoteOffline(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is remote offline.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.TakePrintEngineToOffline(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Int32)">
+            <summary>
+            Take print engine converts to offline.
+            </summary>
+            <param name="PrintRemoteAPI">The print remote API.</param>
+            <param name="WaitOffLine">The wait off line.</param>
+            <param name="TimeOut">The time out.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.TakePrintEngineToOnline(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Take print engine converts to online.
+            </summary>
+            <param name="clientapi">The clientapi.</param>
+            <param name="WaittimeInit">The waittime init.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemoteReadyPrintStop(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Is Remote Ready Print Stop
+            </summary>
+            <param name="AnchorEngineClient"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.RemoteJobInQueue(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Remotes the job in queue.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>An int.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemotePrintFlushComplete(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Is remote print flush complete.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.TakePrintEngineResetOnline(AnchorPrintEngineRPC.ClientAPInterface,System.Int32)">
+            <summary>
+            Take print engine reset online.
+            </summary>
+            <param name="PrintRemotebaseAPI">The print remotebase API.</param>
+            <param name="WaittimeInit">The waittime init.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.TakePrintEngineResetOnline(AnchorPrintEngineRPC.ClientAPInterface,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Take print engine reset online.
+            </summary>
+            <param name="PrintRemotebaseAPI">The print remotebase API.</param>
+            <param name="WaittimeInit">The waittime init.</param>
+            <param name="WaitOffLine">The wait off line.</param>
+            <param name="OnDelayTime">The on delay time.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DoPrintJobTpModeDialog(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Boolean,System.Double,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode dialog.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="testprintfolder">The testprintfolder.</param>
+            <param name="AlwaysForwardMode">If true, always forward mode.</param>
+            <param name="finalprintoffset">The finalprintoffset.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DoPrintJobTpModeWOffset(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Boolean,System.Double,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode W offset.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="AlwaysForwardMode">If true, always forward mode.</param>
+            <param name="finalprintoffset">The finalprintoffset.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DoPrintJobTpModeWOffset(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.String,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode W offset.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="finalprintoffset">The finalprintoffset.</param>
+            <param name="setprintmode">The setprintmode.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DoPrintJobTpModeOffsetXY(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Boolean,System.Double,System.Double,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode offset XY.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="NormalDir">If true, normal dir.</param>
+            <param name="finalprintoffsetx">The finalprintoffsetx.</param>
+            <param name="finalprintoffsety">The finalprintoffsety.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <exception cref="T:System.Exception"></exception>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.DoPrintJobTpModeOffsetXY(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.Double,System.String,System.Int32,System.Int32,System.Int32,System.Boolean)">
+            <summary>
+            Does print job tp mode offset XY.
+            </summary>
+            <param name="remote">The remote.</param>
+            <param name="PrtFile">The prt file.</param>
+            <param name="finalprintoffsetx">The finalprintoffsetx.</param>
+            <param name="finalprintoffsety">The finalprintoffsety.</param>
+            <param name="setprintmode">The setprintmode.</param>
+            <param name="wtime">The wtime.</param>
+            <param name="maxqueuejobs">The maxqueuejobs.</param>
+            <param name="JobDelayTime">The job delay time.</param>
+            <param name="continuePrint">If true, continue print.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemoteNotInitilized(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            print engine is not inited
+            </summary>
+            <param name="AnchorEngineClient"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsRemoteInPrinting(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Is remote in printing.
+            </summary>
+            <param name="AnchorEngineClient">The anchor engine client.</param>
+            <returns>A bool.</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.ColorModeIsTpMode(System.String)">
+            <summary>
+            Colors mode is tp mode.
+            </summary>
+            <param name="u">The U.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="F:AnchorRemoteExtension.ClientAPInterfaceExtension.CmdLock">
+            <summary>
+            The cmd lock.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SendPrintEngineCommandLock(AnchorPrintEngineRPC.ClientAPInterface,System.String)">
+            <summary>
+            Send print engine command lock.
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="cmd">The cmd.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrintBmp(AnchorPrintEngineRPC.ClientAPInterface,System.String)">
+            <summary>
+            Print the bmp.
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.Print(AnchorPrintEngineRPC.ClientAPInterface,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.PrintWOffset(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double)">
+            <summary>
+            Print W offset.
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <param name="W">The W.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.Print(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.Double)">
+            <summary>
+            
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <param name="h">The H.</param>
+            <param name="W">The W.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.Print(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.Double,System.Double,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <param name="h">The H.</param>
+            <param name="w">The W.</param>
+            <param name="z">The Z.</param>
+            <param name="WDPI">The WDPI.</param>
+            <param name="HDPI">The HDPI.</param>
+            <param name="BPP">The BPP.</param>
+            <param name="copy">The copy.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.Print(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.Double,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <param name="h">The H.</param>
+            <param name="w">The W.</param>
+            <param name="WDPI">The WDPI.</param>
+            <param name="HDPI">The HDPI.</param>
+            <param name="BPP">The BPP.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.Print(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.Double,System.Double,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <param name="h">The H.</param>
+            <param name="w">The W.</param>
+            <param name="z">The Z.</param>
+            <param name="copy">The copy.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.Print(AnchorPrintEngineRPC.ClientAPInterface,System.String,System.Double,System.Double,System.Double,System.Double,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="file">The file.</param>
+            <param name="h">The H.</param>
+            <param name="w">The W.</param>
+            <param name="z">The Z.</param>
+            <param name="speed">The speed.</param>
+            <param name="copy">The copy.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="P:AnchorRemoteExtension.ClientAPInterfaceExtension.Seamless">
+            <summary>
+            Gets the seamless.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.ClientAPInterfaceExtension.InternalPD">
+            <summary>
+            Gets the internal PD.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.ClientAPInterfaceExtension.PDLockoutON">
+            <summary>
+            Gets the PD lockout ON.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.ClientAPInterfaceExtension.PDLockoutOFF">
+            <summary>
+            Gets the PD lockout OFF.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetSinglePassMode(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get single pass mode.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetSinglePassMode(AnchorPrintEngineRPC.ClientAPInterface,System.String)">
+            <summary>
+            Set single pass mode.
+            </summary>
+            <param name="RemoteAPI">The remote API.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetSeamlessMode(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Set seamless mode.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetPDLockoutON(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Set PD lockout ON.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetInternalPD(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Set internal PD.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetPDLockoutOFF(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Set PD lockout OFF.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsSeamlessMode(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is seamless mode.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsPDLockoutON(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is PD lockout ON.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsInternalPD(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is internal PD.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.IsPDLockoutOFF(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Checks if is PD lockout OFF.
+            </summary>
+            <param name="api">The api.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetPrinterMinimumGap(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get printer minimum gap.
+            </summary>
+            <param name="client">The client.</param>
+            <returns>A double</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.GetSingle_MinimumGap(AnchorPrintEngineRPC.ClientAPInterface)">
+            <summary>
+            Get single minimum gap.
+            </summary>
+            <param name="client">The client.</param>
+            <returns>A double</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetSingle_MinimumGap(AnchorPrintEngineRPC.ClientAPInterface,System.Double)">
+            <summary>
+            Set single minimum gap.
+            </summary>
+            <param name="client">The client.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.ClientAPInterfaceExtension.SetPrinterMinimumGap(AnchorPrintEngineRPC.ClientAPInterface,System.Double)">
+            <summary>
+            Set printer minimum gap.
+            </summary>
+            <param name="client">The client.</param>
+            <param name="value">The value.</param>
+        </member>
+        <member name="T:AnchorRemoteExtension.BoardStatus">
+            <summary>
+            The board status.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OnlineJobQueue">
+            <summary>
+            The online job queue.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OnlineJobQueueIn">
+            <summary>
+            The online job queue in.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OnlineJobQueueOut">
+            <summary>
+            The online job queue out.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OnlinePause">
+            <summary>
+            The online pause.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OnlineStop">
+            <summary>
+            The online stop.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OfflineJobQueue">
+            <summary>
+            The offline job queue.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OfflineJobQueueIn">
+            <summary>
+            The offline job queue in.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OfflineJobQueueOut">
+            <summary>
+            The offline job queue out.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OfflinePause">
+            <summary>
+            The offline pause.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.OfflineStop">
+            <summary>
+            The offline stop.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionConnect">
+            <summary>
+            The motion connect.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionBusy">
+            <summary>
+            The motion busy.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionJobQueue">
+            <summary>
+            The motion job queue.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionJobQueueIn">
+            <summary>
+            The motion job queue in.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionJobQueueOut">
+            <summary>
+            The motion job queue out.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionPause">
+            <summary>
+            The motion pause.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.MotionStop">
+            <summary>
+            The motion stop.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralConnect">
+            <summary>
+            The peripheral connect.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralBusy">
+            <summary>
+            The peripheral busy.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralJobQueue">
+            <summary>
+            The peripheral job queue.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralJobQueueIn">
+            <summary>
+            The peripheral job queue in.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralJobQueueOut">
+            <summary>
+            The peripheral job queue out.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralPause">
+            <summary>
+            The peripheral pause.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PeripheralStop">
+            <summary>
+            The peripheral stop.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintConnect">
+            <summary>
+            Print connect.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintBusy">
+            <summary>
+            Print busy.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintJobQueue">
+            <summary>
+            Print job queue.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintJobQueueIn">
+            <summary>
+            Print job queue in.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintJobQueueOut">
+            <summary>
+            Print job queue out.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintPause">
+            <summary>
+            Print pause.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintStop">
+            <summary>
+            Print stop.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintState">
+            <summary>
+            Print state.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterState">
+            <summary>
+            The printer state.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterPccState">
+            <summary>
+            The printer pcc state.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterHdcState">
+            <summary>
+            The printer hdc state.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterHeadPowerInProgress">
+            <summary>
+            The printer head power in progress.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrintError">
+            <summary>
+            Print error.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterAbsXCount">
+            <summary>
+            The printer abs X count.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterEncoderCount">
+            <summary>
+            The printer encoder count.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterEncoderActive">
+            <summary>
+            The printer encoder active.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterCurrentPrintFreq">
+            <summary>
+            The printer current print freq.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterMaxPrintFreq">
+            <summary>
+            The printer max print freq.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterPdCount">
+            <summary>
+            The printer pd count.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterPDActive">
+            <summary>
+            The printer PD active.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterPrintCount">
+            <summary>
+            The printer print count.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterDocCount">
+            <summary>
+            The printer doc count.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterTotalCopies">
+            <summary>
+            The printer total copies.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.PrinterCurrentDoc">
+            <summary>
+            The printer current doc.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.Printer_P_DocsSent">
+            <summary>
+            The printer P docs sent.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.Printer_F_DocsSent">
+            <summary>
+            The printer F docs sent.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.JobBuffer">
+            <summary>
+            The job buffer.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.JobsIn">
+            <summary>
+            The jobs in.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.JobsOut">
+            <summary>
+            The jobs out.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.LastSendJobID">
+            <summary>
+            Last send job ID.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.StartRecordAbsCount">
+            <summary>
+            Start record abs count.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.BoardStatus.SeamlessPrintedPage">
+            <summary>
+            The seamless printed page.
+            </summary>
+        </member>
+        <member name="T:AnchorRemoteExtension.GraphicsExtension">
+            <summary>
+            Provides extension methods for the <see cref="T:System.Drawing.Graphics"/>
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.GraphicsExtension.GetWrappedLines(System.Drawing.Graphics,System.String,System.Drawing.Font,System.Double)">
+            <summary>
+            Calculates how the given text will have to be wrapped in order to fit in the given width
+            </summary>
+            <param name="text">The full text for which to calculate the text wrap</param>
+            <param name="font">The font tht will be used to display the text</param>
+            <param name="maxWidth">A positive number (grater than zero) that represents the width in which the text must fit</param>
+            <returns>
+            A string enumerable where each string is a substring of the text param and represents a line
+            resulting of the text wrapping
+            </returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.GraphicsExtension.MeasureStringLineHeight(System.Drawing.Graphics,System.String,System.Drawing.Font,System.Int32,System.Int32)">
+            <summary>
+            Measures the space taken up by a given text for a given font, width and line height
+            </summary>
+            <param name="that">The extended <see cref="T:System.Drawing.Graphics" /> object</param>
+            <param name="text">The text to measure</param>
+            <param name="font">The font used to display the text</param>
+            <param name="maxWidth">A positive number (grater than zero) that represents the width in which the text must fit</param>        
+            <param name="lineHeight">The custom line height used to calculate the text size</param>
+            <returns>The size taken up by the given text with the given parameters</returns>
+            <remarks>
+            This extension method isn't an overload of the <see cref="M:System.Drawing.Graphics.MeasureString(System.String,System.Drawing.Font)" /> method
+            because the method had conflicting overloads and it ended up being confusing
+            </remarks>
+        </member>
+        <member name="M:AnchorRemoteExtension.GraphicsExtension.DrawString(System.Drawing.Graphics,System.String,System.Drawing.Font,System.Drawing.Brush,System.Int32,System.Int32,System.Drawing.RectangleF,System.Drawing.StringFormat)">
+            <summary>
+            Draws the specified text string in the specified rectangle with the specified font, brush,
+            width, line height and format
+            </summary>
+            <param name="that">The extended <see cref="T:System.Drawing.Graphics" /> object</param>        
+            <param name="text">The text to draw</param>
+            <param name="font">The font used to display the text</param>
+            <param name="brush">The brush used to draw the text</param>
+            <param name="maxWidth">A positive number (grater than zero) that represents the width in which the text must fit</param>        
+            <param name="lineHeight">The distance in pixels that separaes the lines of the text</param>
+            <param name="layoutRectangle"><see cref="T:System.Drawing.RectangleF" /> structure that specifies the location of the drawn text</param>
+            <param name="format">Specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.GraphicsExtension.RotateText(System.Drawing.Graphics,System.String,System.Int32,System.Single)">
+            <summary>
+            Draw string by Angle
+            </summary>
+            <param name="Graphic"></param>
+            <param name="Text"></param>
+            <param name="FontSize"></param>
+            <param name="Angle"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.BitmapExtension.IsEmpty(System.Drawing.Bitmap,System.Int32)">
+            <summary>
+            this is not complete solution
+            </summary>
+            <param name="image"></param>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.BitmapExtension.IsMembmEmpty(Win32.MChMemBm,System.UInt32)">
+            <summary>
+             //this is not complete solution
+            </summary>
+            <param name="Membm"></param>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.MicroLibrary.MicroStopwatch">
+            <summary>
+            MicroStopwatch class
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MicroLibrary.MicroStopwatch._microSecPerTick">
+            <summary>
+            The micro sec per tick.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroStopwatch.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.MicroLibrary.MicroStopwatch"/> class.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroStopwatch.ElapsedMicroseconds">
+            <summary>
+            Gets the elapsed microseconds.
+            </summary>
+        </member>
+        <member name="T:AnchorRemoteExtension.MicroLibrary.MicroTimer">
+            <summary>
+            MicroTimer class
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MicroLibrary.MicroTimer._threadTimer">
+            <summary>
+            The thread timer.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MicroLibrary.MicroTimer._ignoreEventIfLateBy">
+            <summary>
+            Ignore event if late by.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MicroLibrary.MicroTimer._timerIntervalInMicroSec">
+            <summary>
+            The timer interval in micro sec.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MicroLibrary.MicroTimer._stopTimer">
+            <summary>
+            Stop timer.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.MicroLibrary.MicroTimer"/> class.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.#ctor(System.Int64)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.MicroLibrary.MicroTimer"/> class.
+            </summary>
+            <param name="timerIntervalInMicroseconds">The timer interval in microseconds.</param>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimer.Interval">
+            <summary>
+            Gets or sets the interval.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimer.IgnoreEventIfLateBy">
+            <summary>
+            Gets or sets the ignore event if late by.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimer.Enabled">
+            <summary>
+            Gets or sets a value indicating whether enabled.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.Start">
+            <summary>
+            to Start
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.Stop">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.StopAndWait">
+            <summary>
+            Stop and wait.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.StopAndWait(System.Int32)">
+            <summary>
+            Stop and wait.
+            </summary>
+            <param name="timeoutInMilliSec">The timeout in milli sec.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.Abort">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimer.NotificationTimer(System.Int64@,System.Int64@,System.Boolean@)">
+            <summary>
+            Notifications the timer.
+            </summary>
+            <param name="timerIntervalInMicroSec">The timer interval in micro sec.</param>
+            <param name="ignoreEventIfLateBy">The ignore event if late by.</param>
+            <param name="stopTimer">If true, stop timer.</param>
+        </member>
+        <member name="T:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs">
+            <summary>
+            MicroTimer Event Argument class
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs.TimerCount">
+            <summary>
+            Gets the timer count.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs.ElapsedMicroseconds">
+            <summary>
+            Gets the elapsed microseconds.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs.TimerLateBy">
+            <summary>
+            Gets the timer late by.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs.CallbackFunctionExecutionTime">
+            <summary>
+            Gets the callback function execution time.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs.#ctor(System.Int32,System.Int64,System.Int64,System.Int64)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.MicroLibrary.MicroTimerEventArgs"/> class.
+            </summary>
+            <param name="timerCount">The timer count.</param>
+            <param name="elapsedMicroseconds">The elapsed microseconds.</param>
+            <param name="timerLateBy">The timer late by.</param>
+            <param name="callbackFunctionExecutionTime">The callback function execution time.</param>
+        </member>
+        <member name="T:AnchorRemoteExtension.MotionInfoCallBack">
+            <summary>
+            The motion info call back.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.CallBackImplementation">
+            <summary>
+            Call back implementation.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PrintEngineInfoFinished">
+            <summary>
+            Print engine info finished.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PrintBandReceived">
+            <summary>
+            Print band received.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.SetCallBackServer(AnchorPrintEngineRemote.RemoteEngineStateInterface)">
+            <summary>
+            Set call back server.
+            </summary>
+            <param name="RemoteEnginState">The remote engin state.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.SetCallBackServer(AnchorPrintEngineRemote.RemoteEngineStateGrpcInterface)">
+            <summary>
+            Set call back server.
+            </summary>
+            <param name="RemoteEnginState">The remote engin state.</param>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.CurrentBandNoFromPrintEngine">
+            <summary>
+            Gets the current band no from print engine.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack._PrintEngineMessageOk">
+            <summary>
+            Print engine message ok.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.PrintEngineMessageOk">
+            <summary>
+            Gets or sets a value indicating whether print engine message ok.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Left_For_1">
+            <summary>
+            The left for1.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Left_For_2">
+            <summary>
+            The left for2.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Left_Rev_1">
+            <summary>
+            The left rev1.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Left_Rev_2">
+            <summary>
+            The left rev2.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Right_For_1">
+            <summary>
+            The right for1.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Right_For_2">
+            <summary>
+            The right for2.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Right_Rev_1">
+            <summary>
+            The right rev1.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Right_Rev_2">
+            <summary>
+            The right rev2.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.pass">
+            <summary>
+            The pass.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PassNo">
+            <summary>
+            The pass no.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PasPos">
+            <summary>
+            The pas pos.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PassAdvPos">
+            <summary>
+            The pass adv pos.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.TrigerPos">
+            <summary>
+            The triger pos.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.JettingW">
+            <summary>
+            Jetting W.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.AdvStep">
+            <summary>
+            The adv step.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.StartPos">
+            <summary>
+            Start pos.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.EndPos">
+            <summary>
+            End pos.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.ScanSize">
+            <summary>
+            The scan size.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.TableScanStartPos">
+            <summary>
+            Gets the table scan start pos.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.TableScanEndPos">
+            <summary>
+            Gets the table scan end pos.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.PassAdvTablePos">
+            <summary>
+            Gets the pass adv table pos.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.PassAdvTablePosList">
+            <summary>
+            Gets the pass adv table pos list.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.MakeNewJob">
+            <summary>
+            Make new job.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.HavePrintStartPos">
+            <summary>
+            Gets or sets a value indicating whether have print start pos.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.HavePrintAdvPos">
+            <summary>
+            Gets or sets a value indicating whether have print adv pos.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.TotalBand">
+            <summary>
+            The total band.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.CM">
+            <summary>
+            The CM.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PM">
+            <summary>
+            The PM.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PH">
+            <summary>
+            The PH.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Interval">
+            <summary>
+            The interval.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Dir">
+            <summary>
+            The dir.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Pass">
+            <summary>
+            The pass.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.SU">
+            <summary>
+            The SU.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Coverage">
+            <summary>
+            The coverage.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.BandStitch">
+            <summary>
+            The band stitch.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PHStitch">
+            <summary>
+            The PH stitch.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Res">
+            <summary>
+            The res.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.ResH">
+            <summary>
+            The res H.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.ResW">
+            <summary>
+            Gets or sets the res W.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.ResBpp">
+            <summary>
+            The res bpp.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Pixel">
+            <summary>
+            The pixel.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PixelH">
+            <summary>
+            The pixel H.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.PixelW">
+            <summary>
+            The pixel W.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.Data">
+            <summary>
+            The data.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.InitPrintEngineCallBack">
+            <summary>
+            install print engine callback
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.DeInitPrintEngineCallBack">
+            <summary>
+            remove print engine call back
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack._MotionInformReadyNo">
+            <summary>
+            The motion inform ready no.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.MotionInfoCallBack.MotionInformReadyNo">
+            <summary>
+            set Print band ready number
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.DisplayedStartCallBack(System.Int32)">
+            <summary>
+            Displayed start call back.
+            </summary>
+            <param name="i">The I.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.PrintServiceReceivedCallBack(System.Int32)">
+            <summary>
+            Print service received call back.
+            </summary>
+            <param name="i">The I.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.DisplayedFinishedCallBack(System.Int32)">
+            <summary>
+            Displayed finished call back.
+            </summary>
+            <param name="i">The I.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.MotionCallbackCallBack(System.String)">
+            <summary>
+            Motions callback call back.
+            </summary>
+            <param name="str">The str.</param>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.ValueName">
+            <summary>
+            The value name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.IntName">
+            <summary>
+            The integer name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatName">
+            <summary>
+            Float name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatNameWoExpo">
+            <summary>
+            Float name wo expo.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatNameWoExpo2">
+            <summary>
+            Float name wo expo2.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatNameWoExpo3">
+            <summary>
+            Float name wo expo3.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatNameWoExpo4">
+            <summary>
+            Float name wo expo4.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatNameWoExpo5">
+            <summary>
+            Float name wo expo5.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.FloatValue">
+            <summary>
+            Float value.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.StringValue">
+            <summary>
+            The string value.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.ResolutionHWBppName">
+            <summary>
+            The resolution HW bpp name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.BitmapHWName">
+            <summary>
+            The bitmap HW name.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack._re2">
+            <summary>
+            The re2.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.ResolutionHWBppNameRegex">
+            <summary>
+            The resolution HW bpp name regex.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.BitmapHWNameRegex">
+            <summary>
+            The bitmap HW name regex.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack._re3">
+            <summary>
+            The re3.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.ParserMsg(System.String,System.String@)">
+            <summary>
+            Parsers the msg.
+            </summary>
+            <param name="msg">The msg.</param>
+            <param name="value">The value.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.ParserMsg(System.String,System.Int32@)">
+            <summary>
+            Parsers the msg.
+            </summary>
+            <param name="msg">The msg.</param>
+            <param name="value">The value.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.ParserMsg(System.String,System.Double@)">
+            <summary>
+            Parsers the msg.
+            </summary>
+            <param name="msg">The msg.</param>
+            <param name="value">The value.</param>
+            <returns>A string</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.ParserResHWBpp(System.String,System.Int32@,System.Int32@,System.Int32@)">
+            <summary>
+            Parsers res HW bpp.
+            </summary>
+            <param name="msg">The msg.</param>
+            <param name="H">The H.</param>
+            <param name="W">The W.</param>
+            <param name="BPP">The BPP.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.ParserBitmapHW(System.String,System.Int32@,System.Int32@)">
+            <summary>
+            Parsers bitmap HW.
+            </summary>
+            <param name="msg">The msg.</param>
+            <param name="H">The H.</param>
+            <param name="W">The W.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.RightOf(System.String,System.Char)">
+            <summary>
+            Return the remainder of a string s after a separator c.
+            </summary>
+            <param name="s">String to search in.</param>
+            <param name="c">Separator</param>
+            <returns>The right part of the string after the character c, or the string itself when c isn't found.</returns>
+        </member>
+        <member name="F:AnchorRemoteExtension.MotionInfoCallBack.StatusMessageLock">
+            <summary>
+            The status message lock.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.MotionInfoCallBack.StatusMessagebackCallBackDelegate(System.Int32,System.String)">
+            <summary>
+            Statuses messageback call back delegate.
+            </summary>
+            <param name="type">The type.</param>
+            <param name="msg">The msg.</param>
+        </member>
+        <member name="T:AnchorRemoteExtension.PropertySorter">
+            <summary>
+            The property sorter.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.PropertySorter.GetPropertiesSupported(System.ComponentModel.ITypeDescriptorContext)">
+            <summary>
+            Get properties supported.
+            </summary>
+            <param name="context">The context.</param>
+            <returns>A bool</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.PropertySorter.GetProperties(System.ComponentModel.ITypeDescriptorContext,System.Object,System.Attribute[])">
+            <summary>
+            Get the properties.
+            </summary>
+            <param name="context">The context.</param>
+            <param name="value">The value.</param>
+            <param name="attributes">The attributes.</param>
+            <returns>A PropertyDescriptorCollection</returns>
+        </member>
+        <member name="T:AnchorRemoteExtension.PropertyOrderAttribute">
+            <summary>
+            The property order attribute.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.PropertyOrderAttribute._order">
+            <summary>
+            Order.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.PropertyOrderAttribute.#ctor(System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.PropertyOrderAttribute"/> class.
+            </summary>
+            <param name="order">The order.</param>
+        </member>
+        <member name="P:AnchorRemoteExtension.PropertyOrderAttribute.Order">
+            <summary>
+            Gets the order.
+            </summary>
+        </member>
+        <member name="T:AnchorRemoteExtension.PropertyOrderPair">
+            <summary>
+            The property order pair.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.PropertyOrderPair._order">
+            <summary>
+            Order.
+            </summary>
+        </member>
+        <member name="F:AnchorRemoteExtension.PropertyOrderPair._name">
+            <summary>
+            Name.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.PropertyOrderPair.Name">
+            <summary>
+            Gets the name.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.PropertyOrderPair.#ctor(System.String,System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:AnchorRemoteExtension.PropertyOrderPair"/> class.
+            </summary>
+            <param name="name">The name.</param>
+            <param name="order">The order.</param>
+        </member>
+        <member name="M:AnchorRemoteExtension.PropertyOrderPair.CompareTo(System.Object)">
+            <summary>
+            Compare the converts to.
+            </summary>
+            <param name="obj">The obj.</param>
+            <returns>An int</returns>
+        </member>
+        <member name="M:AnchorRemoteExtension.Strings.ReloadCatalog(System.String,System.String)">
+            <summary>
+            load Cataog from domain= ResourceName, directory
+            </summary>
+            <param name="domain">=ResourceName</param>
+            <param name="dir"></param>
+            <returns></returns>
+        </member>
+        <member name="P:AnchorRemoteExtension.Strings.ResourcesDirectory">
+            <summary>
+            Resources directory used to retrieve files from.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.Strings.FileFormat">
+            <summary>
+            Format of the file based on culture and resource name.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.Strings.Culture">
+            <summary>
+            Overrides the current thread's CurrentUICulture property for all
+            resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:AnchorRemoteExtension.Strings.Catalog">
+            <summary>
+            Overrides the current thread's CurrentUICulture property for all
+            resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.Strings.T(System.String)">
+            <summary>
+            Looks up a localized string; used to mark string for translation as well.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.Strings.T(System.String,System.Object[])">
+            <summary>
+            Looks up a localized string and formats it with the parameters provided; used to mark string for translation as well.
+            </summary>
+        </member>
+        <member name="M:AnchorRemoteExtension.Strings.M(System.String)">
+            <summary>
+            Marks a string for future translation, does not translate it now.
+            </summary>
+        </member>
+        <member name="T:AnchorRemoteExtension.GetTextUtil">
+            <summary>
+            Special support for AnchorGetText Utility, please refer it as AssemblyName::GetTextUtil
+            </summary>
+        </member>
+        <member name="T:AnchorDigital.Dlg.CFileOpenDlgThreadApartmentSafe">
+            <summary>
+            Simple wrapper class to show the open file dialog by using a STA thread instance in order to prevent exceptions when called from MTA threaded instances
+            </summary>
+        </member>
+        <member name="M:AnchorDigital.Dlg.CFileOpenDlgThreadApartmentSafe.ShowDialog">
+            <summary>
+            uses the open file dialog in an STA thread in order to get rid of the STA/MTA issue with the open file dialog
+            </summary>
+        </member>
+        <member name="T:AnchorDigital.Dlg.CFileSaveDlgThreadApartmentSafe">
+            <summary>
+            Simple wrapper class to show the save file dialog by using a STA thread instance in order to prevent exceptions when called from MTA threaded instances
+            </summary>
+        </member>
+        <member name="M:AnchorDigital.Dlg.CFileSaveDlgThreadApartmentSafe.ShowDialog">
+            <summary>
+            uses the open file dialog in an STA thread in order to get rid of the STA/MTA issue with the open file dialog
+            </summary>
+        </member>
+        <member name="T:AnchorDigital.Dlg.CWrapperFileDlgBase">
+            <summary>
+            Base class for the file dialogs
+            </summary>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.FileName">
+            <summary>
+            Gets or sets the file path of the file to open.
+            </summary>
+            <value>The file path of the file to open.</value>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.DialogSuccess">
+            <summary>
+            Gets or sets the flag wheter the operation was successful or not.
+            </summary>
+            <value>The flag wheter the operation was successful or not.</value>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.Filter">
+            <summary>
+            Gets or sets the filter string for this dialog.
+            </summary>
+            <value>The filter string for this dialog.</value>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.DefaultExt">
+            <summary>
+            Gets or sets the default extension of the dialog.
+            </summary>
+            <value>The default extension of the dialog.</value>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.Title">
+            <summary>
+            Gets or sets the title of the dialog.
+            </summary>
+            <value>The title of the dialog.</value>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.InitialDirectory">
+            <summary>
+            The initial directory for the form
+            </summary>
+        </member>
+        <member name="P:AnchorDigital.Dlg.CWrapperFileDlgBase.StartupLocation">
+            <summary>
+            Gets or sets the startup position.
+            </summary>
+            <value>The startup position.</value>
+        </member>
+        <member name="M:AnchorDigital.Dlg.CWrapperFileDlgBase.ShowDialog">
+            <summary>
+            virtual base method which must be implemented
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

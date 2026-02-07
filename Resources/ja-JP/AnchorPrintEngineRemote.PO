@@ -1,0 +1,2514 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AnchorPrintEngine\n"
+"POT-Creation-Date: 2025-06-11 13:59:28+0800\n"
+"PO-Revision-Date: 2021-07-14 15:40+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Language ja-JP\n"
+"Language: ja-JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+
+#: ..\RemotePrintJobScheduleSender.cs:956
+#: ..\RemotePrintJobScheduleSender.cs:1024 ..\RemotePrintSender.cs:854
+#: ..\RemotePrintSender2.cs:852 ..\RemotePrintSender2.cs:918
+#: ..\RemotePrintSenderSimple.cs:1742 ..\SimpleRemoteContainer.cs:1074
+#: ..\SimpleRemoteContainer.cs:1145 ..\StandardRemoteContainer.cs:1109
+#: ..\StandardRemoteContainer.cs:1180 ..\StandardRemoteContainerGrpc.cs:1123
+#: ..\StandardRemoteContainerGrpc.cs:1194
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:745
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:813
+#: ..\IoC\RemotePrintSenderContainer.cs:933
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:727
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:793
+msgid "Warnnng"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:350
+msgid "View Print"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1526
+msgid "工作完成"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1402
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1402
+msgid "SimulateDirectory"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobScheduleControl.Designer.cs:119
+msgid "移除"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:211
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:182
+msgid "Bit Invert"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1754
+msgid "資料來源類型"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:123
+msgid "start_Record:{0},stop record:{1}, Total:{2}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1872
+msgid "自動批次處理"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:186
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:186
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:186
+msgid "New Job"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:1443
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1447
+msgid "立即設定前後偏移"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:164
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:164
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:164
+msgid "Save Job As"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:276
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:390
+msgid "Power(%)"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1449
+msgid "Start Record:{0}, Print Pages:{2}, Rest Page:{1}"
+msgstr ""
+
+#: ..\RemotePrintSender2.Designer.cs:268
+msgid "其它設定"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:618
+#: ..\LabelClass\LabelProcessClass.cs:556
+msgid "No Print Process"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1286
+msgid "Fail to be Initialized!"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:270
+#: ..\RemotePrintJobScheduleSender.Designer.cs:187
+#: ..\RemotePrintSender.Designer.cs:296 ..\RemotePrintSender2.Designer.cs:245
+#: ..\RemotePrintSenderSimple.cs:2591 ..\SimpleRemoteContainer.Designer.cs:183
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:261
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:238
+msgid "噴墨設定"
+msgstr ""
+
+#: ..\EditMachineConfig.cs:45
+msgid "Basic Machine Setting"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:213 ..\RemotePrintSender.cs:141
+#: ..\RemotePrintSenderSimple.cs:919 ..\IoC\RemotePrintSenderContainer.cs:275
+msgid "儲存工作"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:413
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:313
+msgid "Running"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:90
+msgid ""
+"步進距離\r\n"
+"  (mm)"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:383
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:283
+msgid "OffLine"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1392
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1392
+msgid "Remote Engine VersionParserInt"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1282
+#: ..\LabelClass\LabelProcessClass.cs:1283
+msgid "Print Engine Not Online"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1418
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1418
+msgid "UVLampModeRight"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:469
+#: ..\LabelClass\LabelProcessClass.cs:423
+msgid "Auto Serial Definitioon File Missing"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:170 ..\LabelClass\LabelJobControlV5.cs:394
+#: ..\LabelClass\V4\LabelJobControlV4.cs:391
+msgid "Start Print Client"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1053
+msgid "Total Shapes:{0},Total Variable Shapes:{1}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1469
+msgid "Background Image"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1374
+msgid "Error Stop"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:339
+msgid "Create Array"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1515
+msgid "工作已開始"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:475 ..\RemotePrintSender.Designer.cs:526
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:452
+msgid "Details"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1958
+msgid "噴頭列印高度"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:447
+msgid "Load Exist Data Record File?"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2121
+msgid "Rotation"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:992 ..\LabelClass\LabelJobControlV5.cs:1422
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1426
+msgid "測試開始"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:85
+msgid ",{0}BPP"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:142
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:142
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:142
+msgid "Open Job"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:44
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:40
+msgid "On Delay(mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2060
+msgid "輸出資料X Invert"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1548 ..\LabelClass\LabelJobControl.cs:1559
+#: ..\LabelClass\LabelJobControl.cs:1571 ..\LabelClass\LabelJobControl.cs:1586
+#: ..\LabelClass\LabelJobControl.cs:1598 ..\LabelClass\LabelJobControl.cs:1609
+#: ..\LabelClass\LabelJobControl.cs:1622 ..\LabelClass\LabelJobControl.cs:1635
+#: ..\LabelClass\LabelJobControl.cs:1647 ..\LabelClass\LabelJobControl.cs:1659
+msgid "印刷影像資訊"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:659 ..\RemotePrintSenderSimple.cs:2742
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:578
+msgid "5s"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1402
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1402
+msgid "Remote Engine SimulateDirectory"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:541
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:108
+#: ..\PrintEngineState\RemoteEngineState.Designer.cs:118
+#: ..\PrintEngineState\RemoteEngineStateIoC.Designer.cs:101
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:416
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:107
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.Designer.cs:118
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:960
+msgid "Scan"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:115
+msgid "Copy right by Anchor Digital Tech"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1386
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1386
+msgid "VersionInfo"
+msgstr ""
+
+#: ..\TopMessageBox\TopMostMessageBox.cs:22
+msgid "Exit?"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:687 ..\RemotePrintSenderSimple.cs:2757
+msgid "2s"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:329
+#: ..\LabelClass\LabelProcessClass.cs:439
+#: ..\LabelClass\LabelProcessClass.cs:440
+msgid ":File no Exist!"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:408
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:308
+msgid "Engine Closing"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:231
+msgid "步進儲存"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1820
+msgid "影像偏移(高度)"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:43
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:39
+msgid "UV Lamp Mode"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1153
+msgid "Set First Page?"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1939
+msgid "列印全部"
+msgstr ""
+
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:606
+msgid "2"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:240
+msgid "移動數據"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1559
+msgid "單線資料量"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:159
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:159
+msgid "開始"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:388
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:288
+msgid "Ready"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1031
+#: ..\LabelClass\LabelPrintProcess3.cs:1060
+#: ..\LabelClass\LabelProcessClass.cs:1153
+#: ..\LabelClass\LabelProcessClass.cs:1186
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:447
+msgid "Confirm"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:81
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:152
+msgid "WDPI:{0}"
+msgstr ""
+
+#: ..\RemotePrintSender.cs:1061 ..\RemotePrintSender.cs:1069
+#: ..\RemotePrintSenderSimple.cs:1961 ..\RemotePrintSenderSimple.cs:1969
+msgid "Current:"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:440
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:447
+msgid "Thickness"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:144
+#: ..\RemotePrintSender2.Designer.cs:144
+#: ..\SimpleRemoteContainer.Designer.cs:140
+#: ..\StandardRemoteContainer.Designer.cs:137
+#: ..\StandardRemoteContainerGrpc.Designer.cs:137
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:149
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:251
+msgid "圖檔列印參數儲存"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1007
+msgid ""
+"Record is not enough to print:Total:{0}, VariableShapeCount:{1}, RecordCount:"
+"{2}, Start Record:{3}"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:100
+msgid "步進次數"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:41
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:86
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:37
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:86
+msgid "Start Position"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:141
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:189
+msgid "設定"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:645
+msgid "Can not  Resume"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:490 ..\RemotePrintSender.Designer.cs:541
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:467
+msgid "Choose Columns..."
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:230
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:230
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:230
+msgid "Save As Default"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1499
+msgid "Background Image Offset Y"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1509
+msgid "鎖定"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:673 ..\RemotePrintSenderSimple.cs:2749
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:592
+msgid "Flash"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:465 ..\RemotePrintSender.Designer.cs:516
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:442
+msgid "Pane"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1686
+msgid "原點位置"
+msgstr ""
+
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:490
+msgid "Can not Init"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1388
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1388
+msgid "VersionDirInt"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1469 ..\LabelClass\LabelJobControl.cs:1488
+#: ..\LabelClass\LabelJobControl.cs:1499 ..\LabelClass\LabelJobControl.cs:1509
+#: ..\LabelClass\LabelJobControl.cs:1515 ..\LabelClass\LabelJobControl.cs:1526
+msgid "印刷工作狀態"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1425
+msgid "Machine is not On Line"
+msgstr ""
+
+#: ..\RemotePrintSender2.Designer.cs:349
+msgid "圖檔路徑"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:349
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:330
+msgid "Mode"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1738
+msgid "印刷檔案"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:179
+#: ..\PrintEngineState\RemoteEngineStateIoC.cs:117
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:182
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:294
+msgid "Print Scan"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:287
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:272
+msgid "Off Delay (mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:248
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:174
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:232
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:176
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:56
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:54
+msgid "Stop"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:246 ..\LabelClass\LabelJobControlV5.cs:500
+#: ..\LabelClass\V4\LabelJobControlV4.cs:504
+msgid "Is Not Existing"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:515 ..\RemotePrintSender.Designer.cs:566
+#: ..\RemotePrintSenderSimple.cs:2683
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:492
+msgid "toolStripButton1"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:804
+#: ..\LabelClass\LabelProcessClass.cs:852
+msgid "無資料來源"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1400
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1400
+msgid "InputType"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.cs:1235 ..\RemotePrintSender2.cs:1107
+#: ..\SimpleRemoteContainer.cs:1305 ..\StandardRemoteContainer.cs:1340
+#: ..\StandardRemoteContainerGrpc.cs:1354
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:963
+#: ..\IoC\RemotePrintSenderContainer.cs:1064
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:943
+msgid "Load Print FIle error:{0]"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:208 ..\RemotePrintSender.cs:136
+#: ..\IoC\RemotePrintSenderContainer.cs:270
+msgid "畫廊"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1390
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1390
+msgid "Remote Engine VersionMotionInt"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:1388
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1392
+msgid "Not Exist"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1104
+#: ..\LabelClass\LabelPrintProcess3.cs:1155
+#: ..\LabelClass\LabelProcessClass.cs:1240
+#: ..\LabelClass\LabelProcessClass.cs:1339
+msgid "起始失敗?"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:132
+#: ..\LabelClass\LablePrintForm.Designer.cs:194
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:134
+#: ..\PrintEngineState\JettingProcessSinglePass.Designer.cs:80
+#: ..\PrintEngineStateGrpc\JettingProcessSinglePassGrpc.Designer.cs:80
+msgid "Pages"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:378
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:278
+msgid "Not Init"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1418
+msgid " In Production Mode"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:220
+msgid "全部儲存"
+msgstr ""
+
+#: ..\RemoteNamepipe\RemotePrintEngineNamePipe.cs:101
+msgid "W"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:249
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:233
+msgid "Send"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1635
+msgid "影像高度解析度(DPI)"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1026
+#: ..\LabelClass\LabelJobControl.Designer.cs:219
+#: ..\LabelClass\LabelJobControlV5.cs:1499
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:219
+#: ..\LabelClass\LablePrintForm.cs:30
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1503
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:219
+msgid "Test Print"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:992 ..\LabelClass\LabelJobControl.cs:999
+#: ..\LabelClass\LabelJobControl.cs:1005
+#: ..\LabelClass\LabelJobControlV5.cs:1422
+#: ..\LabelClass\LabelJobControlV5.cs:1443
+#: ..\LabelClass\LabelJobControlV5.cs:1449
+#: ..\LabelClass\LabelJobControlV5.cs:1455
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1426
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1447
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1453
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1459
+msgid "測試工作設定"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:531
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:539
+msgid "Found Unknown Print Egnine"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:252
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:236
+msgid "By Data"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1411
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1411
+msgid "Plus1Pass"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:210 ..\RemotePrintSender.cs:138
+#: ..\IoC\RemotePrintSenderContainer.cs:272
+msgid "詳細資訊"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:57
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:403
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:557
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:565
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:211
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:55
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:303
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:456
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:464
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:225
+msgid "Pause"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1788
+msgid "Message:{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1100
+#: ..\LabelClass\LabelPrintProcess3.cs:1101
+#: ..\LabelClass\LabelPrintProcess3.cs:1151
+#: ..\LabelClass\LabelPrintProcess3.cs:1152
+#: ..\LabelClass\LabelProcessClass.cs:1236
+#: ..\LabelClass\LabelProcessClass.cs:1237
+#: ..\LabelClass\LabelProcessClass.cs:1335
+#: ..\LabelClass\LabelProcessClass.cs:1336
+msgid "遠端未再線"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:254
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:238
+msgid "Auto Remote"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1400
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1400
+msgid "Remote Engine InputType"
+msgstr ""
+
+#: ..\StandardRemoteContainer.Designer.cs:180
+#: ..\StandardRemoteContainerGrpc.Designer.cs:180
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1408
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1408
+msgid "Print Setting"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:718 ..\PrtPreviewPrint.cs:723
+#: ..\RemotePrintJobScheduleSender.cs:938
+#: ..\RemotePrintJobScheduleSender.cs:944
+#: ..\RemotePrintJobScheduleSender.cs:950
+#: ..\RemotePrintJobScheduleSender.cs:1006
+#: ..\RemotePrintJobScheduleSender.cs:1012
+#: ..\RemotePrintJobScheduleSender.cs:1018
+#: ..\RemotePrintJobScheduleSender.cs:1240 ..\RemotePrintSender.cs:836
+#: ..\RemotePrintSender.cs:842 ..\RemotePrintSender.cs:848
+#: ..\RemotePrintSender.cs:1010 ..\RemotePrintSender2.cs:834
+#: ..\RemotePrintSender2.cs:840 ..\RemotePrintSender2.cs:846
+#: ..\RemotePrintSender2.cs:900 ..\RemotePrintSender2.cs:906
+#: ..\RemotePrintSender2.cs:912 ..\RemotePrintSender2.cs:1112
+#: ..\RemotePrintSenderSimple.cs:1718 ..\RemotePrintSenderSimple.cs:1730
+#: ..\RemotePrintSenderSimple.cs:1736 ..\RemotePrintSenderSimple.cs:1932
+#: ..\SimpleRemoteContainer.cs:1056 ..\SimpleRemoteContainer.cs:1062
+#: ..\SimpleRemoteContainer.cs:1068 ..\SimpleRemoteContainer.cs:1127
+#: ..\SimpleRemoteContainer.cs:1133 ..\SimpleRemoteContainer.cs:1139
+#: ..\SimpleRemoteContainer.cs:1310 ..\StandardRemoteContainer.cs:1091
+#: ..\StandardRemoteContainer.cs:1097 ..\StandardRemoteContainer.cs:1103
+#: ..\StandardRemoteContainer.cs:1162 ..\StandardRemoteContainer.cs:1168
+#: ..\StandardRemoteContainer.cs:1174 ..\StandardRemoteContainer.cs:1345
+#: ..\StandardRemoteContainerGrpc.cs:1105
+#: ..\StandardRemoteContainerGrpc.cs:1111
+#: ..\StandardRemoteContainerGrpc.cs:1117
+#: ..\StandardRemoteContainerGrpc.cs:1176
+#: ..\StandardRemoteContainerGrpc.cs:1182
+#: ..\StandardRemoteContainerGrpc.cs:1188
+#: ..\StandardRemoteContainerGrpc.cs:1359
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:727
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:733
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:739
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:795
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:801
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:807
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:968
+#: ..\IoC\RemotePrintSenderContainer.cs:918
+#: ..\IoC\RemotePrintSenderContainer.cs:923
+#: ..\IoC\RemotePrintSenderContainer.cs:928
+#: ..\IoC\RemotePrintSenderContainer.cs:1066
+#: ..\LabelClass\LabelJobControl.cs:748 ..\LabelClass\LabelJobControl.cs:1084
+#: ..\LabelClass\LabelJobControlV5.cs:1074
+#: ..\LabelClass\LabelJobControlV5.cs:1219
+#: ..\LabelClass\LabelJobControlV5.cs:1250
+#: ..\LabelClass\LabelJobControlV5.cs:1381
+#: ..\LabelClass\LabelJobControlV5.cs:1388
+#: ..\LabelClass\LabelJobControlV5.cs:1485
+#: ..\LabelClass\LabelJobControlV5.cs:1490
+#: ..\LabelClass\LabelJobControlV5.cs:1575
+#: ..\LabelClass\LabelPrintProcess3.cs:469
+#: ..\LabelClass\LabelPrintProcess3.cs:629
+#: ..\LabelClass\LabelPrintProcess3.cs:738
+#: ..\LabelClass\LabelPrintProcess3.cs:811
+#: ..\LabelClass\LabelProcessClass.cs:329
+#: ..\LabelClass\LabelProcessClass.cs:423
+#: ..\LabelClass\LabelProcessClass.cs:440
+#: ..\LabelClass\LabelProcessClass.cs:567
+#: ..\LabelClass\LabelProcessClass.cs:749
+#: ..\LabelClass\LabelProcessClass.cs:859
+#: ..\LabelClass\LabelProcessClass.cs:1286
+#: ..\LabelClass\LabelProcessClass.cs:1425
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1078
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1223
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1254
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1385
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1392
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1489
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1494
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1579
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1101
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1106
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1375
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1438
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:709
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:715
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:721
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:775
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:781
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:787
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:948
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:418
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:590
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:601
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:628
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:645
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:658
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:683
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:318
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:490
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:502
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:533
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:548
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:561
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:587
+msgid "Error"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1390
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1390
+msgid "VersionMotionInt"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:84
+#: ..\RemotePrintSender2.Designer.cs:84 ..\SimpleRemoteContainer.Designer.cs:80
+#: ..\StandardRemoteContainer.Designer.cs:77
+#: ..\StandardRemoteContainerGrpc.Designer.cs:77
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:89
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:191
+msgid "toolStrip1"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1485
+msgid "Print stopped in Simulation Mode/No Auto Batch Mode"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1405
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1405
+msgid "BuildTime"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:313
+#, csharp-format
+msgid "No Backgroudn Image, UseFullImage:{0}, BackgroundBmList:{1} "
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:408 ..\RemotePrintSender.Designer.cs:437
+#: ..\RemotePrintSenderSimple.cs:2800
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:364
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:52
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:129
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:50
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:136
+msgid "Init"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1748 ..\LabelClass\LabelPrintProcess3.cs:1085
+#: ..\LabelClass\LabelPrintProcess3.cs:1135
+#: ..\LabelClass\LabelPrintProcess3.cs:1426
+#: ..\LabelClass\LabelProcessClass.cs:1220
+#: ..\LabelClass\LabelProcessClass.cs:1319
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1425
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1482
+#: ..\RemoteNamepipe\RemotePrintEngineNamePipe.Designer.cs:124
+msgid "Message"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:96
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:118
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:129
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:151
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:173
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:427
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:96
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:117
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:127
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:148
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:169
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:434
+msgid "-1"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1391
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1391
+msgid "Remote Engine VersionParser"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1733
+msgid "原始圖形"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:153
+msgid "&OK"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:526 ..\RemotePrintSender.Designer.cs:577
+#: ..\RemotePrintSenderSimple.cs:2691
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:503
+msgid "Save Job File"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1420
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1420
+msgid "UVLampOffDelayRight"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1396
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1396
+msgid "Remote Engine VersionPerInt"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1377
+msgid "Error Stop, machine state:{0}"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:647 ..\RemotePrintSenderSimple.cs:2736
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:566
+msgid "2 s"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:969
+msgid "Page Stop(Yes) or Emergency Stop(No)?"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:338
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:319
+msgid "On Delay (mm)"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessSinglePass.Designer.cs:58
+#: ..\PrintEngineStateGrpc\JettingProcessSinglePassGrpc.Designer.cs:58
+msgid "Start Sensor To PH (0.001 mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1423
+msgid " In Test Mode"
+msgstr ""
+
+#: ..\RemotePrintSender2.Designer.cs:124
+#: ..\LabelClass\LabelJobControl.Designer.cs:242
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:242
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:242
+msgid "列印"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:999 ..\LabelClass\LabelJobControlV5.cs:1449
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1453
+msgid "測試張數"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:1219
+#: ..\LabelClass\LabelJobControlV5.cs:1250
+#: ..\LabelClass\LabelJobControlV5.cs:1490
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1223
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1254
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1494
+msgid "Label Document Is not Ready"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1609
+msgid "原使來源檔案"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:947
+#: ..\LabelClass\LabelProcessClass.cs:1039
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:917
+msgid "Send Full Image={0}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1647
+msgid "影像寬度(pixel)"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:120
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:120
+msgid ""
+"移動速度\r\n"
+"  (mm/s)"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:760 ..\LabelClass\LabelJobControl.cs:801
+#: ..\LabelClass\LabelJobControl.cs:883 ..\LabelClass\LabelJobControl.cs:1069
+#: ..\LabelClass\LabelJobControlV5.cs:1090
+#: ..\LabelClass\LabelJobControlV5.cs:1182
+#: ..\LabelClass\LabelJobControlV5.cs:1286
+#: ..\LabelClass\LabelJobControlV5.cs:1560
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1094
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1186
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1290
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1564
+msgid "Label Job files (*.LBL)|*.LBL|All files (*.*)|*.*"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:218 ..\RemotePrintJobScheduleSender.Designer.cs:103
+#: ..\RemotePrintSender.cs:146 ..\RemotePrintSender2.Designer.cs:103
+#: ..\RemotePrintSenderSimple.cs:924 ..\SimpleRemoteContainer.Designer.cs:99
+#: ..\StandardRemoteContainer.Designer.cs:96
+#: ..\StandardRemoteContainerGrpc.Designer.cs:96
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:108
+#: ..\IoC\RemotePrintSenderContainer.cs:280
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:210
+msgid "機器初始化"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:186
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:181
+msgid "+1 Pass"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:1506 ..\LabelClass\LablePrintForm.cs:37
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1510
+msgid "Setup Printer"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1019
+msgid "遠端錯誤"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1744
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1801
+msgid "Print Head DPI"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:83
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:221
+msgid "W{0}mm"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:207 ..\RemotePrintSender.cs:135
+#: ..\IoC\RemotePrintSenderContainer.cs:269
+msgid "小圖示"
+msgstr ""
+
+#: ..\SimpleRemoteContainer.Designer.cs:249
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:328
+msgid "版本"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1386
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1386
+msgid "Remote Engine VersionInfo"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1606
+#: ..\LabelClass\LabelProcessClass.cs:1640
+msgid "usedrecord({0}), recordperpage({1}) , VariableShapeCount({2})"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1724 ..\LabelClass\LabelJobControl.cs:246
+#: ..\LabelClass\LabelJobControl.cs:437 ..\LabelClass\LabelJobControl.cs:865
+#: ..\LabelClass\LabelJobControlV5.cs:500
+#: ..\LabelClass\LabelJobControlV5.cs:708
+#: ..\LabelClass\LabelJobControlV5.cs:1264
+#: ..\LabelClass\LabelProcessClass.cs:1261
+#: ..\LabelClass\LabelProcessClass.cs:1282
+#: ..\LabelClass\V4\LabelJobControlV4.cs:504
+#: ..\LabelClass\V4\LabelJobControlV4.cs:712
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1268
+#: ..\TopMessageBox\TopMostMessageBox.cs:22
+msgid "Warning"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:283
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:282
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:282
+msgid "LayOut"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:246
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:230
+msgid "Page State"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:214 ..\RemotePrintSender.cs:142
+#: ..\RemotePrintSenderSimple.cs:920 ..\IoC\RemotePrintSenderContainer.cs:276
+msgid "設備準備"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1101
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1106
+msgid "Data Source is not defined"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1379
+msgid "Error Stop,Print Engine Board Status:{0}"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1401
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1401
+msgid "SetupDirectory"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1419
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1419
+msgid "UVLampOnDelayRight"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:628
+msgid "Can not  Stop"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:251
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:235
+msgid "No Data"
+msgstr ""
+
+#: ..\StandardRemoteContainer.Designer.cs:247
+#: ..\StandardRemoteContainerGrpc.Designer.cs:247
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1385
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1385
+msgid "Version"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1389
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1389
+msgid "VersionMotion"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:507
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:515
+msgid "Found Single Pass Print Egnine"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:325
+msgid "Print Engine not found, Continue?"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:56
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:57
+msgid "Job Wait"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:179 ..\RemotePrintSenderSimple.cs:2544
+msgid "print Status"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:200
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:213
+msgid "Use Print Mode"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:312
+msgid "高度偵測"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:127
+msgid "Anchor Digital Technology Corp."
+msgstr ""
+
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:533
+msgid "Can not Stop"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1403
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1403
+msgid "Remote Engine ModuleDirectory"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:445 ..\RemotePrintSender.Designer.cs:496
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:422
+msgid "Thumbnails"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1218
+msgid "(Have E-Stop, Recommended:Yes)"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:134
+#: ..\RemotePrintSender2.Designer.cs:134
+#: ..\SimpleRemoteContainer.Designer.cs:130
+#: ..\StandardRemoteContainer.Designer.cs:127
+#: ..\StandardRemoteContainerGrpc.Designer.cs:127
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:139
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:241
+msgid "對位列印"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:360
+#: ..\LabelClass\LablePrintForm.Designer.cs:235
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:362
+msgid "自動批次"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1586
+msgid "影像高度"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1601
+#: ..\LabelClass\LabelProcessClass.cs:1635
+msgid ""
+"Used Record Not Macth Printed "
+"Page(usedrecord({0})==recordperpage({1})*VariableShapeCount({2})"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:222
+msgid "xH{0}mm"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:693 ..\RemotePrintSenderSimple.cs:2760
+msgid "3s"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:658
+msgid "Can not  Pause"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1733 ..\LabelClass\LabelJobControl.cs:1738
+#: ..\LabelClass\LabelJobControl.cs:1754 ..\LabelClass\LabelJobControl.cs:1773
+#: ..\LabelClass\LabelJobControl.cs:1784 ..\LabelClass\LabelJobControl.cs:1795
+#: ..\LabelClass\LabelJobControl.cs:1820 ..\LabelClass\LabelJobControl.cs:1837
+#: ..\LabelClass\LabelJobControl.cs:1859 ..\LabelClass\LabelJobControl.cs:1872
+#: ..\LabelClass\LabelJobControl.cs:1893 ..\LabelClass\LabelJobControl.cs:1912
+#: ..\LabelClass\LabelJobControl.cs:1939 ..\LabelClass\LabelJobControl.cs:1958
+#: ..\LabelClass\LabelJobControl.cs:1974 ..\LabelClass\LabelJobControl.cs:1990
+msgid "印刷工作設定"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:190
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:202
+msgid "Multiple Job"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1436
+msgid "Error In Stoping Print"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1393
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1397
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1393
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1397
+msgid "Remote Engine VersionPrint"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:401
+msgid "First Data"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:213
+msgid "工作排程"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1825
+msgid "Print Job info is Null"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessSinglePass.cs:130
+#: ..\PrintEngineStateGrpc\JettingProcessSinglePassGrpc.cs:130
+msgid "Copies"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1050
+msgid "Start Record:{0}, Total Page:{1}, Real Total Pages:{2}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:882 ..\LabelClass\LabelJobControlV5.cs:1285
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1289
+msgid "No Default File:"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1389
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1389
+msgid "Remote Engine VersionMotion"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:400
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:379
+msgid "UV Lamp"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:114
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:114
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:114
+msgid "工作"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:247 ..\LabelClass\LabelJobControlV5.cs:501
+#: ..\LabelClass\V4\LabelJobControlV4.cs:505
+msgid " Is Not Existing"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:631 ..\RemotePrintSenderSimple.cs:2726
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:550
+msgid "Purge"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:147
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:147
+msgid "停止"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:601
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:683
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:587
+msgid "Can not  OnLine"
+msgstr ""
+
+#: ..\LabelClass\TestPrintForm.Designer.cs:85
+msgid "TestPrintForm"
+msgstr ""
+
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:612
+msgid "3"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2121 ..\LabelClass\LabelJobControl.cs:2133
+msgid "Page Orientation"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:171
+msgid "解析度(um)"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:285
+msgid "Generate background page :{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:708
+#: ..\LabelClass\V4\LabelJobControlV4.cs:712
+msgid "Save Job?"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:100
+msgid ""
+"B點位置\r\n"
+"  (mm)"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1395
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1395
+msgid "VersionPer"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:45
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:41
+msgid "Off Delay"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:54
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:52
+msgid "On Line"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:234
+#: ..\RemotePrintSender2.Designer.cs:289
+#: ..\SimpleRemoteContainer.Designer.cs:206
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:285
+msgid "噴墨資訊"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:617 ..\RemotePrintSenderSimple.cs:2719
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:186
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:211
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:262
+msgid "0"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:240 ..\LabelClass\LabelJobControlV5.cs:494
+#: ..\LabelClass\V4\LabelJobControlV4.cs:498
+msgid "Load None Local File:"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:623
+#: ..\LabelClass\LabelProcessClass.cs:561
+msgid "No Variable Data"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:103
+msgid "1.0Beta"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:44
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:40
+msgid "On Delay"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1415
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1415
+msgid "UVLampModeLeft"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:212 ..\RemotePrintJobScheduleSender.Designer.cs:124
+#: ..\RemotePrintSender.cs:140 ..\RemotePrintSenderSimple.cs:918
+#: ..\SimpleRemoteContainer.Designer.cs:120
+#: ..\StandardRemoteContainer.Designer.cs:117
+#: ..\StandardRemoteContainerGrpc.Designer.cs:117
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:129
+#: ..\IoC\RemotePrintSenderContainer.cs:274
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:231
+msgid "開始列印"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1912
+msgid "列印張數"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1382
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1382
+msgid "Print Engine Info"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1733
+msgid "列印方式"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2081
+msgid "BMP輸出目錄"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1423
+msgid "All page are print out"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1410
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1410
+msgid "SpeedUp"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1758
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1815
+msgid "X DPI Setting"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:247
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:155
+#: ..\LabelClass\LablePrintForm.Designer.cs:214
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:231
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:157
+msgid "Print Process"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:41
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:37
+msgid "Start Position(mm)"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:718 ..\RemotePrintSenderSimple.cs:2776
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:637
+msgid "保護"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:309
+#, csharp-format
+msgid ""
+"No Backgroudn Image but need one , UseFullImage:{0}, BackgroundBmList:{1} "
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:180
+#: ..\PrintEngineState\RemoteEngineStateIoC.cs:118
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:183
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:295
+msgid "Print Ceramic Cup"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:527
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:535
+msgid "Found ceramic Print Egnine"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1622
+msgid "影像高度(pixel)"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:42
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:38
+msgid "Print Speed(mm/s)"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1462
+msgid "Send All Page"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:261
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:186
+msgid "100"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:240
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:186
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:224
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:188
+msgid "Use Full Image"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:279
+msgid "Send background image stop"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1413
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1413
+msgid "PrintStartScan"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1404
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1404
+msgid "Remote Engine BuildDate"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:171
+msgid "Print Engine Remote"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:40
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:163
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:36
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:159
+msgid "Print Pass"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1414
+msgid "Print All Page"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessSinglePass.cs:129
+#: ..\PrintEngineStateGrpc\JettingProcessSinglePassGrpc.cs:129
+msgid "Print Delay"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:842
+msgid "File Not Exist:"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1388
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1388
+msgid "Remote Engine VersionDirInt"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:119
+msgid "步進"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1416
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1416
+msgid "UVLampOnDelayLeft"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1795
+msgid "列印工作簡述"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:142
+msgid "Remote GUI for Anchor Print Engine."
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:294
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:293
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:293
+msgid "Data Source"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1598
+msgid "影像寬度"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobScheduleControl.Designer.cs:139
+msgid "清除排程"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1387
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1387
+msgid "Remote Engine VersionDir"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:738
+#: ..\LabelClass\LabelProcessClass.cs:749
+msgid "Can not Save Image File:"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:273
+msgid "Start Send background page :{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1079
+#: ..\LabelClass\LabelPrintProcess3.cs:1129
+#: ..\LabelClass\LabelProcessClass.cs:1210
+#: ..\LabelClass\LabelProcessClass.cs:1313
+msgid "遠端未初始化, 請初始化"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessCeramic.cs:207
+#: ..\PrintEngineState\RemoteEngineState.Designer.cs:173
+#: ..\PrintEngineState\RemoteEngineStateIoC.Designer.cs:141
+#: ..\PrintEngineStateGrpc\JettingProcessCeramicGrpc.cs:207
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.Designer.cs:173
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:988
+msgid "Ceramic"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.cs:956
+#: ..\RemotePrintJobScheduleSender.cs:1024 ..\RemotePrintSender.cs:854
+#: ..\RemotePrintSender2.cs:852 ..\RemotePrintSender2.cs:918
+#: ..\RemotePrintSenderSimple.cs:1742 ..\SimpleRemoteContainer.cs:1074
+#: ..\SimpleRemoteContainer.cs:1145 ..\StandardRemoteContainer.cs:1109
+#: ..\StandardRemoteContainer.cs:1180 ..\StandardRemoteContainerGrpc.cs:1123
+#: ..\StandardRemoteContainerGrpc.cs:1194
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:745
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:813
+#: ..\IoC\RemotePrintSenderContainer.cs:933
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:727
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:793
+msgid "Machine Is Not Online! Continue?"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobSchedileUnit.Designer.cs:81
+msgid "列印次數"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1719
+msgid "列印機最寬"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:544
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:443
+msgid "Resume"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:250
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:234
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:373
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:273
+msgid "None"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1732
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1789
+msgid "Simple Font Scale Factor"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:398
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:298
+msgid "Pritning"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:84
+msgid "H{0}mm"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:212
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:207
+msgid "Bi direction"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:113
+#: ..\RemotePrintSender2.Designer.cs:113
+#: ..\SimpleRemoteContainer.Designer.cs:109
+#: ..\StandardRemoteContainer.Designer.cs:106
+#: ..\StandardRemoteContainerGrpc.Designer.cs:106
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:118
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:220
+msgid "送圖"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:195
+msgid "點到點移動"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:55
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:140
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:53
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:148
+msgid "Off Line"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2040
+msgid "列印材(厚度)"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1765
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1822
+msgid "Y DPI Setting"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:459 ..\PrtPreviewPrint.Designer.cs:398
+#: ..\RemotePrintJobScheduleSender.cs:753
+#: ..\RemotePrintJobScheduleSender.Designer.cs:93 ..\RemotePrintSender.cs:451
+#: ..\RemotePrintSender.Designer.cs:427 ..\RemotePrintSender2.cs:560
+#: ..\RemotePrintSender2.Designer.cs:93 ..\RemotePrintSenderSimple.cs:1347
+#: ..\RemotePrintSenderSimple.cs:2793 ..\SimpleRemoteContainer.cs:814
+#: ..\SimpleRemoteContainer.Designer.cs:89 ..\StandardRemoteContainer.cs:849
+#: ..\StandardRemoteContainer.Designer.cs:86
+#: ..\StandardRemoteContainerGrpc.cs:850
+#: ..\StandardRemoteContainerGrpc.Designer.cs:86
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:544
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:98
+#: ..\IoC\RemotePrintSenderContainer.cs:614
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:354
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:529
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:200
+msgid "離線"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1393
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1396
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1393
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1396
+msgid "VersionPrint"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:303
+msgid "No Client API in LabelRemoteSendPrint"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:315
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:314
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:314
+msgid "Data Souce Setting"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:455 ..\RemotePrintSender.Designer.cs:506
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:432
+msgid "Gallery"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:307
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:310
+msgid "Simulate"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessCeramic.cs:122
+#: ..\PrintEngineState\JettingProcessCeramic.Designer.cs:45
+#: ..\PrintEngineStateGrpc\JettingProcessCeramicGrpc.cs:122
+#: ..\PrintEngineStateGrpc\JettingProcessCeramicGrpc.Designer.cs:45
+msgid "ShiftScanline"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1859
+msgid "列印開始資料索引"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessCeramic.cs:121
+#: ..\PrintEngineState\JettingProcessCeramic.Designer.cs:82
+#: ..\PrintEngineStateGrpc\JettingProcessCeramicGrpc.cs:121
+#: ..\PrintEngineStateGrpc\JettingProcessCeramicGrpc.Designer.cs:82
+msgid "Ceramic Mode"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:628
+#: ..\LabelClass\LabelPrintProcess3.cs:629
+#: ..\LabelClass\LabelProcessClass.cs:566
+#: ..\LabelClass\LabelProcessClass.cs:567
+msgid "Job In Running"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1401
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1401
+msgid "Remote Engine SetupDirectory"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1974
+msgid "列印材偏移(寬度)"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:894
+#: ..\PrintEngineState\RemoteEngineStateIoC.cs:658
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:902
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:846
+msgid "Remote Is Not Ready!"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:739
+msgid ""
+"Prt files (*.Prt)|*.Prt|Bitmap files (*.bmp)|*.bmp|Png files (*.Png)|*.Png|"
+"All files (*.*)|*.*"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1404
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1404
+msgid "BuildDate"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1186
+msgid "Set New Total Page?"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1005 ..\LabelClass\LabelJobControl.cs:1837
+#: ..\LabelClass\LabelJobControlV5.cs:1455
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1459
+msgid "影像前後偏移"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1771
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1828
+msgid "Show Print Stop Message"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobSchedileUnit.Designer.cs:92
+msgid "檔案路徑"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2024
+msgid "列印材(高度)"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:209 ..\RemotePrintSender.cs:137
+#: ..\IoC\RemotePrintSenderContainer.cs:271
+msgid "面板"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobScheduleControl.Designer.cs:109
+msgid "新增"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:516
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:524
+msgid "Found Scan Print Egnine"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1724
+msgid "Remote Printer Is Not Inited"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:42
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:38
+msgid "Print Speed"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1571
+msgid "混色數量"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:708 ..\RemotePrintSenderSimple.cs:2769
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:627
+msgid "清墨"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:716
+msgid ""
+"Bitmap files (*.bmp)|*.bmp|Png files (*.Png)|*.Png|Prt files (*.Prt)|*.Prt|"
+"All files (*.*)|*.*"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2133
+msgid "Mirror"
+msgstr ""
+
+#: ..\RemoteNamepipe\RemotePrintEngineNamePipe.Designer.cs:119
+msgid "Type"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:393
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:293
+msgid "Print Preparing"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:414
+msgid "CSV As String"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:633 ..\RemotePrintSenderSimple.cs:2728
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:552
+msgid "擠墨"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:295
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:298
+msgid "Next Data"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:700
+msgid "Can not Open Data File mode:"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1394
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1394
+msgid "Remote Engine VersionPrintInt"
+msgstr ""
+
+#: ..\PrintEngineAboutBox.Designer.cs:91
+msgid "Anchor Engine Remote"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1072
+msgid "Select a Job File As New Job"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1675 ..\LabelClass\LabelJobControl.cs:1686
+#: ..\LabelClass\LabelJobControl.cs:1697 ..\LabelClass\LabelJobControl.cs:1708
+#: ..\LabelClass\LabelJobControl.cs:1719
+msgid "列印機資訊"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:90
+msgid ""
+"A點位置\r\n"
+"   (mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1055
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1452
+msgid "Total Record:{0},Current Record Index:{1}"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobScheduleControl.Designer.cs:99
+msgid "全部移除"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1261
+msgid "Print Engine Not Initialized!"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1090
+#: ..\LabelClass\LabelPrintProcess3.cs:1140
+#: ..\LabelClass\LabelProcessClass.cs:1225
+#: ..\LabelClass\LabelProcessClass.cs:1324
+msgid "Clear Data Fail?"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1385
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1385
+msgid "Remote Engine Version"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:220 ..\PrtPreviewPrint.Designer.cs:374
+#: ..\RemotePrintJobScheduleSender.Designer.cs:304 ..\RemotePrintSender.cs:148
+#: ..\RemotePrintSender.Designer.cs:403 ..\RemotePrintSender2.Designer.cs:199
+#: ..\RemotePrintSenderSimple.cs:926 ..\RemotePrintSenderSimple.cs:2656
+#: ..\SimpleRemoteContainer.Designer.cs:298
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:377
+#: ..\IoC\RemotePrintSenderContainer.cs:282
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:330
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:327
+msgid "大墨瓶"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessSinglePass.cs:129
+#: ..\PrintEngineStateGrpc\JettingProcessSinglePassGrpc.cs:129
+msgid "Print Delay(mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1893
+msgid "批次張數"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2060 ..\LabelClass\LabelJobControl.cs:2081
+#: ..\LabelClass\LabelJobControl.cs:2088
+msgid "Label 輸出設定"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1384
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1384
+msgid "Remote Is Ready"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1399
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1399
+msgid "MachineType"
+msgstr ""
+
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:548
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:561
+msgid "Can not Pause"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:922 ..\LabelClass\LabelJobControl.cs:954
+#: ..\LabelClass\LabelJobControlV5.cs:1329
+#: ..\LabelClass\LabelJobControlV5.cs:1365
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1333
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1369
+msgid "Job Zip files (*.Zip)|*.Zip|All files (*.*)|*.*"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:96
+msgid "點到點"
+msgstr ""
+
+#: ..\PrintJobSchedule\PrintJobScheduleControl.Designer.cs:129
+msgid "設定排程"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:243
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:200
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:227
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:203
+msgid "Print By"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1412
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1412
+msgid "PrintPass"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:153
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:153
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:153
+msgid "Save Job"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1403
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1403
+msgid "ModuleDirectory"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1738
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1795
+msgid "Show Print Head Line"
+msgstr ""
+
+#: ..\RemotePrintSender.cs:1005 ..\RemotePrintSenderSimple.cs:1928
+msgid "Load Print FIle error:{0}"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:325
+msgid "Print Engine"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:448
+msgid "No Job loaded"
+msgstr ""
+
+#: ..\EditMachineConfig.cs:45
+msgid "Basic Machine Settings"
+msgstr ""
+
+#: ..\IoC\PrintSenderComponentFactory.cs:214
+#, csharp-format
+msgid "Load Application Setting Dictionary:{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:208
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:208
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:208
+msgid "Import Copy"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:999
+msgid ""
+"Record is enough to print:Total:{0}, VariableShapeCount:{1}, RecordCount:"
+"{2}, Start Record:{3}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1773
+msgid "資料來源"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:110
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:110
+msgid "來回次數"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1085
+#: ..\LabelClass\LabelPrintProcess3.cs:1135
+#: ..\LabelClass\LabelProcessClass.cs:1220
+#: ..\LabelClass\LabelProcessClass.cs:1319
+msgid "Clear Data?"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:653 ..\RemotePrintSender.Designer.cs:699
+#: ..\RemotePrintSenderSimple.cs:2739 ..\RemotePrintSenderSimple.cs:2763
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:572
+msgid "4s"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:246 ..\RemotePrintSender.Designer.cs:272
+#: ..\RemotePrintSenderSimple.cs:2573
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:213
+msgid "工作設定"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2009 ..\LabelClass\LabelJobControl.cs:2024
+#: ..\LabelClass\LabelJobControl.cs:2040
+msgid "列印材資訊"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:217 ..\RemotePrintSender.cs:145
+#: ..\RemotePrintSenderSimple.cs:923 ..\IoC\RemotePrintSenderContainer.cs:279
+msgid "列印狀態"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1548
+msgid "位元深度"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:681 ..\RemotePrintSenderSimple.cs:2754
+msgid "1s"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1394
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1394
+msgid "VersionPrintInt"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:253
+msgid "清空數據"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1697
+msgid "列印區最高"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderData.Designer.cs:242
+msgid "點到點儲存"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:47
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:380
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:43
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:359
+msgid "Right"
+msgstr ""
+
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:618
+msgid "4"
+msgstr ""
+
+#: ..\PrtPreviewPrint.Designer.cs:291 ..\RemotePrintSender.Designer.cs:318
+#: ..\RemotePrintSenderSimple.cs:2610
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:261
+msgid "噴墨機資訊"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:197
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:197
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:197
+msgid "Make Copy"
+msgstr ""
+
+#: ..\LabelClass\LabelPrint.cs:92
+msgid "Background file is not exist:{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1708
+msgid "列印機原點"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1395
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1395
+msgid "Remote Engine VersionPer"
+msgstr ""
+
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:502
+msgid "Can not OnLine"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1387
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1387
+msgid "VersionDir"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:38
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:199
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:34
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:194
+msgid "Speed Up"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1750
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1807
+msgid "Print Head Width"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\AutomationEncoderDetectControl.Designer.cs:236
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:211
+#: ..\AutomationEncoderDetect\EncoderStepDetctControl.Designer.cs:237
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:600
+msgid "1"
+msgstr ""
+
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:218
+msgid "步進移動"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:215
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:109
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:186
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:114
+msgid "Color Mode"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:211 ..\RemotePrintSender.cs:139
+#: ..\IoC\RemotePrintSenderContainer.cs:273
+msgid "顯示資訊"
+msgstr ""
+
+#: ..\PrintEngineState\JettingProcessSinglePass.cs:154
+#: ..\PrintEngineState\RemoteEngineState.Designer.cs:144
+#: ..\PrintEngineState\RemoteEngineStateIoC.Designer.cs:121
+#: ..\PrintEngineStateGrpc\JettingProcessSinglePassGrpc.cs:154
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.Designer.cs:144
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:974
+msgid "SinglePass"
+msgstr ""
+
+#: ..\StandardRemoteContainer.Designer.cs:204
+#: ..\StandardRemoteContainerGrpc.Designer.cs:204
+msgid "Information"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1412
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1457
+msgid "Print Stop By User/Fault"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1784
+msgid "超出工作區"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1481
+#: ..\LabelClass\LabelProcessClass.cs:1668
+msgid "Print stopped by {0}, Stop at inddex:{1}, Printed Page:{2}"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.cs:944
+#: ..\RemotePrintJobScheduleSender.cs:1012 ..\RemotePrintSender.cs:842
+#: ..\RemotePrintSender2.cs:840 ..\RemotePrintSender2.cs:906
+#: ..\RemotePrintSenderSimple.cs:1730 ..\SimpleRemoteContainer.cs:1062
+#: ..\SimpleRemoteContainer.cs:1133 ..\StandardRemoteContainer.cs:1097
+#: ..\StandardRemoteContainer.cs:1168 ..\StandardRemoteContainerGrpc.cs:1111
+#: ..\StandardRemoteContainerGrpc.cs:1182
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:733
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:801
+#: ..\IoC\RemotePrintSenderContainer.cs:923
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:715
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:781
+msgid "No Print Job is Loaded"
+msgstr ""
+
+#: ..\RemoteNamepipe\RemotePrintEngineNamePipe.cs:98
+msgid "E"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:244
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:210
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:228
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:213
+msgid "File"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1675
+msgid "設備型號"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:46
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:390
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:42
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:369
+msgid "Left"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1488
+msgid "Background Image Offset X"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1843
+msgid "No Job Fileor not Create it"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1990
+msgid "列印材偏移(高度)"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:216 ..\RemotePrintSender.cs:144
+#: ..\RemotePrintSenderSimple.cs:922 ..\IoC\RemotePrintSenderContainer.cs:278
+msgid "有關"
+msgstr ""
+
+#: ..\RemotePrintSender.cs:895 ..\RemotePrintSenderSimple.cs:1801
+msgid "total Page:{0} Printed Page:{1}"
+msgstr ""
+
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:82
+#: ..\RemoteNamepipe\PrintEngineUtil.cs:153
+msgid "HDPI:{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:1079
+#: ..\LabelClass\LabelPrintProcess3.cs:1100
+#: ..\LabelClass\LabelPrintProcess3.cs:1129
+#: ..\LabelClass\LabelPrintProcess3.cs:1151
+#: ..\LabelClass\LabelProcessClass.cs:1210
+#: ..\LabelClass\LabelProcessClass.cs:1236
+#: ..\LabelClass\LabelProcessClass.cs:1313
+#: ..\LabelClass\LabelProcessClass.cs:1335
+msgid "警告"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:245
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:221
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:229
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:224
+msgid "Memory"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:1485
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1489
+msgid "Print Egnine Is not Ready"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:285
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:288
+msgid "檔頭"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.Designer.cs:175
+#: ..\LabelClass\LabelJobControlV5.Designer.cs:175
+#: ..\LabelClass\V4\LabelJobControlV4.Designer.cs:175
+msgid "new Job By Template"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1673
+msgid "Print stopped in Simulation Mode or No Auto Batch Mode"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1397
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1397
+msgid "VersionPerInt"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1411
+msgid "Wait For Print out all Pages"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:453 ..\RemotePrintJobScheduleSender.cs:745
+#: ..\RemotePrintSender.cs:443 ..\RemotePrintSender2.cs:552
+#: ..\RemotePrintSenderSimple.cs:1339 ..\SimpleRemoteContainer.cs:806
+#: ..\StandardRemoteContainer.cs:841 ..\StandardRemoteContainerGrpc.cs:842
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:536
+#: ..\IoC\RemotePrintSenderContainer.cs:606
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:521
+msgid "上線"
+msgstr ""
+
+#: ..\RemoteNamepipe\RemotePrintEngineNamePipe.cs:104
+msgid "I"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:143
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:145
+msgid "Remote Send"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1414
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1414
+msgid "PrintStartAdvance"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:253
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:237
+msgid "Auto Serial"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1392
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1392
+msgid "VersionParserInt"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:811
+#: ..\LabelClass\LabelProcessClass.cs:859
+msgid "Can Not Open Database File:"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:219 ..\PrtPreviewPrint.Designer.cs:356
+#: ..\RemotePrintJobScheduleSender.Designer.cs:326 ..\RemotePrintSender.cs:147
+#: ..\RemotePrintSender.Designer.cs:385 ..\RemotePrintSender2.Designer.cs:220
+#: ..\RemotePrintSenderSimple.cs:925 ..\RemotePrintSenderSimple.cs:2645
+#: ..\SimpleRemoteContainer.Designer.cs:319
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:398
+#: ..\IoC\RemotePrintSenderContainer.cs:281
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:312
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.Designer.cs:306
+msgid "小墨瓶"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:75
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:75
+msgid "Print Speed(mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1958
+msgid "噴頭列印高度(mm)"
+msgstr ""
+
+#: ..\RemotePrintSender.cs:1019 ..\RemotePrintSenderSimple.cs:447
+msgid "Total:{0},Current:"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1399
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1399
+msgid "Remote Engine MachineType"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1409
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1409
+msgid "BiDirection"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:701 ..\LabelClass\LabelJobControlV5.cs:999
+#: ..\LabelClass\LabelJobControlV5.cs:1020 ..\LabelClass\LablePrintForm.cs:146
+#: ..\LabelClass\LablePrintForm.cs:168
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1003
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1024
+msgid "Print Engine is not Connected"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:240 ..\LabelClass\LabelJobControlV5.cs:494
+#: ..\LabelClass\V4\LabelJobControlV4.cs:498
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:969
+msgid "Confirmation"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1417
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1417
+msgid "UVLampOffDelayLeft"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:336
+msgid "Auto Create Barcode"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1391
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1391
+msgid "VersionParser"
+msgstr ""
+
+#: ..\AnchorPrintEngineClass\ClientServer.cs:1405
+#: ..\AnchorPrintEngineProtocol\ClientServer.cs:1405
+msgid "Remote Engine BuildTime"
+msgstr ""
+
+#: ..\RemoteNamepipe\RemotePrintEngineNamePipe.Designer.cs:98
+msgid "S"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:718 ..\RemotePrintJobScheduleSender.cs:938
+#: ..\RemotePrintJobScheduleSender.cs:1006 ..\RemotePrintSender.cs:836
+#: ..\RemotePrintSender2.cs:834 ..\RemotePrintSender2.cs:900
+#: ..\RemotePrintSenderSimple.cs:1718 ..\SimpleRemoteContainer.cs:1056
+#: ..\SimpleRemoteContainer.cs:1127 ..\StandardRemoteContainer.cs:1091
+#: ..\StandardRemoteContainer.cs:1162 ..\StandardRemoteContainerGrpc.cs:1105
+#: ..\StandardRemoteContainerGrpc.cs:1176
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:727
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:795
+#: ..\IoC\RemotePrintSenderContainer.cs:918
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:709
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:775
+msgid "Remote Printer Is Not Conneted"
+msgstr ""
+
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1418
+msgid "Remote Error:"
+msgstr ""
+
+#: ..\LabelClass\LabelProcessClass.cs:1018
+#, csharp-format
+msgid "Print Total Page:{0}"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:348
+msgid "Save Image"
+msgstr ""
+
+#: ..\RemotePrintJobScheduleSender.Designer.cs:254
+#: ..\RemotePrintSender.Designer.cs:339 ..\RemotePrintSender2.Designer.cs:309
+#: ..\RemotePrintSenderSimple.cs:2625 ..\SimpleRemoteContainer.Designer.cs:226
+#: ..\StandardRemoteContainer.Designer.cs:224
+#: ..\StandardRemoteContainerGrpc.Designer.cs:224
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.Designer.cs:305
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:282
+msgid "Log"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2009
+msgid "列印材(寬度)"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.Designer.cs:141
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.Designer.cs:138
+msgid "Advance"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:45
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:41
+msgid "Off Delay(mm)"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:369 ..\LabelClass\LabelJobControlV5.cs:635
+#: ..\LabelClass\V4\LabelJobControlV4.cs:639
+msgid "No Data Source File!"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:1659
+msgid "影像寬度解析度(DPI)"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:215 ..\RemotePrintSender.cs:143
+#: ..\RemotePrintSenderSimple.cs:921 ..\IoC\RemotePrintSenderContainer.cs:277
+msgid "機器資訊設定"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:53
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:51
+msgid "Force Init"
+msgstr ""
+
+#: ..\PrintEngineState\RemoteEngineState.cs:181
+#: ..\PrintEngineState\RemoteEngineStateIoC.cs:119
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpc.cs:184
+#: ..\PrintEngineStateGrpc\RemoteEngineStateGrpcIoC.cs:296
+msgid "Print Single Pass"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.Designer.cs:272
+#: ..\LabelClass\V4\LabelPrintProcessV4.Designer.cs:275
+msgid "Open Data"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControlV5.cs:1563
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1567
+msgid "Select a Job File As Template File"
+msgstr ""
+
+#: ..\RemotePrintSender.Designer.cs:641 ..\RemotePrintSenderSimple.cs:2733
+#: ..\IoC\RemotePrintSenderContainer.Designer.cs:560
+msgid "1 s"
+msgstr ""
+
+#: ..\LabelClass\LablePrintForm.Designer.cs:274
+msgid "Print To Printer"
+msgstr ""
+
+#: ..\PrtPreviewPrint.cs:723 ..\RemotePrintJobScheduleSender.cs:950
+#: ..\RemotePrintJobScheduleSender.cs:1018 ..\RemotePrintSender.cs:848
+#: ..\RemotePrintSender2.cs:846 ..\RemotePrintSender2.cs:912
+#: ..\RemotePrintSenderSimple.cs:1736 ..\SimpleRemoteContainer.cs:1068
+#: ..\SimpleRemoteContainer.cs:1139 ..\StandardRemoteContainer.cs:1103
+#: ..\StandardRemoteContainer.cs:1174 ..\StandardRemoteContainerGrpc.cs:1117
+#: ..\StandardRemoteContainerGrpc.cs:1188
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:739
+#: ..\AutomationEncoderDetect\RemoteAutomationEncoderDetectSender.cs:807
+#: ..\IoC\RemotePrintSenderContainer.cs:928
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:721
+#: ..\LabelMachineModubusControl\LabelMachineModbusControl.cs:787
+msgid "File is not Exists"
+msgstr ""
+
+#: ..\IoC\PrintSenderComponentFactory.cs:222
+#, csharp-format
+msgid "No Application Setting Dictionary:{0}"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:37
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:33
+msgid "Bi Direction"
+msgstr ""
+
+#: ..\LabelClass\LabelPrintProcess3.cs:804
+#: ..\LabelClass\LabelPrintProcess3.cs:1090
+#: ..\LabelClass\LabelPrintProcess3.cs:1104
+#: ..\LabelClass\LabelPrintProcess3.cs:1140
+#: ..\LabelClass\LabelPrintProcess3.cs:1155
+#: ..\LabelClass\LabelProcessClass.cs:852
+#: ..\LabelClass\LabelProcessClass.cs:1225
+#: ..\LabelClass\LabelProcessClass.cs:1240
+#: ..\LabelClass\LabelProcessClass.cs:1324
+#: ..\LabelClass\LabelProcessClass.cs:1339
+#: ..\LabelClass\V4\LabelPrintProcessV4.cs:1019
+msgid "錯誤"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteScanning.cs:39
+#: ..\PrintEngineStateGrpc\JettingRemoteScanningGrpc.cs:35
+msgid "+1Pass"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:590
+msgid "Can not  Init"
+msgstr ""
+
+#: ..\RemotePrintSender.cs:1020 ..\RemotePrintSenderSimple.cs:452
+msgid "Total:{0},Stop:"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:2088
+msgid "變動資料設定"
+msgstr ""
+
+#: ..\RemotePrintSenderSimple.cs:1748
+msgid "Clear Print Data?"
+msgstr ""
+
+#: ..\PrintEngineState\JettingRemoteImageInform.cs:216
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:69
+#: ..\PrintEngineState\JettingRemoteImageInform.Designer.cs:162
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.cs:187
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:72
+#: ..\PrintEngineStateGrpc\JettingRemoteImageInformGrpc.Designer.cs:172
+msgid "Print Mode"
+msgstr ""
+
+#: ..\EditMachineConfig.Designer.cs:79
+msgid "EditMachineConfig"
+msgstr ""
+
+#: ..\LabelClass\LabelJobControl.cs:865 ..\LabelClass\LabelJobControlV5.cs:1264
+#: ..\LabelClass\V4\LabelJobControlV4.cs:1268
+msgid "Save Current Job"
+msgstr ""

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Do https put on /IoMgmt/Adapters/Eth0/Profiles/Active -->
+<io:Profile xmlns:io="http://www.hp.com/schemas/imaging/con/ledm/iomgmt/2008/11/30" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:wifi="http://www.hp.com/schemas/imaging/con/wifi/2009/06/26" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<io:NetworkProfile>
+<io:IPv4Network>
+<dd:IPAddress>15.34.73.235</dd:IPAddress>
+<dd:SubnetMask>255.255.252.0</dd:SubnetMask>
+<dd:DefaultGateway>15.34.72.1</dd:DefaultGateway>
+<dd:IPv4AutoAssignmentPriority>
+<dd:ConfigMethod>manual</dd:ConfigMethod>
+</dd:IPv4AutoAssignmentPriority>
+<dd:DNSServerIPAddress>15.64.64.53</dd:DNSServerIPAddress>
+<dd:SecondaryDNSServerIPAddress>15.64.64.54</dd:SecondaryDNSServerIPAddress>
+</io:IPv4Network>
+</io:NetworkProfile>
+</io:Profile>

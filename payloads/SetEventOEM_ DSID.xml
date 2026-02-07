@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?> <ev:SubscriptionList xmlns:ev="http://dummy.com">
+<ev:Subscription>
+<dd:RetryDurationInSeconds>0</dd:RetryDurationInSeconds> <ev:EventList> <dd:UnqualifiedEventCategory>ConsumableEvent</dd:UnqualifiedEventCategory> </ev:EventList> <ev:ClientAccessData> <ev:ProtocolType>UDP</ev:ProtocolType> <dd:ClientRelativeURL>/EventKickURL</dd:ClientRelativeURL> <dd:IPAddress>[IP of client]</dd:IPAddress> <dd:ClientPort>8080</dd:ClientPort> </ev:ClientAccessData>
+</ev:Subscription>
+</ev:SubscriptionList>

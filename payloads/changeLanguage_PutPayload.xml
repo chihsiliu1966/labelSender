@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN. --><prdcfgdyn2:ProductConfigDyn xmlns:prdcfgdyn2="http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2009/03/16" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:prdcfgdyn="http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2007/11/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2009/03/16  ../schemas/ledm2/ProductConfigDyn.xsd    http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2007/11/05 ../schemas/ProductConfigDyn.xsd  http://www.hp.com/schemas/imaging/con/dictionaries/1.0/  ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+    <prdcfgdyn2:ProductSettings>
+        <prdcfgdyn:ProductLanguage>
+            <dd:DeviceLanguage>en</dd:DeviceLanguage>
+        </prdcfgdyn:ProductLanguage>
+    </prdcfgdyn2:ProductSettings>
+</prdcfgdyn2:ProductConfigDyn>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ev:SubscriptionList xmlns:ev="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16 ../schemas/LedmEvents.xsd http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+<ev:Subscription>
+<dd:RetryDurationInSeconds>30</dd:RetryDurationInSeconds>
+<ev:EventList>
+<dd:UnqualifiedEventCategory>AlertTableChanged</dd:UnqualifiedEventCategory>
+<dd:UnqualifiedEventCategory>OEM_MACHINE_STATE</dd:UnqualifiedEventCategory>
+<dd:UnqualifiedEventCategory>OEM_SERVICE_STATE</dd:UnqualifiedEventCategory>
+
+</ev:EventList>
+<ev:ClientAccessData>
+<ev:ProtocolType>UDP</ev:ProtocolType>
+<ev:NetworkInterface>
+<dd:ClientPort>{0}</dd:ClientPort>
+<dd:ClientRelativeURL>{1}</dd:ClientRelativeURL>
+<dd:IPAddress>{2}</dd:IPAddress>
+</ev:NetworkInterface>
+</ev:ClientAccessData>
+</ev:Subscription>
+</ev:SubscriptionList>

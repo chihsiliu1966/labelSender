@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ev:SubscriptionList xmlns:ev="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16" 
+					 xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" 
+					 xmlns:xsi="http://www.w3.org/2001/XMLSchemainstance" 
+					 xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16 ../schemas/LedmEvents.xsd http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+	<dd:Version>
+		<dd:Revision>SVN.3295</dd:Revision>
+	</dd:Version>
+	<ev:Subscription>
+		<ev:SubscriptionId>3</ev:SubscriptionId>
+		<dd:RetryDurationInSeconds>30</dd:RetryDurationInSeconds>
+		<ev:EventList>
+			<dd:UnqualifiedEventCategory>AlertTableChanged</dd:UnqualifiedEventCategory>
+		</ev:EventList>
+		<ev:ClientAccessData>
+			<ev:ProtocolType>UDP</ev:ProtocolType>
+			<ev:NetworkInterface>
+				<dd:ClientPort>8080</dd:ClientPort>
+				<dd:ClientRelativeURL>/EventsForSW</dd:ClientRelativeURL>
+				<dd:IPAddress>11.22.33.33</dd:IPAddress>
+			</ev:NetworkInterface>
+		</ev:ClientAccessData>
+	</ev:Subscription>
+</ev:SubscriptionList>

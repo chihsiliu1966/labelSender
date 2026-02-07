@@ -1,0 +1,1815 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: InkJet_3Axis_CSharp\n"
+"POT-Creation-Date: 2025-06-11 14:39:40+0800\n"
+"PO-Revision-Date: 2025-06-11 14:39:44+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+
+#: ..\BackPressureControl.cs:73
+#: ..\BackPressureControl.Designer.cs:187
+#: ..\ModuleControl.cs:58
+#: ..\ModuleControl.cs:62
+#: ..\ModuleControl.Designer.cs:380
+msgid "Overflow"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:62
+msgid "Width Offset"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:125
+msgid "Reset HW"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:93
+msgid "Bit Invert"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:119
+msgid "Offline"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:165
+#: ..\JettingProcessScanning.cs:191
+msgid "(X)"
+msgstr ""
+
+#: ..\JettingCommandPanel.Designer.cs:111
+msgid "MISC"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:87
+msgid "Please use Scanline Shift Ini to load Job(s)"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:550
+msgid "C Limit -"
+msgstr ""
+
+#: ..\BackPressureControl.cs:71
+#: ..\MainInkTankControl.cs:90
+#: ..\PurgeControl.cs:139
+msgid "time"
+msgstr ""
+
+#: ..\ModuleControl.cs:51
+#: ..\ModuleControl.cs:53
+#: ..\ModuleControl.Designer.cs:182
+#: ..\ModuleControl.Designer.cs:344
+msgid "delay s"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:351
+msgid "C Pos Abs"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:76
+#: ..\JettingProcessScanning.Designer.cs:530
+msgid "Coverage"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:95
+#: ..\JettingProcessImageInform.cs:97
+#: ..\JettingProcessScanning.cs:188
+msgid "Width"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:258
+msgid "_MS_INIT_"
+msgstr ""
+
+#: ..\MainInkTankStatus.Designer.cs:46
+msgid "Main Tank1"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:296
+msgid "Connect Problem"
+msgstr ""
+
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:85
+msgid "Add Node"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:324
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:336
+msgid ":Not BMP format"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:275
+msgid "Details"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:75
+msgid "Parser Status"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:369
+msgid "C Pos Rel"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:101
+msgid "Job Height mm"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:658
+#: ..\InkJetControlData\JettingControlniProcess.cs:928
+msgid "Move To Print Position"
+msgstr ""
+
+#: ..\Jog.Designer.cs:167
+msgid "Origin"
+msgstr ""
+
+#: ..\Jog.Designer.cs:119
+#: ..\StepMove.Designer.cs:372
+msgid "Z-"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:282
+msgid "_MS_EXIT_"
+msgstr ""
+
+#: ..\PositionDisplay.Designer.cs:96
+msgid "Rel"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:94
+#: ..\StepMove.Designer.cs:268
+msgid "Y Limit +"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:977
+msgid "  + ExtraCopies:"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:114
+#: ..\TunePattern.Designer.cs:198
+msgid "Scan"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:686
+msgid "Watch Folder"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:109
+msgid "VersionInfo"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:30
+#: ..\JettingProcessCommand.Designer.cs:135
+msgid "Job Process"
+msgstr ""
+
+#: ..\InkJetControlData\CodeFileCeramicApplication.cs:40
+msgid " Ceramic Machine not exist!!"
+msgstr ""
+
+#: ..\MaintainPassword.Designer.cs:61
+msgid "MaintainPassword"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:230
+msgid "Remove All Files"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:169
+#: ..\JettingProcessScanning.cs:195
+msgid "(Y)"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:976
+msgid "DesiredPrintCopies:"
+msgstr ""
+
+#: ..\splash\AnchorControlPropertyEdit.cs:20
+msgid "Main"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:85
+msgid "Start Position mm"
+msgstr ""
+
+#: ..\MainInkTankStatus.cs:38
+msgid "Main Tank"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:56
+msgid "Application"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:236
+msgid "Changed"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:100
+#: ..\JettingProcessScanning.Designer.cs:410
+msgid "Power"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:74
+#: ..\StepMove.Designer.cs:246
+msgid "X Limit +"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:55
+msgid "Version Information"
+msgstr ""
+
+#: ..\PositionDisplay.Designer.cs:158
+msgid "Abs"
+msgstr ""
+
+#: ..\JettingProcessCeramic.Designer.cs:260
+msgid "Dry Run"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:268
+msgid "Ink filled go on"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:261
+msgid "_MS_MISC_"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:96
+msgid "Height dpi"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:62
+#: ..\splash\SplashScreenForm.Designer.cs:84
+msgid "Current Progress"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:98
+#: ..\JettingProcessImageInform.Designer.cs:167
+msgid "BPP"
+msgstr ""
+
+#: ..\Jog.Designer.cs:190
+#: ..\StepMove.Designer.cs:506
+msgid "C+"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:203
+msgid "ZLimit H"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:317
+msgid "Ready"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:321
+msgid "96 x 96"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:87
+#: ..\JettingProcessScanning.Designer.cs:499
+#: ..\TunePattern.Designer.cs:147
+msgid "Thickness"
+msgstr ""
+
+#: ..\JettingProcessCeramic.Designer.cs:363
+msgid "IP"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:25
+msgid "PH Module"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:85
+#: ..\JettingProcessScanning.Designer.cs:94
+#: ..\TunePattern.Designer.cs:168
+msgid "Start Position"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:149
+msgid "Connect"
+msgstr ""
+
+#: ..\MainInkTankControl.Designer.cs:53
+msgid "Pump"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:183
+msgid "XLimit H"
+msgstr ""
+
+#: ..\MonitorJobList5.cs:40
+#: ..\MonitorJobListOrg.Designer.cs:227
+msgid "Index"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:119
+msgid "Remove"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:290
+msgid "Choose Columns..."
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:76
+msgid "Start End Config"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:307
+msgid "C"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:265
+msgid "Pane"
+msgstr ""
+
+#: ..\JettingProcessDropwatch.cs:26
+msgid "Jetting Frequency"
+msgstr ""
+
+#: ..\ModuleControl.cs:56
+#: ..\ModuleControl.cs:60
+#: ..\ModuleControl.Designer.cs:281
+msgid "Recirculate"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:308
+msgid "Total"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:92
+#: ..\JettingProcessImageInform.Designer.cs:228
+msgid "Image Info"
+msgstr ""
+
+#: ..\ReservoirControl.Designer.cs:75
+msgid "checkBox1"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:275
+msgid "X Pos Pause"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:11
+#: ..\JettingProcessSinglePass.cs:10
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:443
+#: ..\InkJetControlData\JettingControlPublic.cs:264
+msgid ":Not Exist"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:173
+#: ..\JettingProcessScanning.cs:199
+msgid "(Z)"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:140
+msgid "Cycle Start"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:98
+#: ..\JettingProcessScanning.Designer.cs:381
+msgid "Mode"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:84
+#: ..\StepMove.Designer.cs:574
+msgid "XLimit -"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:151
+#: ..\JettingProcessCeramic.Designer.cs:184
+msgid "C axis RPM"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:289
+msgid "Home A"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:86
+msgid "Print Speed mm/s"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:117
+#: ..\FlashPurgeControl.Designer.cs:178
+#: ..\JettingHotFolderView.Designer.cs:86
+#: ..\MainInkTankControl.cs:91
+#: ..\MainInkTankControl.Designer.cs:129
+#: ..\PurgeControl.cs:140
+#: ..\PurgeControl.Designer.cs:129
+#: ..\StepMove.cs:454
+#: ..\StepMove.Designer.cs:212
+msgid "Stop"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:331
+msgid "toolStripButton1"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:175
+msgid "Z Pos Pause"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:360
+msgid "C Pos Pause"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:13
+#: ..\JettingProcessImageInform.cs:18
+#: ..\TunePattern.cs:22
+msgid "Not Exist"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:120
+#: ..\FlashPurgeControl.Designer.cs:141
+msgid "Interval s"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:279
+#: ..\TunePattern.Designer.cs:220
+msgid "Job Height (mm)"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:239
+#: ..\JettingHotFolderView.cs:250
+#: ..\JettingHotFolderView.cs:263
+msgid " In process"
+msgstr ""
+
+#: ..\MonitorJobList5.cs:100
+msgid "40"
+msgstr ""
+
+#: ..\ModuleControl.cs:59
+#: ..\ModuleControl.Designer.cs:82
+msgid "Peripheral Service"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:105
+msgid "List View"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:120
+#: ..\JettingCommandPanel.Designer.cs:99
+#: ..\JettingHotFolderView.Designer.cs:93
+#: ..\PositionDisplay.Designer.cs:85
+msgid "Pause"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:123
+msgid "Print Setting"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:276
+msgid "_MS_STANDBY_"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:120
+#: ..\JettingProcessCeramic.Designer.cs:164
+#: ..\ScanlineShiftForm.cs:58
+#: ..\ScanlineShiftForm.Designer.cs:67
+msgid "Nozzle Distance Ini"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:45
+msgid "Peripheral Status"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:114
+#: ..\LogMessage.Designer.cs:112
+#: ..\StepMove.cs:452
+#: ..\StepMove.Designer.cs:170
+msgid "Error"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:65
+msgid "Motion Status"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:299
+msgid "PH"
+msgstr ""
+
+#: ..\Jog.Designer.cs:237
+#: ..\StepMove.Designer.cs:319
+msgid "X+"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:123
+#: ..\JettingCommandPanel.Designer.cs:157
+msgid "Init"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:269
+msgid "Ink Not filled abort"
+msgstr ""
+
+#: ..\StepMove.cs:450
+msgid "Speed"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:687
+#: ..\InkJetControlData\JettingControlniProcess.cs:884
+msgid " is pressed"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:393
+#: ..\LogMessage.Designer.cs:152
+msgid "Message"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:216
+msgid "Y Pos Rel"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:245
+msgid "TParser"
+msgstr ""
+
+#: ..\BackPressureControl.Designer.cs:91
+#: ..\BackPressureControl.Designer.cs:130
+#: ..\BackPressureControl.Designer.cs:149
+#: ..\BackPressureControl.Designer.cs:168
+#: ..\BackPressureControl.Designer.cs:177
+#: ..\JettingProcessDropwatch.Designer.cs:47
+#: ..\JettingProcessDropwatch.Designer.cs:121
+#: ..\JettingProcessImageInform.Designer.cs:77
+#: ..\JettingProcessImageInform.Designer.cs:86
+#: ..\JettingProcessImageInform.Designer.cs:105
+#: ..\JettingProcessImageInform.Designer.cs:136
+#: ..\JettingProcessImageInform.Designer.cs:156
+#: ..\JettingProcessImageInform.Designer.cs:268
+#: ..\JettingProcessRefInform.Designer.cs:59
+#: ..\JettingProcessRefInform.Designer.cs:79
+#: ..\JettingProcessRefInform.Designer.cs:99
+#: ..\JettingProcessScanning.Designer.cs:103
+#: ..\JettingProcessScanning.Designer.cs:124
+#: ..\JettingProcessScanning.Designer.cs:134
+#: ..\JettingProcessScanning.Designer.cs:155
+#: ..\MainInkTankControl.Designer.cs:119
+#: ..\ModuleControl.Designer.cs:191
+#: ..\ModuleControl.Designer.cs:260
+#: ..\ModuleControl.Designer.cs:324
+#: ..\ModuleControl.Designer.cs:353
+#: ..\PurgeControl.Designer.cs:96
+#: ..\StepMove.Designer.cs:340
+#: ..\StepMove.Designer.cs:405
+#: ..\StepMove.Designer.cs:426
+#: ..\StepMove.Designer.cs:436
+#: ..\StepMove.Designer.cs:446
+#: ..\StepMove.Designer.cs:456
+#: ..\StepMove.Designer.cs:466
+#: ..\StepMove.Designer.cs:476
+#: ..\StepMove.Designer.cs:496
+#: ..\StepMove.Designer.cs:528
+#: ..\TunePattern.Designer.cs:229
+msgid "-1"
+msgstr ""
+
+#: ..\Jog.Designer.cs:62
+msgid "Jog"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:164
+#: ..\JettingProcessCeramic.Designer.cs:400
+msgid "AC At XY1"
+msgstr ""
+
+#: ..\StepMove.cs:451
+#: ..\StepMove.Designer.cs:192
+msgid "Distance mm"
+msgstr ""
+
+#: ..\JettingProcessRefInform.Designer.cs:50
+msgid "PH DPI"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:410
+#: ..\JettingProcessScanning.cs:581
+msgid "Customized"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:177
+#: ..\JettingProcessScanning.cs:203
+msgid "(A)"
+msgstr ""
+
+#: ..\TunePattern.cs:40
+msgid "Print Tune Pattern"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:135
+#: ..\JettingProcessCeramic.Designer.cs:322
+#: ..\JettingProcessScanning.cs:133
+#: ..\JettingProcessScanning.Designer.cs:488
+msgid "Cup(s) Request"
+msgstr ""
+
+#: ..\Jog.Designer.cs:202
+#: ..\StepMove.Designer.cs:517
+msgid "C-"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:236
+#: ..\PositionDisplay.Designer.cs:52
+msgid "X"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:62
+#: ..\JettingProcessSinglePass.Designer.cs:163
+msgid "Width Offset mm"
+msgstr ""
+
+#: ..\Notification\Notification.designer.cs:52
+msgid "Body goes here and here and here and here and here"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:348
+msgid ":BMP header different Height DPI"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:104
+#: ..\JettingProcessScanning.Designer.cs:468
+msgid "Off Delay mm"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:177
+msgid "+1 Pass"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:871
+msgid " No File to be printed!!"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:387
+msgid "B Pos Pause"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:759
+#: ..\InkJetControlData\JettingControlniProcess.cs:964
+msgid "(DesiredPrintCopies:"
+msgstr ""
+
+#: ..\ModuleControl.cs:50
+msgid "On time"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:434
+msgid "tabPage1"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:66
+msgid "bit Invert"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:281
+msgid "Band"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:147
+msgid "H dpi"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:158
+msgid "Current State"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:66
+msgid "Parser Engine Info"
+msgstr ""
+
+#: ..\ModuleControl.cs:50
+#: ..\ModuleControl.Designer.cs:334
+msgid "On time s"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:633
+#: ..\JettingHotFolderView.Designer.cs:308
+msgid "Thumbnail Size"
+msgstr ""
+
+#: ..\LogMessage.Designer.cs:141
+msgid "Warning"
+msgstr ""
+
+#: ..\Jog.Designer.cs:260
+msgid "Clean Position"
+msgstr ""
+
+#: ..\splash\AnchorPropertyEdit.Designer.cs:88
+msgid "AnchorPropertyEdit"
+msgstr ""
+
+#: ..\ReservoirControl.cs:38
+msgid "Solenoid "
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:238
+msgid "Maintain"
+msgstr ""
+
+#: ..\Jog.Designer.cs:271
+msgid "Cap Position"
+msgstr ""
+
+#: ..\BackPressureControl.cs:68
+#: ..\BackPressureControl.Designer.cs:140
+msgid "kPa"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:353
+msgid ":BMP header different BPP"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:330
+msgid "Home Y"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:266
+msgid "X Pos Rel"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:178
+msgid "Image"
+msgstr ""
+
+#: ..\TunePattern.cs:39
+msgid "Tune Pattern File"
+msgstr ""
+
+#: ..\JettingCommandPanel.Designer.cs:227
+msgid "Idle"
+msgstr ""
+
+#: ..\StepMove.cs:450
+#: ..\StepMove.Designer.cs:160
+msgid "Speed mm/s"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:225
+msgid "Y Pos Pause"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:116
+msgid "A Pos Pause"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:42
+#: ..\InkJetControlData\CodeFileCeramicApplication.cs:39
+msgid "Ceramic Machine"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:318
+msgid ": File incorrect!"
+msgstr ""
+
+#: ..\ScanlineShiftForm.cs:60
+#: ..\ScanlineShiftForm.Designer.cs:101
+msgid "Band Stitching Mask"
+msgstr ""
+
+#: ..\MaintainPassword.cs:12
+#: ..\MaintainPassword.Designer.cs:51
+#: ..\ModuleControl.cs:54
+#: ..\ModuleControl.Designer.cs:112
+msgid "Password"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:166
+msgid "Z Pos Rel"
+msgstr ""
+
+#: ..\jettingprintstatus.designer.cs:91
+msgid "Printing Status"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:245
+msgid "Thumbnails"
+msgstr ""
+
+#: ..\JettingProcessRefInform.Designer.cs:110
+msgid "Direction Reverse"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:94
+#: ..\JettingProcessImageInform.cs:96
+#: ..\JettingProcessScanning.cs:162
+msgid "Height"
+msgstr ""
+
+#: ..\Jog.Designer.cs:225
+#: ..\StepMove.Designer.cs:278
+msgid "X-"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataHelper.cs:809
+msgid "Button Foreground color"
+msgstr ""
+
+#: ..\ModuleControl.cs:57
+#: ..\ModuleControl.cs:61
+#: ..\ModuleControl.Designer.cs:202
+msgid "Heater"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:96
+msgid "Print Mode Config"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:341
+msgid "not valid value!"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:62
+msgid "GeniJet Server"
+msgstr ""
+
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:92
+msgid "Remove Node"
+msgstr ""
+
+#: ..\Jog.Designer.cs:282
+msgid "Flash Purge Position"
+msgstr ""
+
+#: ..\JettingProcessDropwatch.cs:25
+#: ..\JettingProcessDropwatch.Designer.cs:112
+msgid "Copies"
+msgstr ""
+
+#: ..\PurgeControl.cs:136
+#: ..\PurgeControl.cs:137
+#: ..\PurgeControl.Designer.cs:53
+#: ..\PurgeControl.Designer.cs:118
+msgid "Purge"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:95
+#: ..\JettingProcessScanning.Designer.cs:353
+msgid "UV Lamp"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:29
+#: ..\JettingProcessCommand.Designer.cs:145
+msgid "Tune Pattern"
+msgstr ""
+
+#: ..\JettingProcessCeramic.Designer.cs:222
+msgid "Pulse for Tigger"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:155
+#: ..\JettingProcessCeramic.Designer.cs:382
+msgid "Jet Speed Hz"
+msgstr ""
+
+#: ..\BackPressureControl.cs:72
+msgid "leakage"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:104
+msgid "Off Delay"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:89
+#: ..\JettingProcessScanning.Designer.cs:550
+msgid "Skip Band"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:279
+msgid "_MS_IDLE_"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:509
+#: ..\TunePattern.Designer.cs:157
+#: ..\TunePattern.Designer.cs:177
+#: ..\TunePattern.Designer.cs:187
+msgid "0"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:102
+msgid "On Delay"
+msgstr ""
+
+#: ..\Jog.Designer.cs:178
+#: ..\StepMove.Designer.cs:394
+msgid "A+"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:86
+msgid "Print Engine Info"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:143
+msgid "Pulse for Trigger"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:19
+#: ..\TunePattern.cs:23
+msgid "Not Support"
+msgstr ""
+
+#: ..\TunePattern.Designer.cs:311
+msgid "TunePattern"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataEngineInterface.cs:343
+msgid ":BMP header different Width DPI"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:106
+#: ..\PropertyPrintStatus.Designer.cs:95
+msgid "_PROP_ALL_"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:273
+msgid "ALimit H"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:285
+msgid "_MS_RUNNING_"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:254
+msgid "TJob"
+msgstr ""
+
+#: ..\BackPressureControl.cs:72
+#: ..\BackPressureControl.Designer.cs:121
+msgid "leakage s"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:272
+msgid "Scanline"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:32
+#: ..\JettingProcessCommand.Designer.cs:124
+msgid "Waveform"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataHelper.cs:814
+msgid "Background Image File"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:121
+#: ..\JettingCommandPanel.Designer.cs:87
+msgid "Online"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:97
+msgid "Width dpi"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:245
+msgid "Printer Engine Error: Please view 'Message'"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:95
+msgid "Width mm (pixel)"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:86
+msgid "A"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:94
+msgid "Height mm (pixel)"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:336
+msgid "Flush"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:119
+#: ..\FlashPurgeControl.Designer.cs:160
+msgid "Duration s"
+msgstr ""
+
+#: ..\ScanlineShiftForm.cs:61
+#: ..\ScanlineShiftForm.Designer.cs:118
+msgid "PH Stitching Mask"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:213
+msgid "ALimit +"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:934
+msgid "Server Not Ready!! Cannot Print!!"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:125
+msgid "A Pos Rel"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:243
+msgid "ALimit -"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:636
+#: ..\InkJetControlData\JettingControlniProcess.cs:663
+msgid "Ceramic Machine Parameter is different!!!"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:65
+msgid "Motion State"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:25
+msgid "PH Module dpi"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:80
+#: ..\JettingProcessScanning.Designer.cs:166
+msgid "Print Pass"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:314
+msgid "48 x 48"
+msgstr ""
+
+#: ..\StepMove.cs:451
+msgid "Distance"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:127
+msgid "W mm(pixel)"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:193
+msgid "Cancell Sending Job"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:181
+msgid "A Limit -"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:486
+msgid "Home C"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:15
+msgid ":Incorrect State"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:327
+msgid "label12"
+msgstr ""
+
+#: ..\ReservoirControl.cs:37
+#: ..\ReservoirControl.Designer.cs:51
+msgid "Reservoir"
+msgstr ""
+
+#: ..\ReservoirControl.Designer.cs:121
+#: ..\ReservoirControl.Designer.cs:155
+msgid "liquidContainerControl2"
+msgstr ""
+
+#: ..\BackPressureControl.cs:67
+#: ..\BackPressureControl.Designer.cs:198
+#: ..\BackPressureControl.Designer.cs:209
+msgid "Pressure"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:181
+#: ..\JettingProcessScanning.cs:207
+msgid "(B)"
+msgstr ""
+
+#: ..\MainInkTankControl.cs:87
+#: ..\MainInkTankControl.cs:88
+#: ..\MainInkTankControl.Designer.cs:81
+msgid "Ink Fill"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:65
+#: ..\JettingProcessSinglePass.Designer.cs:234
+msgid "Single Pass Mode"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:177
+msgid "Ceramic Print"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:122
+#: ..\JettingCommandPanel.Designer.cs:144
+msgid "Resume"
+msgstr ""
+
+#: ..\ReservoirControl.cs:37
+msgid "Reservoir "
+msgstr ""
+
+#: ..\Jog.Designer.cs:155
+#: ..\StepMove.Designer.cs:361
+msgid "Y+"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:267
+msgid "_MS_PRINT_PREPARE_"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:635
+msgid "Listenning"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:134
+#: ..\StepMove.Designer.cs:224
+msgid "Z Limit -"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:201
+msgid "Bi direction"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:114
+#: ..\FlashPurgeControl.cs:115
+#: ..\FlashPurgeControl.Designer.cs:58
+#: ..\FlashPurgeControl.Designer.cs:88
+msgid "Flash Purge"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:106
+msgid "Log Info"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:120
+#: ..\JettingProcessCommand.cs:31
+#: ..\JettingProcessCommand.Designer.cs:113
+msgid "Interval"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:139
+#: ..\JettingProcessCeramic.Designer.cs:241
+msgid "Cup(s) To be printed"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:96
+msgid "H mm(pixel)"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:771
+msgid "CeramicCompletedPrintCopies:"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:46
+msgid "Waveform Config"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:186
+msgid "Y"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:255
+msgid "Gallery"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:67
+#: ..\JettingProcessSinglePass.Designer.cs:203
+msgid "Minimum Gap mm"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:23
+msgid "PlateWidth"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:112
+msgid "Thumb View"
+msgstr ""
+
+#: ..\MainInkTankStatus.cs:38
+msgid "Main Tank "
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:102
+#: ..\JettingProcessScanning.Designer.cs:439
+msgid "On Delay mm"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:118
+#: ..\JettingProcessCeramic.Designer.cs:123
+#: ..\JettingProcessScanning.cs:137
+#: ..\JettingProcessScanning.Designer.cs:323
+msgid "Ceramic Mode"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:86
+msgid "Step"
+msgstr ""
+
+#: ..\Jog.Designer.cs:107
+#: ..\StepMove.Designer.cs:350
+msgid "A-"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:91
+msgid "Motion Version"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:264
+msgid "_MS_PRINT_STOP_"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:270
+msgid "_MS_PRINT_PRINTING_"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:353
+msgid "Motion"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:22
+msgid "Dir Rev"
+msgstr ""
+
+#: ..\TemperatureStatus.cs:23
+msgid "Head"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:866
+msgid " File to be printed!!"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:760
+#: ..\InkJetControlData\JettingControlniProcess.cs:965
+msgid ", Sent:"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:24
+msgid "Unit Nozzle"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:185
+#: ..\JettingProcessScanning.cs:211
+msgid "(C)"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:772
+msgid " == DesiredPrintCopies:"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:87
+msgid "Thickness mm"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:86
+msgid "Print Speed"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:213
+msgid "Drop Watch"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:299
+msgid "Home X"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:84
+msgid "Module Information"
+msgstr ""
+
+#: ..\TemperatureStatus.Designer.cs:91
+msgid "Head Temp."
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:61
+msgid "Start Sensor To PH"
+msgstr ""
+
+#: ..\ScanlineShiftForm.Designer.cs:144
+msgid "ScanlineShiftForm"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:283
+msgid "BLimit H"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlDataHelper.cs:808
+msgid "Button Background color"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:82
+msgid "Pritn Engine Version"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:110
+#: ..\JettingProcessCommand.cs:28
+#: ..\JettingProcessCommand.Designer.cs:85
+#: ..\TunePattern.Designer.cs:285
+msgid "Print"
+msgstr ""
+
+#: ..\JettingCommandPanel.cs:124
+#: ..\JettingCommandPanel.Designer.cs:170
+msgid "Standby"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:63
+#: ..\JettingProcessSinglePass.Designer.cs:145
+msgid "Height Offset mm"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:61
+#: ..\JettingProcessSinglePass.Designer.cs:69
+msgid "Start Sensor To PH mm"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:157
+msgid "Z Pos Abs"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:223
+msgid "BLimit +"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:193
+msgid "YLimit H"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:520
+msgid "Media"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:288
+msgid "_MS_ERROR_"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:253
+msgid "BLimit -"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:121
+#: ..\FlashPurgeControl.Designer.cs:189
+msgid "Flash After Purge"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:123
+msgid "Print Engine"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:64
+msgid "ParserVersion"
+msgstr ""
+
+#: ..\BackPressureControl.cs:71
+#: ..\BackPressureControl.Designer.cs:101
+#: ..\MainInkTankControl.cs:90
+#: ..\MainInkTankControl.Designer.cs:110
+#: ..\PurgeControl.cs:139
+#: ..\PurgeControl.Designer.cs:107
+msgid "time s"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:63
+msgid "Height Offset"
+msgstr ""
+
+#: ..\ModuleControl.cs:51
+#: ..\ModuleControl.cs:53
+msgid "delay"
+msgstr ""
+
+#: ..\BackPressureControl.cs:69
+#: ..\BackPressureControl.Designer.cs:159
+msgid "Slope"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:101
+msgid "Job Height"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:67
+msgid "Minimum Gap"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:104
+#: ..\StepMove.Designer.cs:257
+msgid "Y Limit -"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:714
+#: ..\InkJetControlData\JettingControlniProcess.cs:911
+msgid " Start"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:255
+msgid "_MS_NONE_"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:66
+msgid "HW Config"
+msgstr ""
+
+#: ..\Jog.Designer.cs:131
+#: ..\StepMove.Designer.cs:383
+msgid "Y-"
+msgstr ""
+
+#: ..\ModuleControl.cs:52
+#: ..\ModuleControl.Designer.cs:270
+msgid "degree"
+msgstr ""
+
+#: ..\TemperatureStatus.cs:21
+#: ..\TemperatureStatus.Designer.cs:50
+msgid "Temperature"
+msgstr ""
+
+#: ..\StepMove.cs:453
+#: ..\StepMove.Designer.cs:561
+msgid "Abs Move"
+msgstr ""
+
+#: ..\MainInkTankStatus.Designer.cs:73
+msgid "T1"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:504
+msgid ": Received!"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.Designer.cs:242
+#: ..\JettingProcessSinglePass.Designer.cs:253
+msgid "Active"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:202
+msgid "A limit +"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:85
+msgid "Director Status"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:396
+msgid "B Pos Rel"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:114
+#: ..\JettingProcessScanning.Designer.cs:333
+msgid "Right"
+msgstr ""
+
+#: ..\Jog.Designer.cs:215
+msgid "Limit"
+msgstr ""
+
+#: ..\TunePattern.Designer.cs:114
+msgid "Select Tune Pattern"
+msgstr ""
+
+#: ..\FlashPurgeControl.Designer.cs:131
+msgid "count"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:96
+msgid "Peripheral Engine Info"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:70
+#: ..\JettingProcessScanning.Designer.cs:189
+msgid "Speed Up"
+msgstr ""
+
+#: ..\BackPressureControl.cs:91
+msgid " kPa"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:99
+#: ..\JettingProcessImageInform.Designer.cs:289
+#: ..\TunePattern.cs:37
+#: ..\TunePattern.Designer.cs:264
+msgid "Color Mode"
+msgstr ""
+
+#: ..\JettingProcessRefInform.Designer.cs:70
+msgid "PrintNozzle"
+msgstr ""
+
+#: ..\splash\SplashScreenForm.Designer.cs:155
+msgid "GeniJet"
+msgstr ""
+
+#: ..\TemperatureStatus.Designer.cs:81
+msgid "Temp. Ctrl."
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:634
+msgid "Folder Listener Utility"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:220
+msgid "Remove Selected Files"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:106
+msgid "Printing Infomation"
+msgstr ""
+
+#: ..\TunePattern.Designer.cs:126
+msgid "File"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:131
+#: ..\JettingProcessCeramic.Designer.cs:342
+msgid "Cup(s) printed"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:378
+msgid "B Pos Abs"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:107
+#: ..\JettingProcessScanning.Designer.cs:343
+msgid "Left"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:309
+msgid "Home Z"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:330
+msgid "B"
+msgstr ""
+
+#: ..\JettingProcessDropwatch.cs:26
+#: ..\JettingProcessDropwatch.Designer.cs:57
+msgid "Jetting Frequency Hz"
+msgstr ""
+
+#: ..\JettingProcessRefInform.cs:23
+#: ..\JettingProcessRefInform.Designer.cs:90
+msgid "PlateWidth mm"
+msgstr ""
+
+#: ..\JettingProcessImageInform.Designer.cs:116
+msgid "V dpi"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:66
+#: ..\JettingProcessSinglePass.Designer.cs:184
+msgid "Interval Length mm"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:56
+msgid "Director Engine Info"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:118
+msgid "Count"
+msgstr ""
+
+#: ..\Notification\Notification.designer.cs:65
+msgid "title goes here"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:46
+msgid "All"
+msgstr ""
+
+#: ..\InkJetControlData\CodeFile4.cs:78
+msgid "Disconnecting:"
+msgstr ""
+
+#: ..\ReservoirControl.cs:38
+msgid "Solenoid"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:613
+#: ..\InkJetControlData\JettingControlniProcess.cs:851
+msgid " is running!! Press OFFLINE to disable"
+msgstr ""
+
+#: ..\PropertyPrintEngine.Designer.cs:76
+msgid "Motion Engine Info"
+msgstr ""
+
+#: ..\PropertyPrintStatus.Designer.cs:55
+#: ..\PropertyPrintStatus.Designer.cs:111
+msgid "Print Status"
+msgstr ""
+
+#: ..\TemperatureStatus.cs:22
+msgid "Controller"
+msgstr ""
+
+#: ..\JettingHotFolderView.Designer.cs:210
+msgid "Add Files..."
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:195
+msgid "Single Pass"
+msgstr ""
+
+#: ..\ModuleControl.Designer.cs:125
+msgid "Auto Ink Pump"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:290
+msgid "Unit"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:84
+msgid "Print Speed(mm)"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:73
+msgid "Peripheral Version"
+msgstr ""
+
+#: ..\ModuleControl.cs:52
+msgid "degree °C"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:753
+#: ..\InkJetControlData\JettingControlniProcess.cs:958
+msgid "File cannot be printed!! Stop Process!!"
+msgstr ""
+
+#: ..\JettingProcessState.Designer.cs:131
+msgid "Machine State"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.Designer.cs:172
+msgid "ForcePD"
+msgstr ""
+
+#: ..\MonitorJobListOrg.Designer.cs:263
+msgid "JobStart"
+msgstr ""
+
+#: ..\ModuleControl.cs:55
+#: ..\ModuleControl.cs:63
+msgid "Auto Ink Fill"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:60
+#: ..\JettingProcessSinglePass.Designer.cs:88
+msgid "Background Times"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:188
+msgid "Finish Sending Job:"
+msgstr ""
+
+#: ..\JettingProcessCommand.cs:33
+#: ..\JettingProcessCommand.Designer.cs:74
+#: ..\TunePattern.Designer.cs:296
+msgid "Set Parameter"
+msgstr ""
+
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:148
+msgid "Edit  GUI Property"
+msgstr ""
+
+#: ..\Jog.Designer.cs:143
+#: ..\StepMove.Designer.cs:415
+msgid "Z+"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:207
+msgid "Y Pos Abs"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:107
+msgid "A Pos Abs"
+msgstr ""
+
+#: ..\ScanlineShiftForm.cs:59
+#: ..\ScanlineShiftForm.Designer.cs:84
+msgid "Cup Mask"
+msgstr ""
+
+#: ..\StepMove.Designer.cs:539
+msgid "C limit +"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:119
+#: ..\JettingProcessCeramic.Designer.cs:144
+#: ..\JettingProcessScanning.cs:141
+#: ..\JettingProcessScanning.Designer.cs:292
+#: ..\ScanlineShiftForm.cs:57
+#: ..\ScanlineShiftForm.Designer.cs:58
+msgid "Scanline Shift Ini"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:293
+msgid "CLimit H"
+msgstr ""
+
+#: ..\JettingProcessScanning.Designer.cs:145
+#: ..\TunePattern.Designer.cs:209
+msgid "Advance"
+msgstr ""
+
+#: ..\Notification\Notification.designer.cs:85
+msgid "EDGE Shop Flag Notification"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:124
+#: ..\StepMove.Designer.cs:235
+msgid "Z Limit +"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlniProcess.cs:805
+#: ..\InkJetControlData\JettingControlniProcess.cs:1006
+msgid " Finished!!!"
+msgstr ""
+
+#: ..\VersionInfo.Designer.cs:100
+msgid "Director Version"
+msgstr ""
+
+#: ..\FlashPurgeControl.cs:119
+msgid "Duration"
+msgstr ""
+
+#: ..\jettingprintstatus.designer.cs:80
+#: ..\splash\AnchorControlPropertyEdit.Designer.cs:139
+#: ..\splash\AnchorPropertyEdit.Designer.cs:79
+msgid "PropertyGridToolBar"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:233
+msgid "CLimit +"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:136
+msgid "Z"
+msgstr ""
+
+#: ..\BackPressureControl.cs:70
+#: ..\BackPressureControl.Designer.cs:111
+msgid "Intercept"
+msgstr ""
+
+#: ..\AxisLimitState.Designer.cs:263
+msgid "CLimit -"
+msgstr ""
+
+#: ..\JettingHotFolderView.cs:269
+msgid "No Job In process"
+msgstr ""
+
+#: ..\Jog.Designer.cs:249
+msgid "Print Position"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:67
+msgid "Bi Direction"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:266
+msgid "Tank Level Is Low!!Please Refill!!"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlData.cs:273
+msgid "_MS_PRINT_PAUSE_"
+msgstr ""
+
+#: ..\JettingProcessCeramic.cs:147
+#: ..\JettingProcessCeramic.Designer.cs:212
+msgid "A axis angle"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:73
+msgid "+1Pass"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:267
+msgid "Tank Level Is Low!! Please Refill to con't print!!!"
+msgstr ""
+
+#: ..\InkJetControlData\JettingControlPublic.cs:265
+msgid ":Not support"
+msgstr ""
+
+#: ..\AnchorInkjetControlOrg.Designer.cs:159
+msgid "Scanning Mode"
+msgstr ""
+
+#: ..\JettingProcessSinglePass.cs:66
+msgid "Interval Length"
+msgstr ""
+
+#: ..\JettingProcessImageInform.cs:100
+#: ..\JettingProcessImageInform.Designer.cs:312
+#: ..\TunePattern.cs:38
+#: ..\TunePattern.Designer.cs:275
+msgid "Print Mode"
+msgstr ""
+
+#: ..\MotionInform.Designer.cs:257
+msgid "X Pos abs"
+msgstr ""
+
+#: ..\PropertyPrintSetting.Designer.cs:86
+msgid "Interval Config"
+msgstr ""
+
+#: ..\JettingProcessScanning.cs:100
+msgid "Power %"
+msgstr ""
+

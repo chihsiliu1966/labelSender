@@ -1,0 +1,340 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PrtView\n"
+"POT-Creation-Date: 2025-06-11 13:59:17+0800\n"
+"PO-Revision-Date: 2021-12-07 08:18+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Language zh-TW\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+
+#: ..\Form2.Designer.cs:227
+msgid "儲存設定"
+msgstr ""
+
+#: ..\Form2.Designer.cs:277
+msgid "總墨量"
+msgstr ""
+
+#: ..\PrtTransfrom.Designer.cs:157
+msgid "Apply"
+msgstr "應用"
+
+#: ..\Form2.Designer.cs:172
+msgid "傳送UserScript"
+msgstr ""
+
+#: ..\Form2.cs:462
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S8"
+msgstr "兩階總體積(ml) S8"
+
+#: ..\Form2.cs:328 ..\Form2.cs:329
+#, fuzzy
+msgid "Machine Information"
+msgstr "圖像資訊"
+
+#: ..\Form2.cs:342
+msgid "Expect Width"
+msgstr "期望寬度"
+
+#: ..\Form2.cs:351
+msgid "binary Drops Total Volume(ml)"
+msgstr "兩階總體積(ml)"
+
+#: ..\Form2.cs:459
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S7"
+msgstr "兩階總體積(ml) S7"
+
+#: ..\Form2.cs:455
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S6"
+msgstr "兩階總體積(ml) S6"
+
+#: ..\Form2.cs:345 ..\Form2.cs:346 ..\Form2.cs:349 ..\Form2.cs:351
+#: ..\Form2.cs:357 ..\Form2.cs:360 ..\Form2.cs:364 ..\Form2.cs:368
+#: ..\Form2.cs:372 ..\Form2.cs:376 ..\Form2.cs:380 ..\Form2.cs:384
+#: ..\Form2.cs:388 ..\Form2.cs:392 ..\Form2.cs:396 ..\Form2.cs:399
+#: ..\Form2.cs:403 ..\Form2.cs:412 ..\Form2.cs:414 ..\Form2.cs:420
+#: ..\Form2.cs:423 ..\Form2.cs:427 ..\Form2.cs:431 ..\Form2.cs:435
+#: ..\Form2.cs:439 ..\Form2.cs:443 ..\Form2.cs:447 ..\Form2.cs:451
+#: ..\Form2.cs:455 ..\Form2.cs:459 ..\Form2.cs:462
+msgid "Ink Information"
+msgstr "墨水資訊"
+
+#: ..\Form2.Designer.cs:182
+msgid "傳送程式"
+msgstr ""
+
+#: ..\Form2.cs:451
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S5"
+msgstr "兩階總體積(ml) S4"
+
+#: ..\PrtTransfrom.Designer.cs:149
+msgid "Rotation"
+msgstr "旋轉"
+
+#: ..\Form2.Designer.cs:310
+msgid "Copy"
+msgstr "複製"
+
+#: ..\Form2.cs:447
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S4"
+msgstr "兩階總體積(ml) S4"
+
+#: ..\Form2.cs:335
+msgid "Spot Colors"
+msgstr "專色"
+
+#: ..\Form2.cs:346
+msgid "Multi Drop Size(pl)"
+msgstr "灰階墨滴(pl)"
+
+#: ..\Form2.cs:341
+msgid "Expect Height"
+msgstr "期望高度"
+
+#: ..\Form2.cs:443
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S3"
+msgstr "兩階總體積(ml) S3"
+
+#: ..\Form2.Designer.cs:500 ..\prtExplorer\Form2.Designer.cs:39
+msgid "Form2"
+msgstr ""
+
+#: ..\Form2.cs:439
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S2"
+msgstr "兩階總體積(ml) S2"
+
+#: ..\Form2.cs:329
+msgid "Print Area Height"
+msgstr ""
+
+#: ..\Form2.cs:435
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) S1"
+msgstr "兩階總體積(ml) S1"
+
+#: ..\Form2.cs:334
+msgid "Process Colors"
+msgstr "印刷色"
+
+#: ..\Form2.cs:345
+msgid "binary Drop Size(pl)"
+msgstr "兩階墨滴答小(pl)"
+
+#: ..\Form2.cs:431
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) Y"
+msgstr "兩階總體積(ml) Y"
+
+#: ..\Form2.cs:332 ..\Form2.cs:333 ..\Form2.cs:334 ..\Form2.cs:335
+#: ..\Form2.cs:336 ..\Form2.cs:337 ..\Form2.cs:338 ..\Form2.cs:339
+#: ..\Form2.cs:340 ..\Form2.cs:341 ..\Form2.cs:342
+msgid "Image Information"
+msgstr "圖像資訊"
+
+#: ..\Form2.cs:717
+msgid "Open Script"
+msgstr ""
+
+#: ..\Form2.cs:403
+msgid "binary Drops Total Volume(ml) Plane:"
+msgstr "兩階總體積(ml) 平面："
+
+#: ..\prtExplorer\Form4.Designer.cs:50
+msgid "Form4"
+msgstr ""
+
+#: ..\Form2.cs:336
+msgid "Height DPI"
+msgstr "高度 DPI"
+
+#: ..\Form2.cs:427
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) M"
+msgstr "兩階總體積(ml) M"
+
+#: ..\Form2.Designer.cs:237
+msgid "修正尾白"
+msgstr ""
+
+#: ..\Form2.cs:368
+msgid "binary Drops Total Volume(ml) Y"
+msgstr "兩階總體積(ml) Y"
+
+#: ..\Form2.cs:72
+msgid "PrtView:"
+msgstr ""
+
+#: ..\Form2.Designer.cs:248
+msgid "修正"
+msgstr ""
+
+#: ..\Form2.cs:328
+msgid "Print Area Width"
+msgstr ""
+
+#: ..\Form2.Designer.cs:457
+msgid "開啟列印檔"
+msgstr ""
+
+#: ..\Form2.cs:338
+msgid "BPP"
+msgstr ""
+
+#: ..\Form2.cs:357
+msgid "binary Drops Total Volume(ml) K"
+msgstr "兩階總體積(ml) K"
+
+#: ..\Form2.Designer.cs:401
+msgid "列印"
+msgstr ""
+
+#: ..\Form2.cs:364
+msgid "binary Drops Total Volume(ml) M"
+msgstr "兩階總體積(ml) M"
+
+#: ..\Form2.cs:423
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) C"
+msgstr "兩階總體積(ml) C"
+
+#: ..\prtExplorer\Form1.Designer.cs:49
+msgid "Form1"
+msgstr ""
+
+#: ..\Form2.Designer.cs:211
+msgid "Thickness"
+msgstr "高度"
+
+#: ..\Form2.cs:349
+msgid "binary Drops"
+msgstr "兩階墨滴"
+
+#: ..\FormRotTranslate.Designer.cs:53
+msgid "FormRotTranslate"
+msgstr ""
+
+#: ..\Form2.Designer.cs:153
+msgid "資料"
+msgstr ""
+
+#: ..\Form2.Designer.cs:301
+msgid "長度(M)"
+msgstr "長度(mm)"
+
+#: ..\Form2.Designer.cs:382
+msgid "Save Plane Image"
+msgstr "保存平面圖像"
+
+#: ..\Form2.cs:339 ..\Form2.Designer.cs:365
+msgid "Height"
+msgstr "高度"
+
+#: ..\Form2.Designer.cs:142
+msgid "位置"
+msgstr ""
+
+#: ..\Form2.cs:399
+msgid "binary Drops Total Volume(ml) S8"
+msgstr "兩階總體積(ml) S8"
+
+#: ..\PrtTransfrom.Designer.cs:132
+msgid "X Translate"
+msgstr "X 位移"
+
+#: ..\PrtTransfrom.Designer.cs:123
+msgid "Y Translate"
+msgstr "Y 位移"
+
+#: ..\Form2.cs:340 ..\Form2.Designer.cs:374
+msgid "Width"
+msgstr "寬度"
+
+#: ..\Form2.cs:376
+msgid "binary Drops Total Volume(ml) S2"
+msgstr "兩階總體積(ml) S2"
+
+#: ..\Form2.cs:380
+msgid "binary Drops Total Volume(ml) S3"
+msgstr "兩階總體積(ml) S3"
+
+#: ..\Form2.cs:372
+msgid "binary Drops Total Volume(ml) S1"
+msgstr "兩階總體積(ml) S1"
+
+#: ..\Form2.cs:392
+msgid "binary Drops Total Volume(ml) S6"
+msgstr "兩階總體積(ml) S6"
+
+#: ..\Form2.cs:396
+msgid "binary Drops Total Volume(ml) S7"
+msgstr "兩階總體積(ml) S7"
+
+#: ..\Form2.cs:384
+msgid "binary Drops Total Volume(ml) S4"
+msgstr "兩階總體積(ml) S4"
+
+#: ..\Form2.cs:420
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) K"
+msgstr "兩階總體積(ml) K"
+
+#: ..\Form2.cs:388
+msgid "binary Drops Total Volume(ml) S5"
+msgstr "兩階總體積(ml) S4"
+
+#: ..\Form2.cs:619
+msgid "M"
+msgstr ""
+
+#: ..\Form2.cs:360
+msgid "binary Drops Total Volume(ml) C"
+msgstr "兩階總體積(ml) C"
+
+#: ..\prtExplorer\Form3.Designer.cs:49
+msgid "Form3"
+msgstr ""
+
+#: ..\Form2.cs:337
+msgid "Width DPI"
+msgstr "寬度 DPI"
+
+#: ..\Form2.cs:332
+msgid "FilenameInHeader"
+msgstr "檔案原始名稱"
+
+#: ..\Form2.Designer.cs:448
+msgid "PropertyGridToolBar"
+msgstr ""
+
+#: ..\Form2.Designer.cs:192
+msgid "傳送指令檔"
+msgstr ""
+
+#: ..\Form2.cs:466
+#, fuzzy
+msgid "Multi Drops Total Volume(ml) Plane:"
+msgstr "兩階總體積(ml) 平面："
+
+#: ..\Form2.cs:333
+msgid "Color Plane"
+msgstr "顏色平面"
+
+#: ..\Form2.Designer.cs:162
+msgid "button2"
+msgstr ""
+
+#: ..\Form2.cs:466
+#, fuzzy
+msgid "ImInkage Information"
+msgstr "圖像資訊"

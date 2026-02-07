@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ompcapn:OemsiMediapathFunc xmlns:ompcapn="http://www.hp.com/schemas/imaging/con/ledm/oemsimediapathcap/2008/03/21">
+    <ompcapn:CmdCode>0x12</ompcapn:CmdCode>
+    <ompcapn:InputParam type="string">oem_continuous_print 1</ompcapn:InputParam>
+</ompcapn:OemsiMediapathFunc>

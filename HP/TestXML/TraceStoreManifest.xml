@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?> 
+                               <!-- THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN. --> 
+<man:Manifest xmlns:man="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24"                   xmlns:map="http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27"                   xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/"                   xmlns:rts="http://www.hp.com/schemas/imaging/con/ledm/tracestore/2014/01/02"                   xmlns:xs="http://www.w3.org/2001/XMLSchema"                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"                   xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24 ../../../../ipg-ledm/trunk/trunk/documentation/schemas/Manifest.xsd  http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27 ../../../../ipg-ledm/trunk/trunk/documentation/schemas/ResourceMap.xsd     http://www.hp.com/schemas/imaging/con/ledm/tracestore/2014/01/02 ../schemas/TraceStore.xsd  http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../../../../ipg-ledm/trunk/trunk/documentation/schemas/dd/DataDictionaryMasterLEDM.xsd ">
+	<dd:Version>
+		<dd:Revision>SVN-IPG-LEDM.4</dd:Revision>
+		<dd:Date>2010-03-06</dd:Date>
+	</dd:Version>
+	<man:InterfaceNamespaces>
+		<man:InterfaceNamespace>http://www.hp.com/schemas/imaging/con/ledm/tracestore/2014/01/02/TraceStore.xsd</man:InterfaceNamespace>
+	</man:InterfaceNamespaces>
+	<map:ResourceMap>
+		<map:ResourceLink>
+			<dd:ResourceURI>/TraceStore</dd:ResourceURI>
+			<map:Base>Root</map:Base>
+		</map:ResourceLink>
+		<map:ResourceNode>
+			<map:ResourceLink>
+				<dd:ResourceURI>/Data</dd:ResourceURI>
+			</map:ResourceLink>
+			<map:ResourceType>
+				<rts:TraceStoreResourceType>TraceStoreData</rts:TraceStoreResourceType>
+			</map:ResourceType>
+			<map:Methods>
+				<map:Method>
+					<map:Verb>Get</map:Verb>
+				</map:Method>
+			</map:Methods>
+			<map:XmlElement>
+				<rts:TraceStoreData xsi:nil="true"/>
+			</map:XmlElement>
+		</map:ResourceNode>
+	</map:ResourceMap>
+</man:Manifest>

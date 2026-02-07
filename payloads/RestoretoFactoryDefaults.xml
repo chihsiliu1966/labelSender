@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<prdact:ProductActions xmlns:prdact="http://www.hp.com/schemas/imaging/con/ledm/prdact/2011/03/30">
+<prdact:FactoryDefaultToReset>all</prdact:FactoryDefaultToReset>
+</prdact:ProductActions>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ompdyn:Mech
+        xmlns:ompdyn="http://www.hp.com/schemas/imaging/con/ledm/oemsimediapathdyn/2008/03/21"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/oemsimediapathdyn/2008/
+03/21 ../../schemas/OemsiMediapathDyn.xsd">
+    <ompdyn:MechState>
+        <ompdyn:MechStatus>configuring</ompdyn:MechStatus>
+    </ompdyn:MechState>
+    <ompdyn:MechInput>
+        <ompdyn:SequenceId>4</ompdyn:SequenceId> <!-- flow_oem_generic_4 -->
+        <ompdyn:MechInput0>1</ompdyn:MechInput0> <!-- param1: 1 = Pen Recovery -->
+        <ompdyn:MechInput1>0</ompdyn:MechInput1> <!-- param2: 0 = Service Level -->
+        <ompdyn:MechInput2>0</ompdyn:MechInput2>
+        <ompdyn:MechInput3>0</ompdyn:MechInput3>
+        <ompdyn:MechInput4>0</ompdyn:MechInput4>
+    </ompdyn:MechInput>
+</ompdyn:Mech>

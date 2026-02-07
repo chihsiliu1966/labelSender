@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<man:Manifest
+    xmlns:man="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24"
+    xmlns:map="http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27"
+    xmlns:ut="http://www.hp.com/schemas/imaging/con/ledm/utilities/2013/05/03"
+    xmlns:utcap="http://www.hp.com/schemas/imaging/con/ledm/utilitiescap/2013/05/03"
+    xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24 ../../schemas/Manifest.xsd
+        http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27 ../../schemas/ResourceMap.xsd
+        http://www.hp.com/schemas/imaging/con/ledm/utilities/2013/05/03 ../../schemas/Utilities.xsd
+        http://www.hp.com/schemas/imaging/con/ledm/utilitiescap/2013/05/03 ../../schemas/UtilitiesCap.xsd
+        http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../../schemas/dd/DataDictionaryMasterLEDM.xsd">
+    <dd:Version>
+		<dd:Revision>SVN-IPG-LEDM.643</dd:Revision>
+		<dd:Date>2013-06-10</dd:Date>
+    </dd:Version>
+    <man:InterfaceNamespaces>
+        <man:InterfaceNamespace>http://www.hp.com/schemas/imaging/con/ledm/utilities/2013/05/03</man:InterfaceNamespace>
+        <man:InterfaceNamespace>http://www.hp.com/schemas/imaging/con/ledm/utilitiescap/2013/05/03</man:InterfaceNamespace>
+    </man:InterfaceNamespaces>
+
+    <map:ResourceMap>
+        <map:ResourceLink>
+            <dd:ResourceURI>/Utilities</dd:ResourceURI>
+            <map:Base>Root</map:Base>
+        </map:ResourceLink>
+
+        <!-- Capabilities -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/UtilitiesCap.xml</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <ut:UtilitiesResourceType>UtilitiesCap</ut:UtilitiesResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Get</map:Verb>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <utcap:UtilitiesCap xsi:nil="true"/>
+            </map:XmlElement>
+        </map:ResourceNode>
+
+       <!-- ICCJob -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/ICCJob</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <ut:UtilitiesResourceType>ICCJob</ut:UtilitiesResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Post</map:Verb>
+                </map:Method>
+            </map:Methods>
+        </map:ResourceNode>
+		
+       <!-- ICCStatus -->
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/ICCStatus</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <ut:UtilitiesResourceType>ICCStatus</ut:UtilitiesResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Get</map:Verb>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <ut:InternetConnectionStatus xsi:nil="true"/> 
+            </map:XmlElement>
+        </map:ResourceNode>		
+    </map:ResourceMap>
+</man:Manifest>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ompcapn:OemsiMediapathFunc xmlns:ompcapn="http://dummy.com">
+<ompcapn:CmdCode>8</ompcapn:CmdCode>
+<ompcapn:InputParam type="string">OemRw0</ompcapn:InputParam>
+<ompcapn:InputParam type="string">OemNvm1</ompcapn:InputParam>
+</ompcapn:OemsiMediapathFunc>

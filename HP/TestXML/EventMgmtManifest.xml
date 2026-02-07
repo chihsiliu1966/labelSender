@@ -1,0 +1,121 @@
+<man:Manifest xmlns:man="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24" 
+              xmlns:map="http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27" 
+              xmlns:ev="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16" 
+              xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" 
+              xmlns:dd2="http://www.hp.com/schemas/imaging/con/dictionaries/2008/10/10" 
+              xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+              xsi:schemaLocation="
+    http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24 ../schemas/Manifest.xsd
+    http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27 ../schemas/ResourceMap.xsd
+    http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16 ../schemas/LedmEvents.xsd
+    http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd
+    http://www.hp.com/schemas/imaging/con/dictionaries/2008/10/10  ../schemas/dd2/DataDictionaryMasterLEDM.xsd">
+    <dd:Version>
+        <dd:Revision>SVN-IPG-LEDM.543</dd:Revision>
+        <dd:Date>2012-09-11</dd:Date>
+    </dd:Version>
+    <man:InterfaceNamespaces>
+        <man:InterfaceNamespace>http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16</man:InterfaceNamespace>
+    </man:InterfaceNamespaces>
+    <map:ResourceMap>
+        <map:ResourceLink>
+            <dd:ResourceURI>/EventMgmt</dd:ResourceURI>
+            <map:Base>Root</map:Base>
+        </map:ResourceLink>
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/EventTable</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <ev:EventResourceType>EventTable</ev:EventResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Get</map:Verb>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <ev:EventTable xsi:nil="true"/>
+            </map:XmlElement>
+            <map:ResourceMap>
+                <map:ResourceNode>
+                    <map:ResourceLink>
+                        <dd:ResourceURI>/{event-category}</dd:ResourceURI>
+                    </map:ResourceLink>
+                    <map:ResourceType>
+                        <ev:EventResourceType>EventTable</ev:EventResourceType>
+                    </map:ResourceType>
+                    <map:Methods>
+                        <map:Method>
+                            <map:Verb>Get</map:Verb>
+                        </map:Method>
+                    </map:Methods>
+                    <map:XmlElement>
+                        <ev:Event xsi:nil="true"/>
+                    </map:XmlElement>
+                </map:ResourceNode>
+            </map:ResourceMap>
+        </map:ResourceNode>
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/EventCapabilities</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <ev:EventResourceType>EventCapabilities</ev:EventResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Get</map:Verb>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <ev:EventCapabilities xsi:nil="true"/>
+            </map:XmlElement>
+        </map:ResourceNode>
+        <map:ResourceNode>
+            <map:ResourceLink>
+                <dd:ResourceURI>/SubscriptionList</dd:ResourceURI>
+            </map:ResourceLink>
+            <map:ResourceType>
+                <ev:EventResourceType>EventSubscriptionList</ev:EventResourceType>
+            </map:ResourceType>
+            <map:Methods>
+                <map:Method>
+                    <map:Verb>Get</map:Verb>
+                </map:Method>
+                <map:Method>
+                    <map:Verb>Post</map:Verb>
+                </map:Method>
+            </map:Methods>
+            <map:XmlElement>
+                <ev:SubscriptionList xsi:nil="true"/>
+            </map:XmlElement>
+            <map:ResourceMap>
+                <map:ResourceNode>
+                    <map:ResourceLink>
+                        <dd:ResourceURI>/{subscription-id}</dd:ResourceURI>
+                        <map:Base>Child</map:Base>
+                    </map:ResourceLink>
+                    <map:ResourceType>
+                        <ev:EventResourceType>EventSubscriptionList</ev:EventResourceType>
+                    </map:ResourceType>
+                    <map:Methods>
+                        <map:Method>
+                            <map:Verb>Get</map:Verb>
+                        </map:Method>
+                        <map:Method>
+                            <map:Verb>Put</map:Verb>
+                        </map:Method>
+                        <map:Method>
+                            <map:Verb>Delete</map:Verb>
+                        </map:Method>
+                    </map:Methods>
+                    <map:XmlElement>
+                        <ev:SubscriptionList xsi:nil="true"/>
+                    </map:XmlElement>
+                </map:ResourceNode>
+            </map:ResourceMap>
+        </map:ResourceNode>
+    </map:ResourceMap>
+</man:Manifest>

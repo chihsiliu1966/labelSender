@@ -1,0 +1,1038 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PrtControl\n"
+"POT-Creation-Date: 2025-06-11 13:59:09+0800\n"
+"PO-Revision-Date: 2021-12-25 23:03+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Language zh-TW\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+
+#: ..\folderSelect.cs:270 ..\ShapeControl\toolBox.Designer.cs:399
+msgid "Select"
+msgstr ""
+
+#: ..\PrtSendControl.cs:282
+msgid "binary Drops Total Volume(ml) M"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:772
+msgid "Groups 2 or more objects"
+msgstr ""
+
+#: ..\PrtHotFolder.Designer.cs:57 ..\PrtHotFolder.Designer.cs:116
+#: ..\PrtHotFolder.Designer.cs:126 ..\PrtHotFolder.Designer.cs:135
+#: ..\PrtHotFolderSwatch.Designer.cs:57 ..\PrtHotFolderSwatch.Designer.cs:116
+#: ..\PrtHotFolderSwatch.Designer.cs:126 ..\PrtHotFolderSwatch.Designer.cs:135
+msgid "..."
+msgstr ""
+
+#: ..\PrtSendControl.cs:258 ..\PrtSendControl.Designer.cs:387
+msgid "Width"
+msgstr ""
+
+#: ..\PrtSendControl.cs:260
+msgid "Expect Width"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:140
+msgid "位置"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:210
+#: ..\PrtFileViewControl.Designer.cs:224
+msgid "Details"
+msgstr ""
+
+#: ..\PrtTransfrom.Designer.cs:149
+msgid "Rotation"
+msgstr ""
+
+#: ..\FormRotTranslate.Designer.cs:53
+msgid "FormRotTranslate"
+msgstr ""
+
+#: ..\PrtSendControl.cs:380
+msgid "Multi Drops Total Volume(ml) S8"
+msgstr ""
+
+#: ..\PrtSendControl.cs:46
+msgid "PrtView:"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:177
+msgid "width"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:252
+msgid "ON"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:144
+msgid "2. CheckBox:"
+msgstr ""
+
+#: ..\ShapeControl\Help.Designer.cs:56
+msgid "By Andrea Contoli."
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:335
+msgid "1.2"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:706
+msgid "Save Selected Objs"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:100
+msgid "Changed"
+msgstr ""
+
+#: ..\PrtSendControl.cs:247
+msgid "Print Area Height"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:225
+#: ..\ShapeControl\toolBox.Designer.cs:510
+msgid "5"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:293
+msgid "IN"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:195
+msgid "傳送程式"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:213
+msgid "Allign Cen."
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:363
+#: ..\PrtFileViewControl.Designer.cs:373
+#: ..\ShapeControl\toolBox.Designer.cs:902
+msgid "Delete"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:204
+#: ..\ShapeControl\toolBox.Designer.cs:356
+msgid "2"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:685
+msgid "Load"
+msgstr ""
+
+#: ..\PrtSendControl.cs:256
+msgid "BPP"
+msgstr ""
+
+#: ..\folderSelect.cs:260 ..\ShapeControl\richForm2.Designer.cs:261
+msgid "Cancel"
+msgstr ""
+
+#: ..\PrtSendControl.cs:251
+msgid "Color Plane"
+msgstr ""
+
+#: ..\PrtTransfrom.Designer.cs:123
+msgid "Y Translate"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.cs:272 ..\PrtFileViewAdvControl.Designer.cs:324
+#: ..\PrtFileViewControl.Designer.cs:337
+msgid "Ready"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:779
+msgid "deGroup"
+msgstr ""
+
+#: ..\ShapeControl\Help.Designer.cs:45
+msgid "http://acontoli.googlepages.com/csharp"
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:134
+msgid "150"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:276
+#: ..\PrtFileViewControl.Designer.cs:290
+msgid "96 x 96"
+msgstr ""
+
+#: ..\PrtSendControl.cs:369
+msgid "Multi Drops Total Volume(ml) S5"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:377
+#: ..\ShapeControl\toolBox.Designer.cs:387
+msgid "?"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:224
+msgid "Thickness"
+msgstr ""
+
+#: ..\HotFolderView.Designer.cs:101
+msgid "Remove"
+msgstr ""
+
+#: ..\PrtHotFolder.cs:236 ..\PrtHotFolderSwatch.cs:260
+msgid "Listening..."
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:100
+#: ..\ShapeControl\toolBox.Designer.cs:286
+msgid "Zoom"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:225
+#: ..\PrtFileViewControl.Designer.cs:239
+msgid "Choose Columns..."
+msgstr ""
+
+#: ..\PrtSendControl.cs:269
+msgid "binary Drops Total Volume(ml)"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:731
+#: ..\ShapeControl\toolBox.Designer.cs:732
+msgid "Undo"
+msgstr ""
+
+#: ..\PrtTransfrom.Designer.cs:132
+msgid "X Translate"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:174
+msgid "C"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:200
+#: ..\PrtFileViewControl.Designer.cs:214
+msgid "Pane"
+msgstr ""
+
+#: ..\ChooseColumns.Designer.cs:75
+msgid "Choose Columns"
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:106
+msgid "25"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:395
+msgid "Save Plane Image"
+msgstr ""
+
+#: ..\PrtSendControl.cs:321
+msgid "binary Drops Total Volume(ml) Plane:"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:415
+msgid "Rect"
+msgstr ""
+
+#: ..\PrintJobControl.cs:188
+msgid "X: "
+msgstr ""
+
+#: ..\PrtSendControl.cs:539
+msgid "M"
+msgstr ""
+
+#: ..\HotFolderView.Designer.cs:68
+msgid "Stop"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:224
+msgid "toolStripButton3"
+msgstr ""
+
+#: ..\PrtFileViewControl.Designer.cs:126
+#: ..\ShapeControl\richForm2.Designer.cs:212
+msgid "toolStripButton2"
+msgstr ""
+
+#: ..\PrtFileViewControl.Designer.cs:116
+#: ..\ShapeControl\richForm2.Designer.cs:184
+#: ..\ShapeControl\richForm2.Designer.cs:199
+msgid "toolStripButton1"
+msgstr ""
+
+#: ..\PrtSendControl.cs:267
+msgid "binary Drops"
+msgstr ""
+
+#: ..\ShapeControl\PenPropEditForm.Designer.cs:63
+msgid "Pen Properties"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:426
+msgid "Line"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:815
+msgid "Exctracts selected points from polygons"
+msgstr ""
+
+#: ..\PrtSendControl.cs:631
+msgid "Open Script"
+msgstr ""
+
+#: ..\HotFolderView.cs:107
+msgid " In process"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:140
+#: ..\ShapeControl\toolBox.Designer.cs:152
+#: ..\ShapeControl\toolBox.Designer.cs:650
+msgid "Pen"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:307
+#: ..\PrtFileViewControl.Designer.cs:321
+msgid "Clear Thumbnail Cache"
+msgstr ""
+
+#: ..\HotFolderView.Designer.cs:87
+msgid "List View"
+msgstr ""
+
+#: ..\HotFolderView.Designer.cs:75
+msgid "Pause"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:276
+msgid "Editor (RTF)"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:524
+msgid "10"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:290
+msgid "總墨量"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:125
+#: ..\PrtFileViewControl.Designer.cs:107
+msgid "toolStrip1"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:169
+msgid "Text Filter"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:814
+msgid "Ext.Points"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:630
+msgid "Arc"
+msgstr ""
+
+#: ..\PrtSendControl.cs:264
+msgid "Multi Drop Size(pl)"
+msgstr ""
+
+#: ..\folderSelect.cs:295
+msgid "Node0"
+msgstr ""
+
+#: ..\PrtFileControl.cs:42
+msgid "Clear Prt File"
+msgstr ""
+
+#: ..\PrtSendControl.cs:263
+msgid "binary Drop Size(pl)"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:832
+msgid "X"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:131
+msgid "1. Provider:"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:414
+msgid "列印"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:765
+msgid "Obj"
+msgstr ""
+
+#: ..\ChooseColumns.Designer.cs:43 ..\ShapeControl\Anteprima.Designer.cs:74
+msgid "Close"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:60
+msgid "Settings"
+msgstr ""
+
+#: ..\PrtTransfrom.Designer.cs:157
+msgid "Apply"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:109
+msgid "Font"
+msgstr ""
+
+#: ..\PrintJobControl.Designer.cs:158
+msgid "toolStripStatusLabelX"
+msgstr ""
+
+#: ..\PrtSendControl.cs:361
+msgid "Multi Drops Total Volume(ml) S3"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:323 ..\ShapeControl\toolBox.Designer.cs:913
+msgid "Copy"
+msgstr ""
+
+#: ..\PrintJob.cs:81
+msgid "Print Job Type Not Exist!"
+msgstr ""
+
+#: ..\PrtSendControl.cs:384
+msgid "ImInkage Information"
+msgstr ""
+
+#: ..\PrtFileControl.cs:20
+msgid "Plane "
+msgstr "色平面"
+
+#: ..\ShapeControl\toolBox.Designer.cs:807
+msgid "Deletes selected points from polygons"
+msgstr ""
+
+#: ..\PrtSendControl.cs:317
+msgid "binary Drops Total Volume(ml) S8"
+msgstr ""
+
+#: ..\PrtSendControl.cs:253
+msgid "Spot Colors"
+msgstr ""
+
+#: ..\PrtSendControl.cs:294
+msgid "binary Drops Total Volume(ml) S2"
+msgstr ""
+
+#: ..\PrtSendControl.cs:298
+msgid "binary Drops Total Volume(ml) S3"
+msgstr ""
+
+#: ..\PrtSendControl.cs:290
+msgid "binary Drops Total Volume(ml) S1"
+msgstr ""
+
+#: ..\PrtSendControl.cs:310
+msgid "binary Drops Total Volume(ml) S6"
+msgstr ""
+
+#: ..\PrtSendControl.cs:286
+msgid "binary Drops Total Volume(ml) Y"
+msgstr ""
+
+#: ..\folderSelect.cs:324
+msgid "Folder Select Example"
+msgstr ""
+
+#: ..\PrtSendControl.cs:314
+msgid "binary Drops Total Volume(ml) S7"
+msgstr ""
+
+#: ..\PrtSendControl.cs:302
+msgid "binary Drops Total Volume(ml) S4"
+msgstr ""
+
+#: ..\PrtSendControl.cs:306
+msgid "binary Drops Total Volume(ml) S5"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:263
+#: ..\PrtFileViewControl.Designer.cs:277
+msgid "Thumbnail Size"
+msgstr ""
+
+#: ..\PrintJob.cs:78
+msgid "Print Job File Has No Type Description!"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:806
+msgid "Del.Points"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:300
+msgid "OUT"
+msgstr ""
+
+#: ..\PrtFileControl.cs:46
+msgid "Prt File Not Exist:{0}"
+msgstr ""
+
+#: ..\PrintJob.cs:62
+msgid "Print Job File Not Exist"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:314
+msgid "0.6"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:459
+#: ..\ShapeControl\toolBox.Designer.cs:460
+msgid "Image"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:161
+msgid "color"
+msgstr ""
+
+#: ..\folderSelect.cs:230
+msgid "Full Path"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:661
+#: ..\ShapeControl\toolBox.Designer.cs:856
+msgid "Graph"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:531
+msgid "12"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:180
+#: ..\PrtFileViewControl.Designer.cs:194
+msgid "Thumbnails"
+msgstr ""
+
+#: ..\PrtSendControl.cs:257 ..\PrtSendControl.Designer.cs:378
+msgid "Height"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:111
+msgid "Renamed"
+msgstr ""
+
+#: ..\PrtFileViewControl.Designer.cs:136
+msgid "Select Folder"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:692
+msgid "Save"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:211
+#: ..\ShapeControl\toolBox.Designer.cs:363
+#: ..\ShapeControl\toolBox.Designer.cs:503
+msgid "3"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:437
+msgid "Circ"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:880
+msgid "2Front"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:185
+#: ..\ShapeControl\toolBox.Designer.cs:262
+msgid "Color"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:490
+msgid "Grid"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:869
+msgid "DelNode"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:330
+msgid "toolStripStatusLabel1"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:185
+msgid "button2"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:150
+msgid "G"
+msgstr ""
+
+#: ..\PrtSendControl.cs:384
+msgid "Multi Drops Total Volume(ml) Plane:"
+msgstr ""
+
+#: ..\PrtFolderOption.cs:27
+msgid "Loading..."
+msgstr ""
+
+#: ..\PrtSendControl.cs:246
+msgid "Print Area Width"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:651
+msgid "Draw a free hand curved shape"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:290
+#: ..\PrtFileViewControl.Designer.cs:304
+msgid "150 x150"
+msgstr ""
+
+#: ..\PrtSendControl.cs:250
+msgid "FilenameInHeader"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:448
+msgid "RRect"
+msgstr ""
+
+#: ..\PrtSendControl.cs:353
+msgid "Multi Drops Total Volume(ml) S1"
+msgstr ""
+
+#: ..\PrintJobControl.cs:192
+msgid "Y: "
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:127
+msgid "100"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:798
+msgid "Merge"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.cs:274
+msgid "{0} images"
+msgstr ""
+
+#: ..\PrtSendControl.cs:373
+msgid "Multi Drops Total Volume(ml) S6"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:269
+#: ..\PrtFileViewControl.Designer.cs:283
+msgid "48 x 48"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:603
+msgid "Text"
+msgstr ""
+
+#: ..\HotFolderView.cs:74
+msgid "Cancell Sending Job"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:283
+#: ..\PrtFileViewControl.Designer.cs:297
+msgid "120 x120"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:799
+msgid "Merge 2 or more selected polygons"
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:113
+msgid "50"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:240
+msgid "儲存設定"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:545
+msgid "20"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:307
+msgid "0.4"
+msgstr ""
+
+#: ..\ShapeControl\PenPropEditForm.Designer.cs:80
+#: ..\ShapeControl\PropEditForm.Designer.cs:101
+msgid "PropEditForm"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:200
+msgid "Load Ex File List"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:846
+msgid "XY"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:133
+msgid "created"
+msgstr ""
+
+#: ..\PrtSendControl.cs:252
+msgid "Process Colors"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:183
+msgid "0,5"
+msgstr ""
+
+#: ..\PrtSendControl.cs:341
+msgid "Multi Drops Total Volume(ml) C"
+msgstr ""
+
+#: ..\ShapeControl\PenPropEditForm.Designer.cs:45
+#: ..\ShapeControl\PropEditForm.Designer.cs:54
+msgid "ok"
+msgstr ""
+
+#: ..\ShapeControl\Help.Designer.cs:76
+msgid "Help"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:743
+#: ..\ShapeControl\toolBox.Designer.cs:744
+msgid "Redo"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:839
+msgid "Y"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:190
+#: ..\PrtFileViewControl.Designer.cs:204
+msgid "Gallery"
+msgstr ""
+
+#: ..\folderSelect.cs:291
+msgid "Node2"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:297
+#: ..\PrtFileViewControl.Designer.cs:311
+msgid "200 x 200"
+msgstr ""
+
+#: ..\HotFolderView.Designer.cs:94
+msgid "Thumb View"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:249
+msgid "OK"
+msgstr ""
+
+#: ..\PrintJobControl.Designer.cs:170
+msgid "toolStripStatusLabelXShap"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:314
+msgid "長度(M)"
+msgstr ""
+
+#: ..\PrtSendControl.cs:349
+msgid "Multi Drops Total Volume(ml) Y"
+msgstr ""
+
+#: ..\PrtHotFolder.Designer.cs:69 ..\PrtHotFolderSwatch.Designer.cs:69
+msgid "Print Folder"
+msgstr ""
+
+#: ..\PrintJobControl.Designer.cs:164
+msgid "toolStripStatusLabelY"
+msgstr ""
+
+#: ..\PrtSendControl.cs:263 ..\PrtSendControl.cs:264 ..\PrtSendControl.cs:267
+#: ..\PrtSendControl.cs:269 ..\PrtSendControl.cs:275 ..\PrtSendControl.cs:278
+#: ..\PrtSendControl.cs:282 ..\PrtSendControl.cs:286 ..\PrtSendControl.cs:290
+#: ..\PrtSendControl.cs:294 ..\PrtSendControl.cs:298 ..\PrtSendControl.cs:302
+#: ..\PrtSendControl.cs:306 ..\PrtSendControl.cs:310 ..\PrtSendControl.cs:314
+#: ..\PrtSendControl.cs:317 ..\PrtSendControl.cs:321 ..\PrtSendControl.cs:330
+#: ..\PrtSendControl.cs:332 ..\PrtSendControl.cs:338 ..\PrtSendControl.cs:341
+#: ..\PrtSendControl.cs:345 ..\PrtSendControl.cs:349 ..\PrtSendControl.cs:353
+#: ..\PrtSendControl.cs:357 ..\PrtSendControl.cs:361 ..\PrtSendControl.cs:365
+#: ..\PrtSendControl.cs:369 ..\PrtSendControl.cs:373 ..\PrtSendControl.cs:377
+#: ..\PrtSendControl.cs:380
+msgid "Ink Information"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:826
+msgid "Mirror"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:496
+msgid "OFF"
+msgstr ""
+
+#: ..\PrtSendControl.cs:338
+msgid "Multi Drops Total Volume(ml) K"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:771
+msgid "Group"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.cs:250
+msgid "Cached image: {0}"
+msgstr ""
+
+#: ..\PrtSendControl.cs:246 ..\PrtSendControl.cs:247
+msgid "Machine Information"
+msgstr ""
+
+#: ..\PrtSendControl.cs:255
+msgid "Width DPI"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:369
+#: ..\PrtFileViewControl.Designer.cs:379
+#: ..\ShapeControl\Anteprima.Designer.cs:83
+#: ..\ShapeControl\toolBox.Designer.cs:720
+msgid "Print"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:349
+msgid "1.6"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:891
+msgid "2Back"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:250
+msgid "修正尾白"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:210
+msgid "Clear List"
+msgstr ""
+
+#: ..\PrtSendControl.cs:365
+msgid "Multi Drops Total Volume(ml) S4"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:137
+msgid "Size"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:662
+msgid "Draw a Graph "
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:205
+msgid "傳送指令檔"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:89
+msgid "*"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:491
+msgid "Form2"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:780
+msgid "Dismantles a group obj"
+msgstr ""
+
+#: ..\PrtSendControl.cs:345
+msgid "Multi Drops Total Volume(ml) M"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.cs:276
+msgid "{0} images ({1} selected)"
+msgstr ""
+
+#: ..\PrtFileViewAdvControl.Designer.cs:237
+#: ..\PrtFileViewControl.Designer.cs:251
+msgid "Renderer:"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:218
+#: ..\ShapeControl\toolBox.Designer.cs:370
+msgid "4"
+msgstr ""
+
+#: ..\PrtSendControl.cs:259
+msgid "Expect Height"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:190
+#: ..\ShapeControl\toolBox.Designer.cs:328
+msgid "1"
+msgstr ""
+
+#: ..\PrtSendControl.cs:275
+msgid "binary Drops Total Volume(ml) K"
+msgstr ""
+
+#: ..\PrtHotFolder.Designer.cs:150 ..\PrtHotFolderSwatch.Designer.cs:150
+msgid "Folder Listener Utility"
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:120
+msgid "75"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:679
+msgid "File"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:245
+msgid "Fill"
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:148
+msgid "500"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:517
+msgid "8"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:122
+msgid "Deleted"
+msgstr ""
+
+#: ..\PrtSendControl.cs:278
+msgid "binary Drops Total Volume(ml) C"
+msgstr ""
+
+#: ..\ShapeControl\Anteprima.Designer.cs:141
+msgid "200"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:538
+msgid "15"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:165
+msgid "資料"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:470
+msgid "開啟列印檔"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:144
+msgid "Include Subdirectories"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:611
+msgid "SimpleText"
+msgstr ""
+
+#: ..\PrintJob.cs:46
+msgid "Print Job Type Exist!"
+msgstr ""
+
+#: ..\PrtFileControl.cs:19 ..\ShapeControl\Anteprima.Designer.cs:159
+#: ..\ShapeControl\toolBox.Designer.cs:713
+msgid "Preview"
+msgstr "預覽"
+
+#: ..\PrtSendControl.Designer.cs:261
+msgid "修正"
+msgstr ""
+
+#: ..\FileFolderList.cs:350
+msgid "File folder"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:342
+msgid "1.4"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:620
+msgid "RTF"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:162
+msgid "S"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:862
+msgid "AddArc"
+msgstr ""
+
+#: ..\HotFolderView.cs:69
+msgid "Finish Sending Job:"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:321
+msgid "0.8"
+msgstr ""
+
+#: ..\PrtSendControl.cs:357
+msgid "Multi Drops Total Volume(ml) S2"
+msgstr ""
+
+#: ..\PrtSendControl.cs:254
+msgid "Height DPI"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:699
+msgid "Load Objects"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:197
+msgid "1,5"
+msgstr ""
+
+#: ..\PrtSendControl.cs:377
+msgid "Multi Drops Total Volume(ml) S7"
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:461
+msgid "PropertyGridToolBar"
+msgstr ""
+
+#: ..\folderSelect.cs:293
+msgid "Node1"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:153
+msgid "File Type"
+msgstr ""
+
+#: ..\HotFolderView.cs:112
+msgid "No Job In process"
+msgstr ""
+
+#: ..\PrtFolderOption.Designer.cs:231
+msgid "PrtFolderOption"
+msgstr ""
+
+#: ..\ShapeControl\PropEditForm.Designer.cs:64
+msgid "AddColorToBrush"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:225
+msgid "Allign Dx."
+msgstr ""
+
+#: ..\PrtSendControl.Designer.cs:480
+msgid "傳送UserScript"
+msgstr ""
+
+#: ..\ShapeControl\toolBox.Designer.cs:640
+#: ..\ShapeControl\toolBox.Designer.cs:792
+msgid "Poly"
+msgstr ""
+
+#: ..\PrtSendControl.cs:250 ..\PrtSendControl.cs:251 ..\PrtSendControl.cs:252
+#: ..\PrtSendControl.cs:253 ..\PrtSendControl.cs:254 ..\PrtSendControl.cs:255
+#: ..\PrtSendControl.cs:256 ..\PrtSendControl.cs:257 ..\PrtSendControl.cs:258
+#: ..\PrtSendControl.cs:259 ..\PrtSendControl.cs:260
+msgid "Image Information"
+msgstr ""
+
+#: ..\ShapeControl\richForm2.Designer.cs:200
+msgid "Allign Sx."
+msgstr ""

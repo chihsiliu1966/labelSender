@@ -1,0 +1,87 @@
+[LabelJob]
+;Job Type
+JobType=LabelJob
+;Label Print Layout file
+FileName=
+;Start Record to Print
+StartPage=2
+;How Many Pages to Print
+Pages=1000
+;Page Height
+PageHeight=200
+;Page Width
+PageWidth=200
+;X Resolution
+XResolution=400
+;Y Resolution
+YResolution=400
+;Y BPP
+BPP=2
+;Is Data File With Header
+DataFileWithHeader=False
+;UpdateS creen When Output
+UpdateScreenWhenOut=True
+;Label Data Source Type
+DataSourceType=ByData
+;Labe Data Source
+DataFile=
+;Shape Offset
+Offset=0
+;CheckFromFile
+CheckFromFile=False
+;CheckPrintToFile
+CheckPrintToFile=False
+;BMPFileDir
+BMPFileDir=
+;Use Auto Bacth
+UseAutoBacth=True
+;Batch Pages
+BatchPages=1000
+;Is Locked Job
+IsLock=False
+;Back Ground File
+BackGroundFile=
+;Background Offset X
+BackgroundOffsetX=0
+;Background Offset Y
+BackgroundOffsetY=0
+;Machine Configuration Type
+Machine Type=Scanning
+;Width Print Offset From Org
+MachineWidth=100
+;Height Print Offset From Org
+MachineHeight=100
+;Machine Origin Type
+MachineOriginType=LeftTop
+;Display Origin Type
+DisplayOriginType=LeftTop
+;drop size by picoleter
+Base Drop Size(pl)=30
+;Drop Volumn
+MultiDropSize_Length=4
+;Drop Volumn
+MultiDropSize0=0
+;Drop Volumn
+MultiDropSize1=10
+;Drop Volumn
+MultiDropSize2=20
+;Drop Volumn
+MultiDropSize3=30
+;Job Description
+JobDescription=Label printer Job
+;Width Print Offset From Org
+PrintOffsetWidth=0
+;Height Print Offset From Org
+PrintOffsetHeight=0
+;Material Width
+MaterialWidth=100
+;Material Height
+MaterialHeight=100
+;Material Print Offset From Org
+MaterialOffsetWidth=0
+;Material Print Offset From Org
+MaterialOffsetHeight=0
+;Material Thickness
+MaterialThickness=0
+;Print Head Stand to Surface
+PrintStand=0

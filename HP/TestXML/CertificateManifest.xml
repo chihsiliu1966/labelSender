@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<man:Manifest xmlns:man="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24" xmlns:map="http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27" xmlns:cert="http://www.hp.com/schemas/imaging/con/certificates/2011/01/19" xmlns:certcap="http://www.hp.com/schemas/imaging/con/certificatesCapabilities/2011/01/19" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24 ../../schemas/Manifest.xsd
+    http://www.hp.com/schemas/imaging/con/ledm/resourcemap/2009/01/27 ../../schemas/ResourceMap.xsd
+    http://www.hp.com/schemas/imaging/con/certificates/2011/01/19 ../../schemas/Certificate.xsd
+    http://www.hp.com/schemas/imaging/con/certificatesCapabilities/2011/01/19 ../../schemas/CertificateCap.xsd
+    http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../../schemas/dd/DataDictionaryMasterLEDM.xsd">
+	<dd:Version>
+		<dd:Revision>SVN-IPG-LEDM.439</dd:Revision>
+		<dd:Date>2012-04-03</dd:Date>
+	</dd:Version>
+	<man:InterfaceNamespaces>
+		<man:InterfaceNamespace>
+            http://www.hp.com/schemas/imaging/con/certificates/2011/01/19
+        </man:InterfaceNamespace>
+		<man:InterfaceNamespace>
+            http://www.hp.com/schemas/imaging/con/certificatesCapabilities/2011/01/19
+        </man:InterfaceNamespace>
+	</man:InterfaceNamespaces>
+	<map:ResourceMap>
+		<map:ResourceLink>
+			<dd:ResourceURI>/Security</dd:ResourceURI>
+			<map:Base>Root</map:Base>
+		</map:ResourceLink>
+		<map:ResourceNode>
+			<!--{root}/CertificateCap.xml -->
+			<map:ResourceLink>
+				<dd:ResourceURI>/CertificateCap.xml</dd:ResourceURI>
+			</map:ResourceLink>
+			<map:ResourceType>
+				<cert:CertificateResourceType>CertificateCap</cert:CertificateResourceType>
+			</map:ResourceType>
+			<map:Methods>
+				<map:Method>
+					<map:Verb>Get</map:Verb>
+				</map:Method>
+			</map:Methods>
+			<map:XmlElement>
+				<certcap:CertificateCap xsi:nil="true"/>
+			</map:XmlElement>
+		</map:ResourceNode>
+		<map:ResourceNode>
+			<!--{root}/DeviceCertificates -->
+			<map:ResourceLink>
+				<dd:ResourceURI>/DeviceCertificates</dd:ResourceURI>
+			</map:ResourceLink>
+			<map:ResourceMap>
+				<map:ResourceNode>
+					<!--{root}/SelfSigned -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/SelfSigned</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:ResourceType>
+						<cert:CertificateResourceType>DeviceCertificateSelfSigned</cert:CertificateResourceType>
+					</map:ResourceType>
+					<map:Methods>
+						<map:Method>
+							<map:Verb>Post</map:Verb>
+						</map:Method>
+					</map:Methods>
+					<map:XmlElement>
+						<cert:SelfSignedCert xsi:nil="true"/>
+					</map:XmlElement>
+				</map:ResourceNode>
+				<map:ResourceNode>
+					<!--{root}/CASigned -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/CASigned</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:ResourceType>
+						<cert:CertificateResourceType>DeviceCertificateCASigned</cert:CertificateResourceType>
+					</map:ResourceType>
+					<map:Methods>
+						<map:Method>
+							<map:Verb>Post</map:Verb>
+						</map:Method>
+					</map:Methods>
+					<map:XmlElement>
+						<cert:CertificateRequest xsi:nil="true"/>
+					</map:XmlElement>
+					<map:ResourceMap>
+						<map:ResourceNode>
+							<map:ResourceLink>
+								<dd:ResourceURI>/{Id}</dd:ResourceURI>
+							</map:ResourceLink>
+							<map:ResourceType>
+								<cert:CertificateResourceType>DeviceCertificateCASignedRequestData</cert:CertificateResourceType>
+							</map:ResourceType>
+							<map:Methods>
+								<map:Method>
+									<map:Verb>Get</map:Verb>
+								</map:Method>
+							</map:Methods>
+							<map:ResourceMap>
+								<map:ResourceNode>
+									<map:ResourceLink>
+										<dd:ResourceURI>/Status</dd:ResourceURI>
+									</map:ResourceLink>
+									<map:ResourceType>
+										<cert:CertificateResourceType>DeviceCertificateCASignedStatus</cert:CertificateResourceType>
+									</map:ResourceType>
+									<map:Methods>
+										<map:Method>
+											<map:Verb>Get</map:Verb>
+										</map:Method>
+									</map:Methods>
+									<map:XmlElement>
+										<cert:CertificateStatus xsi:nil="true"/>
+									</map:XmlElement>
+								</map:ResourceNode>
+								<map:ResourceNode>
+									<map:ResourceLink>
+										<dd:ResourceURI>/Data</dd:ResourceURI>
+									</map:ResourceLink>
+									<map:ResourceType>
+										<cert:CertificateResourceType>DeviceCertificateCASignedData</cert:CertificateResourceType>
+									</map:ResourceType>
+									<map:Methods>
+										<map:Method>
+											<map:Verb>Put</map:Verb>
+										</map:Method>
+									</map:Methods>
+									<map:XmlElement>
+										<cert:CertificateData xsi:nil="true"/>
+									</map:XmlElement>
+									<map:ResourceMap>
+										<map:ResourceNode>
+											<map:ResourceLink>
+												<dd:ResourceURI>/Upload</dd:ResourceURI>
+											</map:ResourceLink>
+											<map:ResourceType>
+												<cert:CertificateResourceType>DeviceCertificateCASignedDataUpload</cert:CertificateResourceType>
+											</map:ResourceType>
+											<map:Methods>
+												<map:Method>
+													<map:Verb>Post</map:Verb>
+												</map:Method>
+											</map:Methods>
+										</map:ResourceNode>
+									</map:ResourceMap>
+								</map:ResourceNode>
+							</map:ResourceMap>
+						</map:ResourceNode>
+					</map:ResourceMap>
+				</map:ResourceNode>
+				<map:ResourceNode>
+					<!--{root}/NewCertWithPassword -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/NewCertWithPassword</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:ResourceType>
+						<cert:CertificateResourceType>DeviceCertificateWithPassword</cert:CertificateResourceType>
+					</map:ResourceType>
+					<map:Methods>
+						<map:Method>
+							<map:Verb>Put</map:Verb>
+						</map:Method>
+					</map:Methods>
+					<map:XmlElement>
+						<cert:PrivateKeyCert xsi:nil="true"/>
+					</map:XmlElement>
+					<map:ResourceMap>
+						<map:ResourceNode>
+							<map:ResourceLink>
+								<dd:ResourceURI>/Upload</dd:ResourceURI>
+							</map:ResourceLink>
+							<map:ResourceType>
+								<cert:CertificateResourceType>DeviceCertificateWithPasswordUpload</cert:CertificateResourceType>
+							</map:ResourceType>
+							<map:Methods>
+								<map:Method>
+									<map:Verb>Post</map:Verb>
+								</map:Method>
+							</map:Methods>
+						</map:ResourceNode>
+					</map:ResourceMap>
+				</map:ResourceNode>
+				<map:ResourceNode>
+					<!--{root}/DeviceCertificates/{id} -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/{id}</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:ResourceMap>
+						<map:ResourceNode>
+							<!--{root}/DeviceCertificates/{id}/Info -->
+							<map:ResourceLink>
+								<dd:ResourceURI>/Info</dd:ResourceURI>
+							</map:ResourceLink>
+							<map:ResourceType>
+								<cert:CertificateResourceType>DeviceCertificateInfo</cert:CertificateResourceType>
+							</map:ResourceType>
+							<map:Methods>
+								<map:Method>
+									<map:Verb>Get</map:Verb>
+								</map:Method>
+							</map:Methods>
+							<map:XmlElement>
+								<cert:CertificateInfo xsi:nil="true"/>
+							</map:XmlElement>
+						</map:ResourceNode>
+					</map:ResourceMap>
+				</map:ResourceNode>
+			</map:ResourceMap>
+		</map:ResourceNode>
+		<map:ResourceNode>
+			<!--{root}/CACertificate -->
+			<map:ResourceLink>
+				<dd:ResourceURI>/CACertificate</dd:ResourceURI>
+			</map:ResourceLink>
+			<map:ResourceType>
+				<cert:CertificateResourceType>CAEmailSecureCertificate</cert:CertificateResourceType>
+			</map:ResourceType>
+			<map:Methods>
+				<map:Method>
+					<map:Verb>Get</map:Verb>
+				</map:Method>
+				<map:Method>
+					<map:Verb>Post</map:Verb>
+				</map:Method>
+			</map:Methods>
+			<map:ResourceMap>
+				<map:ResourceNode>
+					<!--{root}/CACertificate/Upload -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/Upload</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:ResourceType>
+						<cert:CertificateResourceType>CACertificateUpload</cert:CertificateResourceType>
+					</map:ResourceType>
+					<map:Methods>
+						<map:Method>
+							<map:Verb>Post</map:Verb>
+						</map:Method>
+					</map:Methods>
+				</map:ResourceNode>
+				<map:ResourceNode>
+					<!--{root}/CACertificate/Info -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/Info</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:Methods>
+						<map:Method>
+							<map:Verb>Get</map:Verb>
+						</map:Method>
+					</map:Methods>
+					<map:XmlElement>
+						<map:ElementName>CACertificateInfoList</map:ElementName>
+					</map:XmlElement>
+				</map:ResourceNode>
+				<map:ResourceNode>
+					<!--{root}/CACertificate/{id} -->
+					<map:ResourceLink>
+						<dd:ResourceURI>/{id}</dd:ResourceURI>
+					</map:ResourceLink>
+					<map:ResourceType>
+						<cert:CertificateResourceType>CACertificateData</cert:CertificateResourceType>
+					</map:ResourceType>
+					<map:Methods>
+						<map:Method>
+							<map:Verb>Delete</map:Verb>
+						</map:Method>
+						<map:Method>
+							<map:Verb>Get</map:Verb>
+						</map:Method>
+					</map:Methods>
+					<map:XmlElement>
+						<cert:CertificateData xsi:nil="true"/>
+					</map:XmlElement>
+					<map:ResourceMap>
+						<map:ResourceNode>
+							<!--{root}/CACertificate/{id}/Info -->
+							<map:ResourceLink>
+								<dd:ResourceURI>/Info</dd:ResourceURI>
+							</map:ResourceLink>
+							<map:ResourceType>
+								<cert:CertificateResourceType>CACertificateInfo</cert:CertificateResourceType>
+							</map:ResourceType>
+							<map:Methods>
+								<map:Method>
+									<map:Verb>Get</map:Verb>
+								</map:Method>
+							</map:Methods>
+							<map:XmlElement>
+								<cert:CertificateInfo xsi:nil="true"/>
+							</map:XmlElement>
+						</map:ResourceNode>
+					</map:ResourceMap>
+				</map:ResourceNode>
+			</map:ResourceMap>
+		</map:ResourceNode>
+	</map:ResourceMap>
+</man:Manifest>

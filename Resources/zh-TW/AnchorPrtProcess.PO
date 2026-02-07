@@ -1,0 +1,3057 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AnchorPrtProcess\n"
+"POT-Creation-Date: 2025-06-11 22:03:34+0800\n"
+"PO-Revision-Date: 2021-06-07 22:30+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Language zh-TW\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+
+#: ..\HP\HPCommandControl\HPCommand.cs:799
+msgid "POST IDS"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:165
+msgid " ink supply failure"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:143
+msgid "mfg off"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:105 ..\PdfRasterization\pdfJob.cs:106
+msgid "Please Rip Pages"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1531
+msgid "SinglePrintMode"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7909
+#, csharp-format
+msgid "Only 4 Plane is supported:ColorPlane:{0}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2067
+msgid "Density analysis:Do All Density analysis(runcal 17, 18, 19, 37)"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2189
+#: ..\PdfRasterization\pdfSystemConfig.cs:2485
+#: ..\PdfRasterization\pdfSystemConfig.cs:3083
+#: ..\PdfRasterization\pdfSystemConfig.cs:3474
+msgid "Module is Not Inited"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:743
+msgid "PRESENT PENS_STOP"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:118
+msgid "Printer Service"
+msgstr ""
+
+#: ..\PrintDataClass\VariableSourceInterface.cs:452
+#: ..\PrintDataClass\VariableSourceInterface.cs:538
+#: ..\PrintDataClass\VariableSourceInterface.cs:656
+msgid "VariableSource:PrintVariablePrintDataPrintImage Stop"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:785
+msgid "POST CALIBRATION"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2417
+msgid "to Generate Debug Data"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3362
+msgid "Number of Spot Color"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:131
+msgid "1. Provider:"
+msgstr ""
+
+#: ..\HP\RasterConversion\BufferHpImage.cs:438
+#: ..\HP\RasterConversion\BufferHpImage.cs:673
+msgid "Print File:{0}, Total Copy:{1}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3301
+msgid "Bit Per Pixel Selections"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:194
+msgid "No Printer Select, Use 127.0.0.1"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:226
+msgid "Choose Columns..."
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:200
+msgid "Spot Colors"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:207
+msgid "CMYK Plane Mode"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:727
+msgid "NONE"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:806
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:806
+msgid "&Horizontal Split"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:220
+msgid "Printer Use Always Normal Mode as Default"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:318
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:318
+msgid "Bayer&2"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1917
+msgid "oem_load_calib_values : index:{0} Result:{1}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1052
+msgid "Start To Raterize Page:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:237
+msgid "Job Send Delay Time"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4336
+msgid "Dither Range Low"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:777
+msgid "POST START UP"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:298
+msgid "200 x 200"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1829
+msgid "oem_bnb_replacement_cmd :{0}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3409
+msgid "DPIY:{0};"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:739
+msgid "POSTSWEEP"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1818
+msgid "oem_apply_alignment_values :{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:434
+msgid "Job is Saved File"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1357
+msgid "BPP"
+msgstr ""
+
+#: ..\HP\TestFunction\HPRestControl.Designer.cs:50
+msgid "Make Request"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:259
+msgid "Offset R2R Direction"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1350
+msgid "Abort Pen Recovery Level 1"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7021
+msgid "K_File"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:342
+#: ..\PdfRasterization\PDF2HPRasterization.cs:366
+#: ..\PdfRasterization\PDF2HPRasterization.cs:384
+#: ..\PdfRasterization\PDF2HPRasterization.cs:545
+#: ..\PdfRasterization\PDF2HPRasterization.cs:606
+#: ..\PdfRasterization\PDF2HPRasterization.cs:662
+msgid "End Print Page"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:4288
+msgid "Proof ICC Clear!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1807
+msgid "oem_save_calib_values:P1{0}, P2{1} result:{2}"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\Calibration.cs:273
+msgid "GetMissingNozzleRecordFrDetectData:File Not found:Even:{0}, Odd:{1}"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:456
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:456
+msgid "&Jarvis, Judice && Ninke"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:82
+msgid "Printer IP"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\F1000PCLAnalysis.Designer.cs:82
+msgid "Prt To HP"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1373
+msgid "Height(pixel)"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:606
+msgid "Print Layers"
+msgstr ""
+
+#: ..\AnchorPrtGenControl - 複製.cs:105 ..\AnchorPrtGenControl.cs:256
+#: ..\AnchorPrtGenControl.Designer.cs:331
+#: ..\AnchorPrtGenControl.Designer.cs:427
+msgid "Image"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:3317 ..\HP\HPCommandControl\HPCommandController.cs:1891
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:220
+#: ..\HP\PrintHeadCalibration\Calibration.cs:272
+#: ..\PdfRasterization\pdfJob.cs:105 ..\PdfRasterization\pdfJob.cs:1307
+#: ..\PdfRasterization\PdfRipUtil.cs:72
+#: ..\PdfRasterization\pdfSystemConfig.cs:2189
+#: ..\PdfRasterization\pdfSystemConfig.cs:2485
+#: ..\PdfRasterization\pdfSystemConfig.cs:3041
+#: ..\PdfRasterization\pdfSystemConfig.cs:3083
+#: ..\PdfRasterization\pdfSystemConfig.cs:3433
+#: ..\PdfRasterization\pdfSystemConfig.cs:3474
+msgid "Error"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:168
+msgid "Ink Compensation Width"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3406
+msgid "Spot:{0};"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:197
+msgid "R2R Direction DPI"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:291
+msgid "Use IP:{0}"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:347
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:316
+msgid "Bpp"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2458
+msgid "Fl1000 to Retrieve Debug Data"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:159
+msgid "pump motor stall"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:277
+msgid "96 x 96"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:139
+msgid "initializing"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1342
+msgid "Missing Nozzlet Result(String)"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:254
+msgid "Default Margin Left"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1277
+msgid "SpitHeight(2600~5400):"
+msgstr ""
+
+#: ..\AnchorPrtGenControl - 複製.cs:273
+msgid "1"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:910
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:910
+msgid "Paste"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:274
+msgid "CMYK Intput Profile"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:144
+msgid "2. CheckBox:"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7898
+#, csharp-format
+msgid "DPI is not support:{0}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1262
+msgid "cal_pg_14"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:233
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:299
+msgid "ICC Load Fail:{0}"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:6819 ..\PrtGenUtil.cs:7322
+msgid "Output CMYK plane directly"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:327
+msgid "Standard PD Delay"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:361
+#: ..\PdfRasterization\PDF2HPRasterization.cs:601
+msgid "Start Print Prt File"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:182
+msgid "Busy"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4423
+msgid "1 BPP"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:47
+msgid "configuring"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3552
+msgid "Cluster Pattern"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Monitor.cs:374
+msgid "StopUDPServer Fail"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1933
+msgid "oem_save_calib_values : caltype:{0} nvm_type{1} Result:{2}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:168
+msgid "Center to Zero Edge"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:197
+msgid "All good, plenty of ink"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1285
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1350
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1380
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1407
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:203 ..\PdfRasterization\pdfJob.cs:99
+#: ..\PdfRasterization\pdfJob.cs:145
+msgid "Warning"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:188
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:188
+msgid "Transformed"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:4041
+msgid "Input ICC Clear!"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4115
+#: ..\PdfRasterization\pdfSystemConfig.cs:4125
+msgid "Scan Page Mode 0 Degree"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:165 ..\PdfRasterization\pdfJob.cs:181
+#: ..\PdfRasterization\pdfJob.cs:197 ..\PdfRasterization\pdfJob.cs:213
+#: ..\PdfRasterization\pdfJob.cs:228 ..\PdfRasterization\pdfJob.cs:243
+#: ..\PdfRasterization\pdfJob.cs:259 ..\PdfRasterization\pdfJob.cs:274
+#: ..\PdfRasterization\pdfJob.cs:292 ..\PdfRasterization\pdfJob.cs:303
+#: ..\PdfRasterization\pdfJob.cs:312 ..\PdfRasterization\pdfJob.cs:426
+msgid "Rip Job Setting"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:211
+msgid "2s"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:114
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:114
+msgid "https://www.cyotek.com"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5067
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5087
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5106
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5125
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5144
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5236
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5270
+msgid "Output Definition"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1948
+msgid "oem_save_calib_values : color:{0} die{1} noz:{2} status{3} Result:{4}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:387
+msgid "None Contact Print(mm)"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:1208
+msgid "Use Blue Noise 4 Plane Date:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:23
+#: ..\HP\HPCommandControl\HPCommandController_GenericPrintInterface.cs:18
+msgid "Printer Information"
+msgstr ""
+
+#: ..\PrtGenForm.Designer.cs:56 ..\HP\ProcessRun\RunProcessForm.Designer.cs:69
+msgid "button1"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3043
+#: ..\PdfRasterization\pdfSystemConfig.cs:3435
+msgid "Abort Print Operation!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:783
+msgid "PRE CALIBRATION"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:180
+msgid "Idle"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:773
+msgid "PRESHIP LEVEL 0"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1111
+msgid "Repeat Time"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2082
+msgid "Density analysis M:19, {0}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3408
+msgid "DPIX:{0};"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:264
+msgid "Thumbnail Size"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1239
+msgid "Page Ink Volumn(ml)"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1937
+msgid "ToF:{0} send to prnter"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:763
+msgid "PEN REFILL LEVEL 2"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:220
+msgid "Always Normal Mode"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:590
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:590
+msgid "Blac&k and white threshold:"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3301
+msgid "Available Bpp"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1013 ..\PdfRasterization\pdfJob.cs:1047
+msgid "No PDF File"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:256
+msgid "Offset X:"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:284
+msgid "Offset Y:"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.cs:506
+#: ..\HalftoneCode\Dithering-main\example\MainForm.cs:506
+msgid "%"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:141
+msgid "off"
+msgstr ""
+
+#: ..\HP\TestFunction\HPRestControl.cs:111
+msgid ":"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1269
+msgid "Moonstone_A4_Odd_InkMix_12ips_v3"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2162
+#: ..\PdfRasterization\pdfSystemConfig.cs:2458
+msgid "No Print Image"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:6999
+msgid "C_File"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3340
+msgid "Output Pixel Channel Order"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:151 ..\HP\ResponceType\FI-1000Mech.cs:45
+msgid "idle"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:6201 ..\PrtGenUtil.cs:6803 ..\PrtGenUtil.cs:7311
+msgid "Convert CMYK Image to sRGB"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5125
+msgid "Halftone Pattern Size"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:276
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1277
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1342
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1372
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1399
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1819
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1875
+msgid "Message"
+msgstr ""
+
+#: ..\AnchorPrtGenControl - 複製.cs:170 ..\AnchorPrtGenControl.cs:321
+msgid "..."
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:532
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:532
+msgid "&eInk"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2403
+#: ..\PdfRasterization\pdfSystemConfig.cs:2699
+msgid "Print File No Exist"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2455
+msgid "Fl1000 can not save Debug Data"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1840
+msgid "Send Aligndata:{0},{1},{2},{3},{4},{5}"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:200
+msgid "Scale Y:"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:396
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:396
+msgid "&Atkinson"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:717
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:717
+msgid "&Open..."
+msgstr ""
+
+#: ..\HP\RasterConversion\HpRaster.cs:2308
+#: ..\HP\RasterConversion\HpRaster.cs:2333
+msgid "Clamp to Max Image Height:Max {0}, Current{1}"
+msgstr ""
+
+#: ..\HP\ProcessRun\RunProcessForm.Designer.cs:91
+msgid "RunProcessForm"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5106
+msgid "Halftone Pattern Type"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:797
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:797
+msgid "&View"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1959
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1969
+msgid "{0}:{1}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:132
+msgid "Print Max Height"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:946
+msgid "Check Print file Error"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:769
+msgid "RECHARGE SVC BEGIN"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:3287 ..\PrtGenUtil.cs:3605
+msgid "DoTransform:"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:572
+msgid "Machine Operation Mode"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3291
+msgid "Available Advance DPI"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:616
+msgid "HPConvertTo9100 Fail:Not Prt File"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:759
+msgid "PEN REFILL LEVEL 0"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:434 ..\PdfRasterization\pdfJob.cs:446
+msgid "Job File Setting"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:333
+msgid "Extra PD Delay"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:137
+msgid "Printer Address"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:315
+msgid "Plane"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:737
+msgid "PRESWEEP"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:420
+msgid "Print Pdf File In Automation"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:85
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:85
+msgid "Close"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2150
+#: ..\PdfRasterization\pdfSystemConfig.cs:2446
+#: ..\PdfRasterization\pdfSystemConfig.cs:3032
+#: ..\PdfRasterization\pdfSystemConfig.cs:3424
+msgid "Already in Print"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:372
+msgid "Print"
+msgstr ""
+
+#: ..\HP\RasterConversion\HpRaster.cs:4269
+msgid "PDF Width({0})!= Page Width{1}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:249
+msgid "Server Register Start Address"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:987
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:987
+msgid "100%"
+msgstr ""
+
+#: ..\HP\TestFunction\HPRestControl.Designer.cs:137
+msgid "Response XML"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1380
+msgid "Abort Pen Recovery Level 2"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:212
+msgid "5s"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\Calibration.cs:272
+msgid "\"{0}\" or \"{1}\" Not Exist"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1957
+msgid "Print Distance Value is Out of Range"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2090
+msgid "Density analysis K:17, {0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:793
+msgid "NEW PEN"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:415
+msgid "How Many Page is send to Printer"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1265
+msgid "cal_pg_19"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:673
+msgid "HPConvertTo9100 Fail:Not PCL File"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:363
+msgid "Height"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:213
+msgid "Scale Width Direction"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:1569
+msgid "Prt File:{0},use High bit:{2},Colors:{3}, Spot Color:{4}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:276
+msgid "Already in Finding Printer!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:415
+msgid "Print Page Queue"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:234
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:234
+msgid "Rando&m Noise"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:255
+msgid "Edit Job Folder"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4316
+msgid "DPI 2200"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:283
+#: ..\PdfRasterization\PDF2HPRasterization.cs:322
+#: ..\PdfRasterization\PDF2HPRasterization.cs:445
+#: ..\PdfRasterization\PDF2HPRasterization.cs:484
+msgid "Start Print Page:{0}"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:176
+msgid "View Prt"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:258
+msgid "Wait User"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:205
+msgid "Default LOI level"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4287
+msgid "DPI 800"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:201
+msgid "Out of Ink"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\Calibration.cs:365
+#: ..\HP\PrintHeadCalibration\Calibration.cs:467
+msgid "File Not found:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2441
+msgid "Fl1000 Ready to Generate Debug Data"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:471
+msgid "Prt File"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3838
+msgid "Do Tes Print Job: {0} is not valid"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:269
+msgid "Dither Always"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:201
+msgid "Pane"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:181
+msgid "Max Value of Y"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:308
+msgid "Clear Thumbnail Cache"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:100
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:100
+msgid "ossLinkLabel.Text"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:66
+msgid "Horizontal DPI:"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2413
+msgid "FL1000 is Not Ready to Generate Debug Data:state:{0}, Message{1}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:791
+msgid "PRINT JOB COMPLETED"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:167
+msgid "Max Value of C"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:218
+msgid "No Printer Found"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:188
+msgid "Currently In Job"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:45 ..\PdfRasterization\pdfJob.cs:349
+msgid "Print File Setting"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:166
+msgid "ICC Convert"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:972
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:972
+msgid "Original Color Count"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:126
+#: ..\PdfRasterization\pdfSystemConfig.cs:132
+#: ..\PdfRasterization\pdfSystemConfig.cs:144
+#: ..\PdfRasterization\pdfSystemConfig.cs:150
+#: ..\PdfRasterization\pdfSystemConfig.cs:156
+#: ..\PdfRasterization\pdfSystemConfig.cs:162
+#: ..\PdfRasterization\pdfSystemConfig.cs:168
+#: ..\PdfRasterization\pdfSystemConfig.cs:175
+#: ..\PdfRasterization\pdfSystemConfig.cs:183
+#: ..\PdfRasterization\pdfSystemConfig.cs:201
+#: ..\PdfRasterization\pdfSystemConfig.cs:255
+#: ..\PdfRasterization\pdfSystemConfig.cs:261
+msgid "System Setting"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:92
+msgid "Open Image File"
+msgstr ""
+
+#: ..\PrtGenerator.cs:687
+msgid ""
+"Plane File:{0},Use Dither:{1},use High bit:{2},Colors:{3}, Spot Color:{4}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:4211
+msgid "Output ICC Clear!"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4314
+msgid "DPI 2000"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:339
+msgid "Select"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:249
+msgid "log Out Ink Image"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:4290
+msgid "Proof ICC Not Exist!"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:348
+msgid "Export bitmaps"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:470
+msgid "{0} was fail to br executed"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:150
+msgid "As A server"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:243
+msgid "Offset Width Direction"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:261
+msgid "PDF View Orient"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:327
+#: ..\HP\HPCommandControl\HPCommandController.cs:333
+#: ..\HP\HPCommandControl\HPCommandController.cs:339
+#: ..\HP\HPCommandControl\HPCommandController.cs:346
+#: ..\HP\HPCommandControl\HPCommandController.cs:367
+#: ..\HP\HPCommandControl\HPCommandController.cs:373
+#: ..\HP\HPCommandControl\HPCommandController.cs:380
+#: ..\HP\HPCommandControl\HPCommandController.cs:387
+#: ..\HP\HPCommandControl\HPCommandController.cs:394
+#: ..\HP\HPCommandControl\HPCommandController.cs:399
+#: ..\HP\HPCommandControl\HPCommandController.cs:404
+#: ..\HP\HPCommandControl\HPCommandController.cs:409
+#: ..\HP\HPCommandControl\HPCommandController.cs:415
+#: ..\HP\HPCommandControl\HPCommandController.cs:420
+#: ..\HP\HPCommandControl\HPCommandController.cs:450
+msgid "Printing Mode"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:582
+msgid "Print Prt Start:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:339
+msgid "TH290 PD Delay"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4423
+msgid "2 BPP"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1894
+msgid "oem_printgap_timeout_inches : Len:{0} Result:{1}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4312
+msgid "DPI 1800"
+msgstr ""
+
+#: ..\HP\ProcessRun\RunProcessForm.cs:63
+msgid ": Completed"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1353
+msgid "Missing Nozzle Record Result"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:755
+msgid "CLEAN POWER UP"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5144
+msgid "Dither Setting"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:149
+msgid "ids startup"
+msgstr ""
+
+#: ..\PrtPostProcess\PrtBitmapPostMerge.cs:30
+msgid "Bitmap.BitmapPostMerge: BPP of merger prt is different"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:781
+msgid "TIMER TICK"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3291
+msgid "Advance DPI Selections"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:208
+msgid "Generate Prt"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:258
+msgid "Bitmap Mirror"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:753
+msgid "PEN RECOVERY LEVEL 4"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:125
+msgid "toolStrip1"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:751
+msgid "PEN RECOVERY LEVEL 3"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:749
+msgid "PEN RECOVERY LEVEL 2"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:747
+msgid "PEN RECOVERY LEVEL 1"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:745
+msgid "PEN RECOVERY LEVEL 0"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:788
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:788
+msgid "&Paste"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:339
+#: ..\PdfRasterization\PDF2HPRasterization.cs:363
+#: ..\PdfRasterization\PDF2HPRasterization.cs:380
+#: ..\PdfRasterization\PDF2HPRasterization.cs:542
+#: ..\PdfRasterization\PDF2HPRasterization.cs:603
+#: ..\PdfRasterization\PDF2HPRasterization.cs:658
+msgid "Start Print Page"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3041
+#: ..\PdfRasterization\pdfSystemConfig.cs:3433
+msgid "Not All Pages are ripped?"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1890
+#: ..\HP\HPCommandControl\HPCommandController.cs:1891
+msgid "File is Not Exist:"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:758
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:758
+msgid "&Copy"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3324
+msgid "Current Scan DPI"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1729
+msgid "oem_get_ooi_sensor:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Monitor.cs:366
+msgid "Pritner Monitor Stop:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:588
+msgid ""
+"Minimum gap from one page to next(Plus or Minus) when use single pass mode"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:137
+msgid "Use Printer Found:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4330
+#: ..\PdfRasterization\pdfSystemConfig.cs:4336
+msgid "Rasterization Setting"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1876
+msgid "SendDensityData2Printer:{0},{1},{2},{3}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3831
+msgid "Do Tes Print Job: {0} not exit"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1841
+msgid "oem_save_calib_values :P1:{0} Result:{1}"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.cs:277
+msgid "Cached image: {0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:162
+msgid "Server IP"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:495
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:495
+msgid "Color Conversion"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:53
+msgid "canceled"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:172
+msgid "attention needed"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:378
+#: ..\PdfRasterization\PDF2HPRasterization.cs:656
+msgid "Start Print PCL File"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5236
+msgid "Output Intent"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:480
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:480
+msgid "&None (Nearest Color)"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1858
+msgid "oem_get_alignment_values : Result:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2466
+msgid "Fl1000 wait to Retrieve Debug Data"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:645
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:645
+msgid "None (Ori&ginal Pixels)"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:971
+#: (1)\Dithering-main\example\MainForm.Designer.cs:979
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:971
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:979
+msgid "0"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:952
+msgid ":Check Print file'Bpp Error"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1266
+msgid "cal_pg_37"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1263
+msgid "cal_pg_17"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:963
+msgid ":Check Height Resolution Error"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:491
+msgid "Update Ink Info Fail"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:23
+msgid "Printer Config"
+msgstr ""
+
+#: ..\HP\RasterConversion\BufferHpImage.cs:443
+#: ..\HP\RasterConversion\BufferHpImage.cs:707
+msgid "Print File:{0}, Copy:{1}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:158
+msgid "Always Use Bi Dir"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:741
+msgid "PRESENT PENS START"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:771
+msgid "RECHARGE SVC CONTINUE"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2422
+msgid "FL1000 fail to Generate Debug Data:state:{0}, Message{1}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:141
+msgid "Printer Found"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4330
+msgid "Dither Range Hight"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:228
+msgid "Scale R2R Direction"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:45
+msgid "Modified! Need Save"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4363
+msgid "Total Output Drop"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:20
+msgid "Key"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:849
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:849
+msgid "Open"
+msgstr ""
+
+#: ..\PrintDataClass\VariableSourceInterface.cs:459
+#: ..\PrintDataClass\VariableSourceInterface.cs:545
+#: ..\PrintDataClass\VariableSourceInterface.cs:663
+msgid "VariableSource:StartPrintJob"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:102
+msgid "Print Service Name"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1692
+msgid "oem_update_noz_health:color:{0}, dieindex:{1}, nozzle{2}, status:0"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:210
+msgid "1s"
+msgstr ""
+
+#: ..\HP\TestFunction\HPTestForm.Designer.cs:154
+msgid "HPTestForm"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:594
+msgid "ICC Prt  Convert"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3407
+msgid "ProcessColor:{0};"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1395
+msgid "Need Rip"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1819
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1875
+msgid "Please Check Sled's switch open!"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1895
+msgid "No Missing Data"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:114
+msgid "Printer :{0}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2085
+msgid "Density analysis K:17"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:261 ..\PrtGenUtil.cs:708 ..\PrtGenUtil.cs:1554
+msgid "Error colorplane number:Total : {0}, Process Colors:{1}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:162
+msgid "Ink Compensation Distance"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3375
+msgid "Mono Output"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4324
+msgid "Print Speed"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:135
+msgid "Pdf Page as Separate"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4377
+msgid "Last Job Output Ink Volumn"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:49
+msgid "running"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2389
+#: ..\PdfRasterization\pdfSystemConfig.cs:2685
+#: ..\PdfRasterization\pdfSystemConfig.cs:3380
+#: ..\PdfRasterization\pdfSystemConfig.cs:3768
+msgid "Print Engine Fail to Init"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:224
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:224
+msgid "Other"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3313
+msgid "Select Bit Per Pixel"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:281
+#: ..\PdfRasterization\PDF2HPRasterization.cs:320
+#: ..\PdfRasterization\PDF2HPRasterization.cs:443
+#: ..\PdfRasterization\PDF2HPRasterization.cs:482
+msgid "Start Print PDF Page"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2409
+msgid "Start Generate Debug Data"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:421 ..\PdfRasterization\pdfJob.cs:1140
+msgid "PDF Page To print"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4145
+msgid "Print Engine Operation Mode"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:146
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:153
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:162
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:168
+msgid "=0, Disable"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:421 ..\PdfRasterization\pdfJob.cs:471
+msgid "Current File Setting"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:651
+msgid "Layer Definition"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4355
+msgid "Norminal Drop Volumn"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:373
+msgid "Bar Hight Position"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:4213
+msgid "Output ICC Not Exist!"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:355
+msgid "Width"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:324
+msgid "Ink Total in Job"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:230
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:296
+msgid "ICC Copyright:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:228
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:294
+msgid "ICC Name:{0}, ColorSpace:{1}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:230
+msgid "RGB Input ICC"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:637
+msgid "Use Multiple File Mode"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:191
+msgid "Color Correcton Mode"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:927
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:927
+msgid "Horizontal"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:155
+#: ..\PdfRasterization\PDF2HPRasterization.cs:184
+#: ..\PdfRasterization\PDF2HPRasterization.cs:207
+#: ..\PdfRasterization\PDF2HPRasterization.cs:229
+msgid "Error Output to port 9100:"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\F1000PCLAnalysis.Designer.cs:72
+msgid "Open PCL File"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:3317
+msgid "DoTransform Format Error?"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:447
+msgid "Save Pdf Print System Config Ini FileL{0}"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:61
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:67
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:75
+msgid "Printer"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:181
+msgid "Scan Direction DPI"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:181
+msgid "Thumbnails"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:420
+#: ..\AnchorPrtGenControl.Designer.cs:487
+msgid "File"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:821
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:821
+msgid "&About..."
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:729
+msgid "PREPAGE"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\Calibration.cs:298
+msgid "GenerateDropDetectPcl:File Not found:Even:{0}, Odd:{1}"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:297
+msgid "Bitmap Use High Bit"
+msgstr "轉換使用高位元"
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4355
+msgid "Drop Volumn"
+msgstr ""
+
+#: ..\HP\TestFunction\HPRestControl.Designer.cs:146
+msgid "URL"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:330
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:330
+msgid "Bayer&3"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:685
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:685
+msgid "eInk Display &Type"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1268
+msgid "Moonstone_A4_Even_InkMix_12ips_v3"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2152
+#: ..\PdfRasterization\pdfSystemConfig.cs:2164
+#: ..\PdfRasterization\pdfSystemConfig.cs:2173
+#: ..\PdfRasterization\pdfSystemConfig.cs:2448
+#: ..\PdfRasterization\pdfSystemConfig.cs:2460
+#: ..\PdfRasterization\pdfSystemConfig.cs:2469
+#: ..\PdfRasterization\pdfSystemConfig.cs:3034
+#: ..\PdfRasterization\pdfSystemConfig.cs:3067
+#: ..\PdfRasterization\pdfSystemConfig.cs:3426
+#: ..\PdfRasterization\pdfSystemConfig.cs:3458
+msgid "Print Error"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:380
+msgid "Kiss Print Head Position"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:126
+msgid "Target Printer Found:{0}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:153
+msgid "reports printing"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:44
+msgid "ServiceName"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:237
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:303
+msgid "ICC Not Exist:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1243
+msgid "Layer Ink Volumn(ml)"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1891
+msgid "SendMissingNozzleData2Printer:By DropDetectResult"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:803
+msgid "UNCAP RECOVERY"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:450
+msgid "Show Print Stop Messahe"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:294
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:294
+msgid "Bayer&8"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5254
+msgid "Proof Intent"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:444
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:444
+msgid "&Burkes"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:408
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:408
+msgid "T&wo Row Sierra"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:387
+msgid "NonContact Head Position"
+msgstr ""
+
+#: ..\PrtPostProcess\PrtPostMerge.cs:35 ..\PrtPostProcess\PrtRawPostMerge.cs:33
+msgid "PrtPostMerge.PrtPostMerge: BPP of merger prt is different"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:241
+msgid "Default Ink Scale"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1871
+msgid "oem_get_density_calib_values : Result:{0}"
+msgstr ""
+
+#: ..\HP\HPEventServer.cs:35
+msgid "HPEventServer Closed"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5087
+msgid "Dithering Method Type"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:420
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:420
+msgid "S&ierra"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2128
+#: ..\PdfRasterization\pdfSystemConfig.cs:2298
+#: ..\PdfRasterization\pdfSystemConfig.cs:2594
+#: ..\PdfRasterization\pdfSystemConfig.cs:2874
+#: ..\PdfRasterization\pdfSystemConfig.cs:3193
+#: ..\PdfRasterization\pdfSystemConfig.cs:3584
+#: ..\PdfRasterization\pdfSystemConfig.cs:4046
+msgid "Fail To set Print Mode:"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:182
+msgid "Max Print Length(mm)"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:68
+msgid "Simulation Mode"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1742
+msgid "oem_set_mfg_mode:{0}"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:149
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:149
+msgid "About"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1264
+msgid "cal_pg_18"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:174
+msgid "Max Value of M"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3280
+msgid "Scan DPI Selections"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:394
+msgid "Measured Sled Stall Distance"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:144
+msgid "Have Modbus Module"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Monitor.cs:224
+msgid "This Firmware is Old version, Please upgrade!"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:349
+msgid "Current PDF File"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:779
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:779
+msgid "Copy &Merged"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7006
+msgid "M_File"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4275
+msgid "DPI400"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4281
+msgid "DPI600"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:579
+msgid "Print triggered by Mark Or not(false: Secondary Print)"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:73
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:73
+msgid "https://cmd.wtf"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:211
+msgid "Details"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:900
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:900
+msgid "Copy Merged"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3554
+msgid "Bayer Pattern"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2436
+#: ..\PdfRasterization\pdfSystemConfig.cs:2732
+#: ..\PdfRasterization\pdfSystemConfig.cs:2772
+#: ..\PdfRasterization\pdfSystemConfig.cs:2968
+#: ..\PdfRasterization\pdfSystemConfig.cs:3413
+#: ..\PdfRasterization\pdfSystemConfig.cs:3803
+msgid "Print Job Stop"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:220
+msgid "CMYK Input ICC"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:300
+msgid "Event Port"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:312
+msgid "Extra Margin(mm)"
+msgstr ""
+
+#: ..\PrintDataClass\VariableSourceInterface.cs:469
+#: ..\PrintDataClass\VariableSourceInterface.cs:555
+#: ..\PrintDataClass\VariableSourceInterface.cs:673
+msgid "StartPrintOnePage"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:497
+msgid "HPConvertTo9100 Fail:Not PDF File"
+msgstr ""
+
+#: ..\PrtPostProcess\PrtPostMerge.cs:31 ..\PrtPostProcess\PrtRawPostMerge.cs:29
+msgid "PrtPostMerge.PrtPostMerge: Input plane of merger prt is different"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1577
+msgid "oem_diag_pm_override:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1194
+msgid "Output File"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:57
+msgid "notAvailable"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:203
+msgid "Program COnfiguration File Not Exist! Please Create or Copy one."
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.cs:299
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:325
+msgid "Ready"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:243
+msgid "Max Jobs in Queue"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1307
+msgid "  Not exist, Please Create!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:128
+msgid "Printer Port"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:160
+msgid "Max Value of K"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:73
+msgid "Current Printer IP"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4299
+msgid "DPI 1200"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3392
+#: ..\PdfRasterization\pdfSystemConfig.cs:3780
+msgid "Print File No Exist:"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2479
+msgid "Fl1000 finish to save Debug Data"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:290
+msgid "Find Fl-1000 Finsihed!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:775
+msgid "PRESHIP LEVEL 1"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:3064
+msgid "out bmp format is incorrect!"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:191
+msgid "Light"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.cs:182
+msgid "1 Bpp"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1124
+msgid "Send Missing Nozzle Data to Printer"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:2079
+msgid "PPS_OVERRIDE Value is Small"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3246
+#: ..\PdfRasterization\pdfSystemConfig.cs:3631
+#, csharp-format
+msgid "Print Total Print:{0}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3351
+msgid "Process Colors"
+msgstr ""
+
+#: ..\IOModule\ModbusIO.cs:194
+msgid "Time Out Error or Not Init Modbus!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:735
+msgid "UNCAP"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5067
+msgid "Error Diffusion Type"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:570
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:570
+msgid "Palette Si&ze:"
+msgstr ""
+
+#: ..\HP\RasterConversion\BufferHpImage.cs:433
+#: ..\HP\RasterConversion\BufferHpImage.cs:668
+msgid "Print Iteration:{0}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:1228
+msgid "Fail to use Blue Noise 4 Plane Date:"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1195
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1214
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1234
+msgid "Lower Print bar Stall position"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:262
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:262
+msgid "Ordered"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:498
+#: ..\AnchorPrtGenControl.Designer.cs:565
+msgid "sdsdasd"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:432
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:432
+msgid "St&ucki"
+msgstr ""
+
+#: ..\HP\TestFunction\HPRestControl.Designer.cs:127
+msgid "Request XML"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:519
+msgid "sdasd"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:61
+msgid "Priter Name"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4293
+msgid "DPI 1000"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4318
+msgid "DPI 2400"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:201
+msgid "Purge Mode Setting"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:371
+msgid "Xres"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:400
+#: ..\PdfRasterization\PDF2HPRasterization.cs:506
+msgid "Print Stop:{0}, Start Page:{1}, End Page:{2}"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.cs:532
+#: ..\HalftoneCode\Dithering-main\example\MainForm.cs:532
+msgid "Running image transform..."
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1548
+msgid "oem_roll_to_roll_print:{0}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3280
+msgid "Available Scan DPI"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:619
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:619
+msgid "&Color"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:420
+msgid "Automation Use Pdf File"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2451
+msgid "Fl1000  to Stop Debug Data"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7871
+#, csharp-format
+msgid "WidthDPI!= HeightDPI is not support:W{0},H{1}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:4043
+msgid "Input ICC Not Exist!"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:95
+msgid "Vertical DPI:"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1600
+msgid "oem_static_roll_to_roll_print:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1140
+msgid "File Setting"
+msgstr ""
+
+#: ..\HP\ProcessRun\ProcessControlFunction.cs:66
+msgid "Start {3}:{0} {1} @ {2}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:292
+msgid "BPP(1/2)"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:122
+msgid "OK"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:725
+msgid "ALL"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:32
+#: ..\PdfRasterization\pdfSystemConfig.cs:156
+msgid "Port"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1792
+msgid ""
+"oem_set_density_calb_values:media_type:{0}, Color:{1}, die:{2}, value:{3}, "
+"Result:{4}"
+msgstr ""
+
+#: ..\HP\RasterConversion\Prt2HPControl.Designer.cs:61
+msgid "Convert"
+msgstr ""
+
+#: ..\PrintDataClass\VariableSourceInterface.cs:463
+#: ..\PrintDataClass\VariableSourceInterface.cs:549
+#: ..\PrintDataClass\VariableSourceInterface.cs:667
+msgid "VariableSource:EndPrintJob"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:186
+msgid "Waiting First TOF"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4127
+msgid "Scan Page Mode 90_Degree"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:404
+msgid "Peak Force"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:191
+msgid "Gallery"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:765
+msgid "PEN REFILL LEVEL 3"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:165
+msgid "Rasterization Method"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5270
+msgid "Output Flag"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:633
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:633
+msgid "&Monochrome"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2171
+#: ..\PdfRasterization\pdfSystemConfig.cs:2467
+#: ..\PdfRasterization\pdfSystemConfig.cs:3065
+#: ..\PdfRasterization\pdfSystemConfig.cs:3456
+msgid "Print Image Width is More Machine Capability"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:146
+msgid "Simulate Output"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:942
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:942
+msgid "Actual Size"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1810
+msgid "Send Aligndata:{0},{1},{3},{4},{5}"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:1229
+msgid "Fail to use Blue Noise 4 Plane Date:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1614
+msgid "oem_bnb_serial_number:{0}"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:156
+msgid "HP Command"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:682
+msgid "Print PCL Stop:{0}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:199
+msgid "Low On Ink"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1905
+msgid "oem_printgap_timeout_inches : Result:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:99 ..\PdfRasterization\pdfJob.cs:100
+#: ..\PdfRasterization\pdfJob.cs:145
+msgid "Please set all pdf pages with the same print Layer"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:815
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:815
+msgid "&Help"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:193
+msgid "Heavy"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:446
+msgid "Job File Name"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3313
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3324
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3332
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3340
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3351
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3362
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3375
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3383
+msgid "Device Output Definition"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:270
+msgid "48 x 48"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1656
+msgid "oem_save_noz_health:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:324
+#: ..\PdfRasterization\pdfSystemConfig.cs:4343
+#: ..\PdfRasterization\pdfSystemConfig.cs:4355
+#: ..\PdfRasterization\pdfSystemConfig.cs:4363
+#: ..\PdfRasterization\pdfSystemConfig.cs:4370
+#: ..\PdfRasterization\pdfSystemConfig.cs:4377
+msgid "Ink Info"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:50
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:50
+msgid "AppName"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:167
+msgid "Scale X:"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2022
+msgid "Die Alignment:Analysis Alignment Calibration Tiff"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:629
+msgid "Can not Connect remote:{0}:{1}:"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4119
+msgid "Scan Page Mode 90 Degree"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4343
+msgid "Norminal Thickness at 800x800dpi"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:194
+msgid "Warnning"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:55
+msgid "failed"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:229
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:295
+msgid "ICC Description:{0}, Manufacturer:{1}"
+msgstr ""
+
+#: ..\HP\PrintHeadCalibration\Calibration.cs:255
+msgid "GetDropDetectData:File Not found:Even:{0}, Odd:{1}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1440
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1444
+msgid "Mech Session Status:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1643
+msgid "oem_set_idle_cap_timer_in_job:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:787
+msgid "GREMLIN"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:737
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:737
+msgid "E&xit"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2427
+msgid "wait to finish Debug Data"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1342
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1372
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1399
+msgid "Take a long time(>20min) to process? Go or Not."
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:247
+msgid "Bitmap Flip"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1981
+msgid "Spit Heigh Value is Invald"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7128
+msgid "ColorSpace is not CMYK"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1707
+msgid "oem_oobe_bypass_1:{0}"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:1203
+msgid "output Color Plane Error!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:373
+msgid "Hight Position of Print Bar"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:184
+msgid "Starting Job"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:805
+msgid "PEN SAFE MODE RECOVERY"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:246
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:246
+msgid "&Refresh"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1678
+msgid "oem_update_noz_repl:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:274
+msgid "Rotation"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:367
+msgid "Bar Low Position"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:60
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:60
+msgid "Copyright"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3040
+#: ..\PdfRasterization\pdfSystemConfig.cs:3432
+msgid "Not All Pages are ripped!"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1442
+msgid "call ExecDSID_OEMWAREAsInt is Error"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:169
+msgid "out of ink"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2093
+msgid "Density analysis Y:37"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:317
+msgid "App Address"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:579
+msgid "Print with Mark"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:163
+msgid "pen failure"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:282
+msgid "Stop Monitor!"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1381
+msgid "Width(MM)"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3332
+msgid "Current Advance DPI"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4370
+msgid "Total Output Ink Volumn"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:764
+#: (1)\Dithering-main\example\MainForm.Designer.cs:883
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:764
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:883
+msgid "&Source"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:291
+msgid "150 x150"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:309
+msgid "Event URL"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:384
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:384
+msgid "Sierra &Lite"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1247
+msgid "Estimated thickness{um)"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:512
+msgid "asdasd"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:213
+msgid "10s"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1941
+#: ..\HP\HPCommandControl\HPCommandController.cs:2026
+msgid "ToF Value is Small"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:3091 ..\PrtGenUtil.cs:3212 ..\PrtGenUtil.cs:3409
+#: ..\PrtGenUtil.cs:3530
+msgid "bufdata Created Error!"
+msgstr ""
+
+#: ..\PrintDataClass\VariableSourceInterface.cs:483
+#: ..\PrintDataClass\VariableSourceInterface.cs:569
+#: ..\PrintDataClass\VariableSourceInterface.cs:687
+msgid "VariableSource:Bmlist==null"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4142
+msgid "Pdf Raster Support Operation"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:195
+msgid "Use Local:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:228
+msgid "Rotation:"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3313
+msgid "Current Bpp"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:262
+msgid "Default Margin Top"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:958
+msgid ":Check Width Resolution Error"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3280
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3291
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3301
+msgid "Device Output Configuration"
+msgstr ""
+
+#: ..\AnchorPrtGenControl - 複製.cs:288
+msgid "2"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:148
+#: ..\HP\HPCommandControl\HPCommandController.cs:160
+#: ..\HP\HPCommandControl\HPCommandController.cs:167
+#: ..\HP\HPCommandControl\HPCommandController.cs:174
+#: ..\HP\HPCommandControl\HPCommandController.cs:181
+#: ..\HP\HPCommandControl\HPCommandController.cs:191
+#: ..\HP\HPCommandControl\HPCommandController.cs:207
+#: ..\HP\HPCommandControl\HPCommandController.cs:220
+#: ..\HP\HPCommandControl\HPCommandController.cs:230
+#: ..\HP\HPCommandControl\HPCommandController.cs:241
+#: ..\HP\HPCommandControl\HPCommandController.cs:249
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:146
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:153
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:162
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:168
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:174
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:182
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:211
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:254
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:262
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:274
+msgid "Rip Setting"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.cs:183
+msgid "2 Bpp"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:7013
+msgid "Y_File"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:237
+msgid "Colors"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:323
+msgid "File Name"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:211
+msgid "ICC Printer Profile"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:174
+msgid "Only Back Or CMYK"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:284
+msgid "120 x120"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:567
+msgid "Offset Along Scan Direction or PD Delay in single pass mode"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1389
+msgid "Height(MM)"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:258
+#: ..\PdfRasterization\PDF2HPRasterization.cs:417
+msgid "Print Start:{0}, Start Page:{1}, End Page:{2}"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:157
+msgid "pen change"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_GenericPrintInterface.cs:18
+#: ..\PdfRasterization\pdfJob.cs:631
+#: ..\PdfRasterization\pdfSystemConfig.cs:1976
+msgid "Use Variable Data"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1694
+msgid "oem_update_noz_health ret:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2476
+msgid "Fl1000 fail to Retrieve Debug Data"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:409
+msgid "Sled Distance"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:8289
+msgid "/Subtype"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:797
+msgid "DECAP LOOKAHEAD"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:154
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:171
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:177
+msgid "Select {0}:{1}"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:306
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:306
+msgid "Bayer&4"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.cs:303
+msgid "{0} images ({1} selected)"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:279
+msgid "Output BPP"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Monitor.cs:400
+msgid "StartUDPServer Fail"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1718
+msgid "oem_oobe_mark_done:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:779
+msgid "PRESENT PENS TIMEOUT "
+msgstr ""
+
+#: ..\PdfRasterization\PdfRipUtil.cs:72
+msgid "Can not OpenPDF:"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3556
+msgid "Blue Patterning"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1235 ..\PdfRasterization\pdfJob.cs:1239
+#: ..\PdfRasterization\pdfJob.cs:1243 ..\PdfRasterization\pdfJob.cs:1247
+msgid "Print Information"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:241
+msgid "<1, less ink, >1 More ink"
+msgstr ""
+
+#: ..\PdfRasterization\RipControl.cs:76
+msgid ","
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:145
+msgid "powering on"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:331
+#: ..\PdfRasterization\RipControl.Designer.cs:60
+#: ..\PdfRasterization\RipControl.Designer.cs:66
+#: ..\PdfRasterization\RipControl.Designer.cs:72
+#: ..\PdfRasterization\RipControl.Designer.cs:78
+msgid "toolStripStatusLabel1"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4343
+msgid "Norminal Thickness"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:148
+msgid "PCL Compression Mode"
+msgstr ""
+
+#: ..\HP\RasterConversion\BufferHpImage.cs:429
+#: ..\HP\RasterConversion\BufferHpImage.cs:664
+msgid "Total Print Iteration:{0}, Total FIle:{1}"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:116
+msgid "ICC Folder:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:303
+msgid "Fast 400 DPI Mode"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:980
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:980
+msgid "Transformed Color Count"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:725
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:725
+msgid "Save &As..."
+msgstr ""
+
+#: ..\PrtGenForm.Designer.cs:68
+msgid "Form2"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:171
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:171
+msgid "Original"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:346
+msgid "Standard Print Heigth"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:68
+#: ..\HP\HPCommandControl\HPCommandController.cs:73
+#: ..\HP\HPCommandControl\HPCommandController.cs:82
+#: ..\HP\HPCommandControl\HPCommandController.cs:102
+#: ..\HP\HPCommandControl\HPCommandController.cs:118
+#: ..\HP\HPCommandControl\HPCommandController.cs:128
+#: ..\HP\HPCommandControl\HPCommandController.cs:137
+#: ..\HP\HPCommandControl\HPCommandController.cs:258
+#: ..\HP\HPCommandControl\HPCommandController.cs:300
+#: ..\HP\HPCommandControl\HPCommandController.cs:309
+#: ..\HP\HPCommandControl\HPCommandController.cs:317
+#: ..\PdfRasterization\pdfJob.cs:567 ..\PdfRasterization\pdfJob.cs:572
+#: ..\PdfRasterization\pdfJob.cs:579 ..\PdfRasterization\pdfJob.cs:588
+msgid "Printer Setting"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:795
+msgid "DECAP TIMED"
+msgstr ""
+
+#: ..\IOModule\ModbusIO.cs:231 ..\IOModule\ModbusIO.cs:271
+#: ..\IOModule\ModbusIO.cs:330 ..\IOModule\ModbusIO.cs:368
+#: ..\IOModule\ModbusIO.cs:406
+msgid "Time Out Error or Not Init Moubus!"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1365
+msgid "Width(pixel)"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:2438
+msgid "Fail to finish Debug Data"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1518
+msgid "oem_continuous_print:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:567
+msgid "Print Offset"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:767
+msgid "PEN REFILL LEVEL 4"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:126
+msgid "Print Max Width"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2074
+msgid "Density analysis C:18, {0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:194
+msgid "Extra"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:174
+msgid "Separate Color Strip"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:286
+#: ..\PdfRasterization\PDF2HPRasterization.cs:325
+#: ..\PdfRasterization\PDF2HPRasterization.cs:448
+#: ..\PdfRasterization\PDF2HPRasterization.cs:487
+msgid "End Print Page:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:135 ..\PdfRasterization\pdfJob.cs:158
+#: ..\PdfRasterization\pdfJob.cs:606 ..\PdfRasterization\pdfJob.cs:625
+#: ..\PdfRasterization\pdfJob.cs:631 ..\PdfRasterization\pdfJob.cs:637
+#: ..\PdfRasterization\pdfJob.cs:651
+msgid "Print Job Setting"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:38
+msgid "Ttl"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3949
+msgid "Use Embedded Profile:Color Space"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:380
+msgid "Kiss Print(mm)"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3414
+msgid ":{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1963
+msgid "oem_enable_diag_print_centering : flag:{0} Result:{1}"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:379
+msgid "YRes"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:186
+msgid "Select New Printer:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:399
+msgid "Lower Printbar Stall position"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:556
+msgid "HPConvertTo9100 Fail:Not Tiff File"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:26
+msgid "Name"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:207
+msgid "level is unknown"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3383
+msgid "Mono Channel"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1235
+msgid "Print Drop Count"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:588
+msgid "Page Minimum Gap"
+msgstr ""
+
+#: ..\PdfRasterization\ExportBitmapsForm.Designer.cs:133
+msgid "Cancel"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2068
+msgid "Density analysis C:18"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:192
+msgid "Medium"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:209
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:209
+msgid "Dithering Algorithm"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:468
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:468
+msgid "Floyd-&Steinberg"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:733
+msgid "CAP"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:801
+msgid "MID JOB"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:2330
+#: ..\PdfRasterization\pdfSystemConfig.cs:2626
+#: ..\PdfRasterization\pdfSystemConfig.cs:3244
+#: ..\PdfRasterization\pdfSystemConfig.cs:3637
+msgid "Start Print"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:175
+msgid "Align page Center to Machine Center"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:224
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:290
+msgid "User ICC:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:565
+msgid "Print Tiff Stop:{0}, "
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:1937
+msgid "Missign Nozzle:Analysis Even/Odd Missing Nozzle Tiff"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1631
+msgid "oem_set_alignment_values:{0}"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:789
+msgid "PRINT JOB START"
+msgstr ""
+
+#: ..\PrintDataClass\PrintDataMultiPlne.cs:904
+msgid "Generate Prt Fail"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:75
+msgid "Services"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:3841
+msgid "Do Test Print Job: {0}"
+msgstr ""
+
+#: ..\HP\TestFunction\HPRestControl.Designer.cs:117
+msgid "Result"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:877
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:877
+#: ..\PdfRasterization\pdfJob.cs:625
+msgid "Copy"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1591
+msgid "oem_static_print:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1156
+msgid "Print File"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:51
+msgid "canceling"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:757
+msgid "DIRTY POWER UP"
+msgstr ""
+
+#: ..\IOModule\ModbusIO.cs:308
+msgid "Not Init Moubus!"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.Designer.cs:238
+msgid "Renderer:"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2098
+msgid "Density analysis Y:37, {0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:440
+msgid "PdfPrintSystemConfig File:{0} Not Exist"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3411
+msgid "ColorOrder"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:161
+msgid "motor stall"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:6204 ..\PrtGenUtil.cs:6206 ..\PrtGenUtil.cs:6248
+#: ..\PrtGenUtil.cs:6252 ..\PrtGenUtil.cs:6259 ..\PrtGenUtil.cs:6807
+#: ..\PrtGenUtil.cs:6811 ..\PrtGenUtil.cs:6851 ..\PrtGenUtil.cs:6855
+#: ..\PrtGenUtil.cs:6862 ..\PrtGenUtil.cs:7314 ..\PrtGenUtil.cs:7316
+#: ..\PrtGenUtil.cs:7355 ..\PrtGenUtil.cs:7361 ..\PrtGenUtil.cs:7369
+#: ..\PrtGenUtil.cs:7434 ..\PrtGenUtil.cs:7438 ..\PrtGenUtil.cs:7443
+#: ..\PrtGenUtil.cs:7974 ..\PrtGenUtil.cs:7976
+msgid "Apply ICC:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:426
+msgid "PDF Orientation"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4310
+msgid "DPI 1600"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:1111 ..\PdfRasterization\pdfJob.cs:1156
+#: ..\PdfRasterization\pdfJob.cs:1194 ..\PdfRasterization\pdfJob.cs:1357
+#: ..\PdfRasterization\pdfJob.cs:1365 ..\PdfRasterization\pdfJob.cs:1373
+#: ..\PdfRasterization\pdfJob.cs:1381 ..\PdfRasterization\pdfJob.cs:1389
+#: ..\PdfRasterization\pdfJob.cs:1395
+#: ..\PdfRasterization\pdfSystemConfig.cs:220
+#: ..\PdfRasterization\pdfSystemConfig.cs:230
+#: ..\PdfRasterization\pdfSystemConfig.cs:237
+#: ..\PdfRasterization\pdfSystemConfig.cs:243
+#: ..\PdfRasterization\pdfSystemConfig.cs:1976
+#: ..\PdfRasterization\pdfSystemConfig.cs:4142
+#: ..\PdfRasterization\pdfSystemConfig.cs:4145
+#: ..\PdfRasterization\pdfSystemConfig.cs:4324
+msgid "Print Setting"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:526
+msgid "Print Tif File Start:{0}, "
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3405
+msgid "Bpp:{0};"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\AboutDialog.designer.cs:125
+#: ..\HalftoneCode\Dithering-main\example\AboutDialog.designer.cs:125
+msgid "Description"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:153
+msgid "Capture 9100ToFile"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:771
+#: (1)\Dithering-main\example\MainForm.Designer.cs:890
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:771
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:890
+msgid "&Transformed"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:396
+#: ..\PdfRasterization\PDF2HPRasterization.cs:502
+#: ..\PdfRasterization\PDF2HPRasterization.cs:561
+#: ..\PdfRasterization\PDF2HPRasterization.cs:621
+#: ..\PdfRasterization\PDF2HPRasterization.cs:678
+msgid "HPConvertTo9100 Fail:"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactoryFindPrinter.cs:99
+msgid "Get Printr Message"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:277 ..\PrtGenUtil.cs:724
+msgid "Prt File:{0},Use Dither:{1},use High bit:{2},Colors:{3}, Spot Color:{4}"
+msgstr ""
+
+#: ..\PrtGeneratorByPrtImage.cs:416
+msgid ""
+"PrtfileWriter:,Use Dither:{0},use High bit:{1},Colors:{2}, Spot Color:{3}"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4117
+#: ..\PdfRasterization\pdfSystemConfig.cs:4129
+msgid "Single Pass"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:155
+msgid "canceling printing"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController_Command.cs:1407
+msgid "Abort Process:"
+msgstr ""
+
+#: ..\HP\PrinterFind\SelectPrinterForm.Designer.cs:49
+#: ..\HP\PrinterFind\SelectPrinterFormV2.Designer.cs:67
+msgid "SetupForm"
+msgstr ""
+
+#: ..\HP\TestFunction\HPTestForm.Designer.cs:109
+msgid "GetData"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:709
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:709
+msgid "&File"
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:818
+msgid "User Abort Save File"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPModuleFactory.cs:2076
+msgid "Density analysis M:19"
+msgstr ""
+
+#: ..\AnchorPrtGenControl.Designer.cs:505
+msgid "hhhhh"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:367
+msgid "Low Position of Print Bar"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:183
+msgid "Flash Mode Setting"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:859
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:859
+msgid "Save As"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:5254
+msgid "Proof Definition"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:346
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:346
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3558
+msgid "Error Diffusion"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:230
+msgid "Wait Queue Space Time"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:731
+msgid "POSTPAGE"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:203
+msgid "Startup has failed"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3544
+msgid "User Defined"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommand.cs:761
+msgid "PEN REFILL LEVEL 1"
+msgstr ""
+
+#: ..\Dither\Dithering-main (1)\Dithering-main\example\MainForm.Designer.cs:748
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:748
+msgid "&Edit"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandOemsibasedCalls.cs:1667
+msgid "oem_clear_noz_health:{0}"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:625
+msgid "Print Prt Stop:{0}, "
+msgstr ""
+
+#: ..\PdfRasterization\pdfJob.cs:873
+msgid "User Abort Open File"
+msgstr ""
+
+#: ..\HP\HPCommandControl\HPCommandController.cs:1985
+msgid "Spit Heigh Fail"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:4304
+msgid "DPI 1400"
+msgstr ""
+
+#: ..\RasterDataProcess\AnchorDitherFunction.cs:3410
+msgid "MonoOutput:{0}, MonoChannel{1};"
+msgstr ""
+
+#: ..\PrtGenUtil.cs:6330
+msgid "Image is not correct format"
+msgstr ""
+
+#: ..\HP\ResponceType\FI-1000Mech.cs:59
+msgid "succeeded"
+msgstr ""
+
+#: ..\HP\HelpClassFunc\FI1000TypeConvertet.cs:67
+msgid "Support IPs"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:337
+#: ..\PdfRasterization\PDF2HPRasterization.cs:540
+msgid "Start Print Tif File"
+msgstr ""
+
+#: ..\PdfRasterization\pdfSystemConfig.cs:249
+msgid "Machine Setting"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:147
+msgid "ids startup required"
+msgstr ""
+
+#: ..\HP\ModuleFactory\HPState.cs:167
+msgid "powering down"
+msgstr ""
+
+#: ..\PdfRasterization\PDF2HPRasterization.cs:642
+msgid "Print PCL Start:{0},"
+msgstr ""
+
+#: ..\Dither\Dithering-main
+#: (1)\Dithering-main\example\MainForm.Designer.cs:1006
+#: ..\HalftoneCode\Dithering-main\example\MainForm.Designer.cs:1006
+msgid "Dithering Example"
+msgstr ""
+
+#: ..\PdfRasterization\PrtFileViewAdvControl.cs:301
+msgid "{0} images"
+msgstr ""

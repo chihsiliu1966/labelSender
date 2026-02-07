@@ -1,0 +1,357 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: RecordDataBase\n"
+"POT-Creation-Date: 2025-06-11 13:26:33+0800\n"
+"PO-Revision-Date: 2021-07-25 14:50+0800\n"
+"Last-Translator: <EMAIL@ADDRESS>\n"
+"Language-Team: Language zh-TW\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GetText.NET Extractor\n"
+
+#: ..\RecordDatabase.cs:650
+msgid "Column Names"
+msgstr ""
+
+#: ..\AutoRemoteDatabase.cs:492 ..\RecordDatabase.cs:1579
+#: ..\RecordDatabase.cs:2347
+msgid "Error "
+msgstr "錯誤"
+
+#: ..\RecordDatabase.cs:675
+msgid "Is Fisrt Reacord as Header"
+msgstr "是第一個 Reacord 作為標題"
+
+#: ..\DatabaseCSV.cs:71 ..\RecordDatabase.cs:691 ..\RecordDatabase.cs:829
+msgid "All Fields in CSV is String"
+msgstr ""
+
+#: ..\AutoRemoteDatabase.cs:325 ..\AutoRemoteDatabase.cs:357
+#: ..\AutoRemoteDatabase.cs:397 ..\AutoRemoteDatabase.cs:424
+#: ..\RecordDatabase.cs:1376 ..\RecordDatabase.cs:1391
+#: ..\RecordDatabase.cs:1449 ..\RecordDatabase.cs:1477
+#: ..\RecordDatabase.cs:1529 ..\RecordDatabase.cs:2659
+msgid "Record Set"
+msgstr "記錄集"
+
+#: ..\RecordDatabase.cs:1186 ..\RecordDatabase.cs:1192
+#: ..\RecordDatabase.cs:1202 ..\RecordDatabase.cs:1215
+#: ..\RecordDatabase.cs:1229 ..\RecordDatabase.cs:1242
+#: ..\RecordDatabase.cs:1255 ..\RecordDatabase.cs:2474
+#: ..\RecordDatabase.cs:2480 ..\RecordDatabase.cs:2490
+#: ..\RecordDatabase.cs:2503 ..\RecordDatabase.cs:2517
+#: ..\RecordDatabase.cs:2530 ..\RecordDatabase.cs:2543
+msgid "DateTime Format"
+msgstr "日期時間格式"
+
+#: ..\AutoRemoteDatabase.cs:82
+msgid "Server IP"
+msgstr ""
+
+#: ..\AutoRemoteDatabase.cs:69 ..\AutoRemoteDatabase.cs:78
+#: ..\AutoRemoteDatabase.cs:82
+msgid "Server Status"
+msgstr ""
+
+#: ..\RecordDatabase.cs:34
+msgid "Auto Serial"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1155 ..\RecordDatabase.cs:2438
+msgid "Auto Serial Text Auto Count Step"
+msgstr "自動序列文本自動計數步驟"
+
+#: ..\RecordDatabase.cs:1143 ..\RecordDatabase.cs:2426
+msgid "Tail Text"
+msgstr "尾部文字"
+
+#: ..\RecordDatabase.cs:32
+msgid "Data File"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1229 ..\RecordDatabase.cs:2517
+msgid "Time Result"
+msgstr "時間結果"
+
+#: ..\AutoRemoteDatabase.cs:424 ..\RecordDatabase.cs:1529
+msgid "CurrentRecord"
+msgstr "當前記錄"
+
+#: ..\RecordDatabase.cs:1166 ..\RecordDatabase.cs:2444
+msgid "Current Value"
+msgstr "當前值"
+
+#: ..\RecordDatabase.cs:241
+#, fuzzy
+msgid "Record Error"
+msgstr "記錄集"
+
+#: ..\RecordDatabase.cs:1255 ..\RecordDatabase.cs:2543
+#, fuzzy
+msgid "Time Offset"
+msgstr "時間結果"
+
+#: ..\RecordDatabase.cs:1149 ..\RecordDatabase.cs:1155
+#: ..\RecordDatabase.cs:1160 ..\RecordDatabase.cs:1440
+#: ..\RecordDatabase.cs:2432 ..\RecordDatabase.cs:2438
+msgid "Serial Text Record Range"
+msgstr "自動序號記錄範圍"
+
+#: ..\RecordDatabase.cs:1097 ..\RecordDatabase.cs:2373
+msgid "Culture Setting"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1138 ..\RecordDatabase.cs:1143
+#: ..\RecordDatabase.cs:2421 ..\RecordDatabase.cs:2426
+msgid "Auto Serial Text Tail Text"
+msgstr "自動序列尾部文字"
+
+#: ..\RecordDatabase.cs:1160
+msgid "Auto Serial Text last Value"
+msgstr "自動序列文本最後一個值"
+
+#: ..\RecordDatabase.cs:400
+msgid "{0} can notbe  opened"
+msgstr ""
+
+#: ..\DatabaseCSV.cs:71 ..\RecordDatabase.cs:691 ..\RecordDatabase.cs:829
+msgid "CSV As String"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1149 ..\RecordDatabase.cs:2432
+msgid "Auto Serial Text Initial Value"
+msgstr "自動序列文本初始值"
+
+#: ..\RecordDatabase.cs:1215 ..\RecordDatabase.cs:2503
+msgid "UTC Date Result"
+msgstr "UTC 日期結果"
+
+#: ..\RecordDatabase.cs:1172 ..\RecordDatabase.cs:2460
+msgid "Auto Serial Text Sample Result"
+msgstr "自動序列文本示例結果"
+
+#: ..\RecordDatabase.cs:1128 ..\RecordDatabase.cs:2411
+msgid "Serial Text Length"
+msgstr "序列文本長度"
+
+#: ..\RecordDatabase.cs:529
+msgid "Is Last Record?"
+msgstr "是最後的記錄嗎？"
+
+#: ..\AutoRemoteDatabase.cs:78
+msgid "Port Number"
+msgstr ""
+
+#: ..\RecordDatabase.cs:36
+msgid "No Data"
+msgstr ""
+
+#: ..\AutoRemoteDatabase.cs:492 ..\RecordDatabase.cs:1579
+#: ..\RecordDatabase.cs:2347
+msgid "File is Not Exist:"
+msgstr "文件不存在："
+
+#: ..\AutoRemoteDatabase.cs:69
+msgid "Server is started or not"
+msgstr ""
+
+#: ..\AutoRemoteDatabase.cs:357 ..\RecordDatabase.cs:707
+#: ..\RecordDatabase.cs:852 ..\RecordDatabase.cs:1391
+msgid "Field Count"
+msgstr "字段計數"
+
+#: ..\RecordDatabase.cs:1186 ..\RecordDatabase.cs:2474
+msgid "Date format"
+msgstr "日期格式"
+
+#: ..\AutoRemoteDatabase.cs:78
+msgid "Server Port"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1172 ..\RecordDatabase.cs:2460
+msgid "Auto Text Sample"
+msgstr "自動文本示例"
+
+#: ..\AutoRemoteDatabase.cs:376 ..\RecordDatabase.cs:594
+#: ..\RecordDatabase.cs:1440
+msgid "Total Record"
+msgstr "總記錄"
+
+#: ..\RecordDatabase.cs:1138 ..\RecordDatabase.cs:2421
+msgid "Leading Text"
+msgstr "前導文字"
+
+#: ..\RecordDatabase.cs:1123 ..\RecordDatabase.cs:2406
+msgid "Leading Padding Char"
+msgstr "前導文字內容"
+
+#: ..\RecordDatabase.cs:1166 ..\RecordDatabase.cs:2444
+msgid "Auto Serial Text Current Value"
+msgstr "自動序列文本當前值"
+
+#: ..\RecordDatabase.cs:241
+msgid "Record:{0} have wrong field number:need {1}, Actual:{2}"
+msgstr ""
+
+#: ..\AutoRemoteDatabase.cs:325 ..\RecordDatabase.cs:1376
+#: ..\RecordDatabase.cs:2659
+msgid "Current record Index"
+msgstr "當前記錄索引"
+
+#: ..\AutoRemoteDatabase.cs:325 ..\RecordDatabase.cs:1376
+#: ..\RecordDatabase.cs:2659
+msgid "Current Index"
+msgstr "當前指數"
+
+#: ..\DatabaseCSV.cs:71 ..\RecordDatabase.cs:594 ..\RecordDatabase.cs:650
+#: ..\RecordDatabase.cs:675 ..\RecordDatabase.cs:691 ..\RecordDatabase.cs:696
+#: ..\RecordDatabase.cs:707 ..\RecordDatabase.cs:829 ..\RecordDatabase.cs:852
+#: ..\RecordDatabase.cs:858
+msgid "Record Definition"
+msgstr "記錄定義"
+
+#: ..\RecordDatabase.cs:40
+msgid "Remote Source"
+msgstr ""
+
+#: ..\RecordDatabase.cs:696 ..\RecordDatabase.cs:858
+msgid "Current Record Index"
+msgstr "當前記錄索引"
+
+#: ..\RecordDatabase.cs:1160
+msgid "last Value"
+msgstr "最後一個值"
+
+#: ..\RecordDatabase.cs:1308 ..\RecordDatabase.cs:2602
+msgid "Hour value is out of Range(0-24):{0}"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1202 ..\RecordDatabase.cs:2490
+msgid "Date Result"
+msgstr "日期 結果"
+
+#: ..\RecordDatabase.cs:1263 ..\RecordDatabase.cs:2551
+#, fuzzy
+msgid "Batch Result"
+msgstr "日期 結果"
+
+#: ..\RecordDatabase.cs:1097 ..\RecordDatabase.cs:2373
+msgid "Culture"
+msgstr ""
+
+#: ..\RecordDatabase.cs:38
+msgid "None"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1155 ..\RecordDatabase.cs:2438
+msgid "Value Step"
+msgstr "每步增減"
+
+#: ..\RecordDatabase.cs:1330 ..\RecordDatabase.cs:2627
+#, fuzzy
+msgid "Batch Definition"
+msgstr "記錄定義"
+
+#: ..\RecordDatabase.cs:1123 ..\RecordDatabase.cs:1128
+#: ..\RecordDatabase.cs:1133 ..\RecordDatabase.cs:1138
+#: ..\RecordDatabase.cs:1143 ..\RecordDatabase.cs:2406
+#: ..\RecordDatabase.cs:2411 ..\RecordDatabase.cs:2416
+#: ..\RecordDatabase.cs:2421 ..\RecordDatabase.cs:2426
+msgid "Serial Text Format"
+msgstr "自動序號文本格式"
+
+#: ..\AutoRemoteDatabase.cs:357 ..\RecordDatabase.cs:1391
+msgid "How many Fields per record"
+msgstr "每條記錄有多少個字段"
+
+#: ..\AutoRemoteDatabase.cs:69
+msgid "Is Server Started"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1192 ..\RecordDatabase.cs:2480
+msgid "Time format"
+msgstr "時間格式"
+
+#: ..\RecordDatabase.cs:529 ..\RecordDatabase.cs:719 ..\RecordDatabase.cs:888
+msgid "Record Value"
+msgstr "記錄價值"
+
+#: ..\RecordDatabase.cs:352 ..\RecordDatabase.cs:367 ..\RecordDatabase.cs:381
+msgid "{0} can not be  opened"
+msgstr ""
+
+#: ..\RecordDatabase.cs:323
+#, fuzzy
+msgid "Source File Not Exist:"
+msgstr "文件不存在："
+
+#: ..\RecordDatabase.cs:1449
+msgid ""
+"{S}:Serial Number\n"
+"{D}:Date\n"
+"{T}:Time\n"
+"{UT}:UTCTime\n"
+"{UD}:TCDate + Offset{D+}:Date + Offset\n"
+"{T+}:Time + Offset\n"
+"{UT+}:UTCTime + Offset\n"
+"{UD+}:TCDate + Offset\n"
+"{BT}:Batch Name"
+msgstr ""
+
+#: ..\RecordDatabase.cs:675
+msgid "Have Header"
+msgstr "有標題"
+
+#: ..\RecordDatabase.cs:1242 ..\RecordDatabase.cs:2530
+msgid "UTC Time Result"
+msgstr "UTC 時間結果"
+
+#: ..\RecordDatabase.cs:1321 ..\RecordDatabase.cs:2618
+msgid "Hour value is out of Range(0-59):{0}"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1166 ..\RecordDatabase.cs:1172
+#: ..\RecordDatabase.cs:2444 ..\RecordDatabase.cs:2460
+msgid "Serial Text Record Value"
+msgstr "自動序號記錄值"
+
+#: ..\AutoRemoteDatabase.cs:142
+#, fuzzy
+msgid "Wrong Field Count"
+msgstr "字段計數"
+
+#: ..\RecordDatabase.cs:1133 ..\RecordDatabase.cs:2416
+msgid "Serial Text Have Leadng Char"
+msgstr "序列文本有前導字符"
+
+#: ..\AutoRemoteDatabase.cs:376
+#, fuzzy
+msgid "Text Record Range"
+msgstr "自動序號記錄範圍"
+
+#: ..\RecordDatabase.cs:719 ..\RecordDatabase.cs:888
+msgid "Current Record"
+msgstr "當前記錄"
+
+#: ..\AutoRemoteDatabase.cs:82
+msgid "IP Address"
+msgstr ""
+
+#: ..\RecordDatabase.cs:1263 ..\RecordDatabase.cs:1330
+#: ..\RecordDatabase.cs:2551 ..\RecordDatabase.cs:2627
+msgid "Production Batch"
+msgstr ""
+
+#: ..\RecordDatabase.cs:529
+msgid "Current Record is Last"
+msgstr "當前記錄是最後一個"
+
+#: ..\RecordDatabase.cs:1149 ..\RecordDatabase.cs:2432
+msgid "Initial Value"
+msgstr "初始值"
+
+#: ..\RecordDatabase.cs:1133 ..\RecordDatabase.cs:2416
+msgid "Have Leadng Char"
+msgstr "有前導字"

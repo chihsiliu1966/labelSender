@@ -1,0 +1,135 @@
+,Alertcategory,ErrorCode,Cause,Recommendedaction1,Recommendedaction2
+,Error,17.0x.00,"The indicated supply cartridge memory chip has failed.
+17.00.00 The black cartridge memory chip has failed.
+17.01.00 The cyan cartridge memory chip has failed.
+17.02.00 The magenta cartridge memory chip has failed.
+17.03.00 The yellow cartridge memory chip has failed.","Remove, then reinstall the supply cartridge.
+If the error persists, replace the appropriate supply cartridge.",
+,Error,17.0x.29,"An unauthorized supply cartridge has been installed. The indicated cartridge is non-HP.
+17.00.29 An unauthorized black cartridge has been installed.
+17.01.29 An unauthorized cyan cartridge has been installed.
+17.02.29 An unauthorized magenta cartridge has been installed.
+17.03.29 An unauthorized yellow cartridge has been installed.",install a genuine HP OEM supply cartridge.,
+,Error,17.0x.35,"The indicated supply cartridge is not compatible with this printer.
+17.00.35 The black cartridge is not compatible with this printer.
+17.01.35 The cyan cartridge is not compatible with this printer.
+17.02.35 The magenta cartridge is not compatible with this printer.
+17.03.35 The yellow cartridge is not compatible with this printer.",install a genuine HP OEM supply cartridge.,
+,Error,17.0x.42,"The indicated supply cartridge memory chip has failed.
+17.00.42 The black cartridge memory chip has failed.
+17.01.42 The cyan cartridge memory chip has failed.
+17.02.42 The magenta cartridge memory chip has failed.
+17.03.42 The yellow cartridge memory chip has failed","Turn the printer off, and then on.
+If the error persists, replace the supply cartridge.",
+,Warning,17.0x.60,"The indicated supply cartridge is low.
+Same as 17.0x.61",,
+,Warning,17.0x.61,"The indicated supply cartridge is low.
+17.00.61 The black cartridge is low.
+17.01.61 The cyan cartridge is low.
+17.02.61 The magenta cartridge is low.
+17.03.61 The yellow cartridge is low.",No action necessary,
+,Error,17.0x.65,"The indicated supply cartridge is not detected or not installed.
+17.00.65 The black cartridge is not detected or not installed.
+17.01.65 The cyan cartridge is not detected or not installed.
+17.02.65 The magenta cartridge is not detected or not installed.
+17.03.65 The yellow cartridge is not detected or not installed.","Install a supply cartridge or remove, then reinstall the supply cartridge.
+If the error persists, replace the supply cartridge",
+,Warning,17.0x.69,"The indicated supply cartridge is very low.
+17.00.69 The black cartridge is very low.
+17.01.69 The cyan cartridge is very low.
+17.02.69 The magenta cartridge is very low.
+17.03.69 The yellow cartridge is very low",No action necessary,
+,Warning,17.0x.70,"The indicated supply cartridge is printing past very low. Printing can continue but print quality may soon become unacceptable.
+17.00.70 The black cartridge is printing past very low.
+17.01.70 The cyan cartridge is printing past very low.
+17.02.70 The magenta cartridge is printing past very low.
+17.03.70 The yellow cartridge is printing past very low.",,
+,Error,17.0x.80,"The indicated supply cartridge is empty. Printing cannot continue.
+17.00.80 The black cartridge is empty.
+17.01.80 The cyan cartridge is empty.
+17.02.80 The magenta cartridge is empty.
+17.03.80 The yellow cartridge is empty.",Replace the supply cartrige,
+,Error,17.41.xx,"The printhead wiper kit is low, very low, or empty.
+17.41.60 - Wiper sled textile has 150 or less indexes left.  It should be replaced soon.
+17.41.80 - Wiper sled textile is used up and will need to be replaced immediately",Replace the printhead wiper kit.,
+,Error,61.66.00,Printhead maintenance failed.,"Turn the printer off, and then back on. Allow the printer to perform the start up printhead maintenance.",
+,Warning,61.66.x0,"A printhead nozzle health recovery routine was initiated and completed successfully.
+61.66.10 An user initiated Pen Cleaning routine completed successfully.
+61.66.20 An automatic Extended Cleaning routine completed successfully.
+61.66.30 An user initiated Extended Cleaning routine completed successfully.
+61.66.40 An user initiated Clean with the Shim Pad Kit routine completed successfully.
+61.66.50 An user initiated Yellow Streaks Recovery routine completed successfully.",No action necessary,
+,Warning,61.66.6x,"Improper shutdown, Automatic printhead maintenance initiated.
+61.66.61
+61.66.62
+61.66.63
+61.66.70","Allow the printer to perform the pinthead maintenance and come to ready.
+Make sure to correctly turn the printer off to avoid the error from reoccurring.",
+,Error,61.C4.21 ,The printhead wiper motor stalled during normal operation.,Press Continue. The printer should auto–recover from this error.," If the auto–recover fails, turn the printer off, then on."
+,Error,61.C4.22,The printhead wiper motor stalled during the printhead wiper replacement procedure.,Press Continue. The printer should auto–recover from this error.," If the auto–recover fails, turn the printer off, then on."
+,Error,61.C4.23 ,The printhead wiper motor stalled while moving towards the right door during normal operation.,Press Continue . The printer should auto–recover from this error.,"If the error persists, replace the printhead wiper kit (4CC92A)"
+,Error,61.C4.24 ,The printhead wiper motor stalled while moving towards the cap position during normal operation.,Press Continue . The printer should auto–recover from this error.,"If the error persists, replace the printhead wiper kit (4CC92A)"
+,Error,61.C4.25 ,The printhead error was detected during normal operation.,Press Continue. The printer should auto–recover from this error.," If the auto–recover fails, turn the printer off, then on."
+,Error,61.C4.26 ,The printhead error was detected while the printer was turning on or during normal operation.,Run the Sled Handler sequence,"If the error persists, replace the printhead wiper kit (4CC92A)"
+,Error,61.C4.2E ,A higher than normal current drawn from the motor controller on the main PCA caused the printhead wiper motor to stall.,"Turn the printer off, and then on.",
+,Error,61.C5.21 ,The printhead wiper motor stalled during the printhead wiper replacement procedure.,Press Continue. The printer should auto–recover from this error.," If the auto–recover fails, turn the printer off, then on."
+,Error,61.C5.25 ,The printhead error was detected during the printhead wiper replacement procedure.,Press Continue. The printer should auto–recover from this error.," If the auto–recover fails, turn the printer off, then on."
+,Error,61.C5.26 ,The printhead error was detected during the printhead wiper replacement procedure.,Run the Sled Handler sequence,"If the error persists, replace the printhead wiper kit (4CC92A)"
+,Error,61.C5.E0 ,The printhead wiper motor stalled. The printhead wiper did not reach the stop datum.,Press Continue . The printer should auto–recover from this error.,Verify that the stop datum is in place
+,Error,62.00.2x ,"Printhead assembly reported electrical failure: Printhead short. 
+Error codes 62.00.21 to 62.00.2F",Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.00.3x ,"Printhead assembly reported electrical failure: Printhead short. 
+Error codes 62.00.30 to 62.00.3F",Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.00.4x ,"Printhead assembly reported electrical failure:
+Error codes 62.00.40 to 62.00.43",Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.00.53,A non-HP genuine supply was detected in the printhead. The printhead gauge will not report a status when a non-HP supply is installed.,Install HP genuine supplies.,
+,Error,62.0x.01 ,"Printhead assembly reported die (x) electrical failure: generic error.
+‧ 0: Printhead die number (1)
+‧ 1: Printhead die number (2)
+‧ 2: Printhead die number (3)
+‧ 3: Printhead die number (4)
+‧ 4: Printhead die number (5)
+‧ 5: Printhead die number (6)
+‧ 6: Printhead die number (7)
+‧ 7: Printhead die number (8)
+‧ 8: Printhead die number (9)
+‧ 9: Printhead die number (10)
+‧ A: Printhead die number (11)
+‧ B: Printhead die number (12)
+‧ C: Printhead die number (13)
+‧ D: Printhead die number (14)",Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,"62.0x.02 
+to
+62.0x.15",Printhead assembly reported die (x) electrical failure.,Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.0x.20 ,Printhead assembly reported die (x) electrical failure. ,Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.0x.44 ,Printhead assembly reported die (x) electrical failure. ,Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.0x.8D ,Printhead assembly reported die (x) electrical failure. ,Check for damaged cables and connectors while reseating the three FFCs between main PCA and the printhead assembly,"If the error persists, replace the printhead assembly."
+,Error,62.11.21 ,The fluid pump motor stalled for an unknown reason,"Turn the printer off, and then on","Check for a damaged cable and connectors while reseating the FFC between the fluid pump and the SIM PCA (J1). If damage is found, replace the printhead assembly"
+,Error,62.11.22 ,The fluid pump motor may have become disconnected,"Turn the printer off, and then on","Check for a damaged cable and connectors while reseating the FFC between the fluid pump and the SIM PCA (J1). If damage is found, replace the printhead assembly"
+,Error,62.11.2E ,The fluid pump motor caused a thermal event in the motor controller,"Turn the printer off, and then on","Check for a damaged cable and connectors while reseating the FFC between the fluid pump and the SIM PCA (J1). If damage is found, replace the printhead assembly"
+,Error,62.11.3B,The air pump inside the printhead assembly has become disconnected,"Turn the printer off, and then on","Check for a damaged cable and connectors while reseating the FFC between the fluid pump and the SIM PCA (J1). If damage is found, replace the printhead assembly"
+,Error,62.11.4B ,The vent solenoid has become disconnected.,"Turn the printer off, and then on","Check for a damaged cable and connectors while reseating the FFC between the fluid pump and the SIM PCA (J1). If damage is found, replace the printhead assembly"
+,Error,62.12.51,The printhead lift motor stalled for an unknown reason.,"Check that  DSID_DIST_PPS_OVERRIDE is set correctly
+It is typically in the range of 5000 - 5500 depending on the application and media thickness
+If necessary, run the process to reset  DSID_DIST_PPS_OVERRIDE
+Once PPS is confirmed correct, turn power off and then back on.","Check for a damaged cable and connectors while reseating the FFC between the printhead assembly and the main PCA (J13). If damage is found, replace the printhead assembly FFC cable kit
+(J25) is a ZIF (zero insertion force) FFC. Unlatch the connector by carefully rotating the tab away from the PCA, pulling it from the top. There are two small tabs at each side of the cable that keep the connector aligned."
+,Error,62.12.53,The printhead lift motor stalled while moving down,same as 62.12.51,same as 62.12.51 (check cables)
+,Error,62.12.54,The printhead lift motor stalled,same as 62.12.51,same as 62.12.51 (check cables)
+,Error,62.12.55,The printhead lift motor stalled. The lift motor did not find a reference point to stop at while lowering.,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.12.56,The printhead lift motor stalled. The lift motor did not find a reference point to stop at while raising.,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.12.5E,The lift motor in the printhead assembly caused a thermal event in the motor controller.,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.12.6A ,The printhead lift sensor failed to deactivate or it is disconnected,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.12.7C,The printhead lift encoder is uncalibrated,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.13.21 ,The printhead EEPROM read has failed,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.13.25 ,The printhead EEPROM failed,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.13.26 ,The printhead EEPROM was not detected,Turn power off and then on.,same as 62.12.51 (check cables)
+,Error,62.31.56 ,The printer detected a different printhead assembly,Send BnB policy go idle,
+,Error,62.31.57 ,The printer detected a new printhead assembly,"If it is a new printhead assembly, you should refer to section 1.2 for installing a new BnB.
+
+Make sure you have the spittoon installed to capture the purged ink!
+Turn power  off and then back on, and the new printhead will be purged.",
+,Warning,62.31.58 ,New Printhead Assembly replacement successful,No action necessary,
+,Warning,62.31.59 ,Used Printhead Assembly replacement successful,No action necessary,
+,Warning,62.31.61,Printhead wiper time out.,No action necessary,
+,Warning,62.31.62,Printhead wiper time out.,Restart required,

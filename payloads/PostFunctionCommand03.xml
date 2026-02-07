@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ompcap:OemsiMediapathFunc xmlns:ompcap="http://www.hp.com/schemas/imaging/con/ledm/oemsimediapathcap/2008/03/21">
+<ompcap:CmdCode>0x03</ompcap:CmdCode>
+<ompcap:InputParam type="string">OemRw0</ompcap:InputParam>
+<ompcap:InputParam type="sint32">123</ompcap:InputParam>
+<ompcap:InputParam type="string">OemNvm0</ompcap:InputParam>
+<ompcap:InputParam type="sint32">321</ompcap:InputParam>
+<ompcap:InputParam type="string">OemRo0</ompcap:InputParam> <!--Example: Not allowed, Read Only -->
+<ompcap:InputParam type="sint32">555</ompcap:InputParam>
+</ompcap:OemsiMediapathFunc>

@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>log4net.csv</name>
+    </assembly>
+    <members>
+        <member name="T:log4net.Csv.CsvLayout">
+            <summary>
+            Provides a valid and escaped CSV Log Layout.  Each field is surrounded by "" and all
+            " characters within a field are properly escaped.  This results in log files that can
+            be safely processed as valid CSV.
+            </summary>
+            <remarks>
+            Supported properties are similar to the Pattern Layout, but do not require the % prefix
+            
+            Supported Properties:
+             * date
+             * utcdate
+             * message
+             * logger
+             * level
+             * class
+             * method
+             * exception
+             * identity
+             * thread
+             * username
+             * appdomain
+             * All custom properties are supported with a case sensitive match
+            </remarks>
+            <seealso cref="T:log4net.Layout.LayoutSkeleton" />
+        </member>
+        <member name="F:log4net.Csv.CsvLayout.DefaultPattern">
+            <summary>The default pattern if none is supplied</summary>
+        </member>
+        <member name="M:log4net.Csv.CsvLayout.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:log4net.Csv.CsvLayout" /> class.</summary>
+        </member>
+        <member name="M:log4net.Csv.CsvLayout.#ctor(System.String)">
+            <summary>Initializes a new instance of the <see cref="T:log4net.Csv.CsvLayout" /> class.</summary>
+            <param name="fields">comma-separated fields to include in logs.</param>
+        </member>
+        <member name="P:log4net.Csv.CsvLayout.IncludedFields">
+            <summary>Gets or sets the included fields as parsed from Fields - available after ActivateOptions has been invoked.</summary>
+            <value>The included fields.</value>
+        </member>
+        <member name="P:log4net.Csv.CsvLayout.Fields">
+            <summary>Gets or sets the comma separated string of fields to include in the logs.</summary>
+            <value>The fields.</value>
+        </member>
+        <member name="M:log4net.Csv.CsvLayout.ActivateOptions">
+            <summary>Activates the component options (parses the fields)</summary>
+        </member>
+        <member name="M:log4net.Csv.CsvLayout.Format(System.IO.TextWriter,log4net.Core.LoggingEvent)">
+            <summary>Formats the logging event as Comma-Separated-Values (CSV) as defined by the Fields configuration</summary>
+            <param name="writer">The TextWriter to write the formatted event to</param>
+            <param name="loggingEvent">The event to format</param>
+            <remarks>This method is called by an appender to format the <paramref name="loggingEvent" /> as text.</remarks>
+        </member>
+        <member name="M:log4net.Csv.CsvLayout.GetFieldValue(System.String,log4net.Core.LoggingEvent)">
+            <summary>Gets the value for the named field on the logging event.  Returns empty string if a match cannot be found.</summary>
+            <param name="field">The field.</param>
+            <param name="loggingEvent">The logging event.</param>
+            <returns>string value of the field to log</returns>
+        </member>
+    </members>
+</doc>

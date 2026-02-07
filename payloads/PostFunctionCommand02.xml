@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ompcap:OemsiMediapathFunc xmlns:ompcap="http://www.hp.com/schemas/imaging/con/ledm/oemsimediapathcap/2008/03/21">
+<ompcap:CmdCode>0x02</ompcap:CmdCode>
+<ompcap:InputParam type="string">OemRo0</ompcap:InputParam>
+<ompcap:InputParam type="string">OemRw0</ompcap:InputParam>
+<ompcap:InputParam type="string">OemNvm0 </ompcap:InputParam>
+<ompcap:InputParam type="string">NOTALLOWNAME</ompcap:InputParam> <!--Invalid DS object for example-->
+<ompcap:InputParam type="string">OEM_MACHINE_STATE</ompcap:InputParam>
+</ompcap:OemsiMediapathFunc>

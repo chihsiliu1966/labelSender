@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ev:SubscriptionList xmlns:ev="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/events/2007/09/16 ../schemas/LedmEvents.xsd http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+<ev:Subscription>
+<ev:EventList>
+<dd:UnqualifiedEventCategory>AlertTableChanged</dd:UnqualifiedEventCategory>
+<dd:UnqualifiedEventCategory>PowerUpEvent</dd:UnqualifiedEventCategory>
+</ev:EventList>
+<dd:RetryDurationInSeconds>0</dd:RetryDurationInSeconds>
+<ev:ClientAccessData>
+<ev:ProtocolType>USBRaw</ev:ProtocolType>
+<ev:USBInterface>FF#00#00</ev:USBInterface>
+</ev:ClientAccessData>
+</ev:Subscription>
+</ev:SubscriptionList>
